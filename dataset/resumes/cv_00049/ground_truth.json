@@ -1,0 +1,77 @@
+{
+  "name": "Patrick Bonilla",
+  "email": "patrick.bonilla@outlook.com",
+  "phone": "683-766-7525",
+  "location": "North Ericton, Brazil",
+  "education": [
+    {
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": "3.59"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "job_title": "Research Scientist",
+      "start_date": "2026-05",
+      "end_date": "Present"
+    },
+    {
+      "company": "PromptStack",
+      "job_title": "AI Engineer",
+      "start_date": "2023-03",
+      "end_date": "2026-04"
+    },
+    {
+      "company": "HashiCorp",
+      "job_title": "Data Scientist",
+      "start_date": "2020-12",
+      "end_date": "2022-11"
+    }
+  ],
+  "skills": [
+    "Scala",
+    "Julia",
+    "MATLAB",
+    "XGBoost",
+    "TensorFlow",
+    "Spark",
+    "DVC",
+    "Pinecone",
+    "MongoDB",
+    "Databricks",
+    "Hugging Face Endpoints",
+    "Azure ML",
+    "Bedrock",
+    "Lambda Labs",
+    "LLM Evaluation",
+    "Deep Learning",
+    "MLOps"
+  ],
+  "projects": [
+    {
+      "name": "ML Model Training Pipeline",
+      "description": "Designed and implemented Predictive Analytics Platform with Julia, integrating with Scala for seamless data flow"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Compliance & Ethics Professional (CCEP)",
+      "issuer": "SCCE",
+      "date": "2022"
+    },
+    {
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2026"
+    },
+    {
+      "name": "Scrum Master (CSM)",
+      "issuer": "Scrum Alliance",
+      "date": "2021"
+    }
+  ]
+}

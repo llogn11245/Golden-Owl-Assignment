@@ -1,0 +1,78 @@
+{
+  "name": "Tammy Sellers",
+  "email": "tammy.sellers@protonmail.com",
+  "phone": "+1-357-901-5430x391",
+  "location": "Port Amandaberg, Australia",
+  "education": [
+    {
+      "university": "Georgia Tech",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": null
+    },
+    {
+      "university": "King's College London",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": "3.17"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "job_title": "Server-Side Developer",
+      "start_date": "2024-05",
+      "end_date": "Present"
+    },
+    {
+      "company": "Nvidia",
+      "job_title": "LLM Engineer",
+      "start_date": "2021-04",
+      "end_date": "2024-03"
+    },
+    {
+      "company": "InfraCore",
+      "job_title": "Platform Engineer",
+      "start_date": "2019-07",
+      "end_date": "2020-10"
+    }
+  ],
+  "skills": [
+    "C#",
+    "PHP",
+    "Rust",
+    "Spring Boot",
+    "LlamaIndex",
+    "FastAPI",
+    "MySQL",
+    "CockroachDB",
+    "PlanetScale",
+    "Neon",
+    "Helm",
+    "Ansible",
+    "Cloudflare",
+    "Fly.io",
+    "Azure",
+    "Anthropic",
+    "Hugging Face",
+    "Azure OpenAI",
+    "Event-Driven Architecture",
+    "Agile",
+    "GraphQL"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Cambridge CELTA",
+      "issuer": "Cambridge Assessment English",
+      "date": "2026"
+    },
+    {
+      "name": "Certified Information Security Manager (CISM)",
+      "issuer": "ISACA",
+      "date": "2023"
+    }
+  ]
+}

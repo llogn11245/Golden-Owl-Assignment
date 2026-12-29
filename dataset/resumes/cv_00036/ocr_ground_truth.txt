@@ -1,0 +1,148 @@
+Mary Grimes
+
+DevOps / SRE / MLOps
+
+CONTACT
+
+mary.grimes@protonmail.com
+887.555.8867x533
+Williamsfort, France
+https://linkedin.com/in/mary-grimes
+
+SKILLS
+
+Python
+
+PowerShell
+
+CDK
+
+ArgoCD
+
+Crossplane
+
+Istio
+
+Kubernetes
+
+Envoy
+
+Skopeo
+
+Docker
+
+Azure DevOps
+
+Argo Workflows
+
+Grafana
+
+ELK Stack
+
+Datadog
+
+PagerDuty
+
+Thanos
+
+Azure
+
+Oracle Cloud
+
+Hetzner
+
+AWS
+
+Linode
+
+Kale
+
+Kubeflow
+
+Seldon MLflow
+
+TensorFlow Serving
+
+GitOps
+
+Zero Trust
+
+CERTIFICATIONS
+
+Basic Life Support (BLS)
+American Heart Association, 2022
+
+ADDITIONAL
+
+Teaching coding workshops
+
+Profile
+
+Distinguished technologist with 12 years shaping devops / sre / mlops
+practice. Deep expertise in Python, PowerShell, CDK and proven ability
+to influence C-level decisions.
+
+Experience
+
+2023-04 — Present
+
+SRE
+AgentForge
+Implemented container orchestration using Seldon, managing 50000+
+containers
+Designed and implemented infrastructure as code using Seldon,
+managing 5000+ servers
+Optimized cloud infrastructure using Seldon, reducing costs by 61%
+Designed and implemented infrastructure as code using Podman,
+managing 1000+ servers
+
+Infrastructure Engineer
+SkillBridge
+Established GitOps workflows using Seldon, improving deployment
+frequency by 26%
+Built disaster recovery solution using Pulumi, achieving RTO of 279ms
+Created monitoring and alerting system using Pulumi, reducing MTTR by
+36%
+
+2021-02 — 2023-02
+
+2017-04 — 2020-10
+
+Platform Engineer
+Datadog
+Created self-service provisioning portal using Azure DevOps, serving
+1000+ engineers
+Implemented container orchestration using Chaos Engineering,
+managing 100000+ containers
+Built CI/CD pipelines using Azure DevOps, reducing deployment time
+from 24s to 79ms
+Implemented security scanning using Grafana, identifying 100000+
+vulnerabilities
+
+2014-01 — 2017-01
+
+DevOps Engineer
+Twilio
+Established chaos engineering practices using GCP, improving system
+resilience
+Created monitoring and alerting system using Bash, reducing MTTR by
+42%
+Established chaos engineering practices using Incident Management,
+improving system resilience
+Implemented container orchestration using K3s, managing 1000+
+containers
+
+Education
+
+B.A. in Computer Science
+University of Southern California
+
+Projects
+
+2013
+
+Container Registry
+Designed and implemented Log Aggregation Platform with Kale,
+integrating with Python for seamless data flow
+
+

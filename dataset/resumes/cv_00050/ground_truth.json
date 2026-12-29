@@ -1,0 +1,63 @@
+{
+  "name": "Brian Gregory",
+  "email": "brian.gregory@gregory.dev",
+  "phone": "001-278-540-3690",
+  "location": "Sierraberg, Australia",
+  "education": [
+    {
+      "university": "NYU School of Law",
+      "degree": "LL.M.",
+      "field_of_study": "Corporate Law",
+      "graduation_date": "2020",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "job_title": "Paralegal",
+      "start_date": "2022-12",
+      "end_date": "Present"
+    }
+  ],
+  "skills": [
+    "SQL",
+    "Contract Drafting",
+    "Due Diligence",
+    "Deposition Prep",
+    "Legal Research",
+    "Regulatory Compliance",
+    "DocuSign",
+    "Westlaw",
+    "PostgreSQL",
+    "SQL Server",
+    "Microsoft 365",
+    "Azure",
+    "Google Workspace",
+    "Mediation & Arbitration",
+    "Negotiation",
+    "Risk Assessment",
+    "Intellectual Property",
+    "Legal Billing",
+    "Legal Opinions",
+    "Case Management"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Legal Manager (CLM)",
+      "issuer": "ACLA",
+      "date": "2024"
+    },
+    {
+      "name": "Certified Information Privacy Professional (CIPP/US)",
+      "issuer": "IAPP",
+      "date": "2020"
+    },
+    {
+      "name": "Bar Admission",
+      "issuer": "State Bar Association",
+      "date": "2022"
+    }
+  ]
+}

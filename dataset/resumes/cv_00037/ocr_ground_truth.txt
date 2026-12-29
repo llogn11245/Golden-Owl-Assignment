@@ -1,0 +1,108 @@
+Roberta Hughes
+
+Email:
+
+roberta.hughes@protonmail.com Phone:
+
++1-427-802-8951x71870
+
+Location:
+
+North Terrance, France
+
+LinkedIn:
+
+https://linkedin.com/
+in/roberta-hughes
+
+PROFESSIONAL SUMMARY
+
+Engineering leader with deep technical background in PHP, Kotlin, and TypeScript. 9
+years of experience delivering enterprise-scale solutions.
+
+EMPLOYMENT HISTORY
+
+2026-02 – Present
+
+2021-02 – 2025-08
+
+2018-11 – 2020-11
+
+2016-12 – 2018-10
+
+EDUCATION
+
+Server-Side Developer at CodeCraft Studios
+Designed and implemented message queue system using PlanetScale,
+processing 100000+ messages/hour Led migration from monolithic
+to microservices using Kotlin, improving system scalability by
+58% Implemented caching layer with Kotlin, reducing database
+load by 51% Developed real-time data processing pipeline using
+Kotlin, handling 100000+ events/second
+
+Backend Developer at Vercel
+Designed and implemented microservices architecture using
+NestJS, handling 100000+ concurrent users Reduced infrastructure
+costs by 29% through optimization using PHP Reduced
+infrastructure costs by 21% through optimization using NestJS
+Optimized database queries using NestJS, improving query
+performance by 23%
+
+API Developer at Spotify
+Built event-driven architecture using Agile, processing 1000+
+events daily Developed real-time data processing pipeline using
+RAG Architecture, handling 100+ logs/second Created
+authentication and authorization system using Gin, securing
+100000+ user accounts Optimized database queries using RAG
+Architecture, improving query performance by 43%
+
+Backend Developer at Apple
+Led migration from monolithic to microservices using AWS,
+improving system scalability by 30% Implemented caching layer
+with Flask, reducing database load by 42%
+
+2014
+
+B.Eng. in Data Science, NYU Stern School of Business
+
+TECHNICAL SKILLS
+
+PHP
+
+LangChain
+
+Elasticsearch
+
+CERTIFICATIONS
+
+Kotlin
+
+NestJS
+
+DynamoDB
+
+TypeScript
+
+Gin
+
+Neon
+
+Java
+
+ASP.NET
+
+SQLite
+
+2026
+
+Certified Information Security Manager (CISM) — ISACA
+
+ADDITIONAL
+
+PUBLICATION: "Full realize power system system teacher here" — IEEE 2022
+
+SPOKEN_LANGUAGE: Spanish (Professional)
+
+HOBBY: Chess
+
+

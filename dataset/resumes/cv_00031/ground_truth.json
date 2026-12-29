@@ -1,0 +1,76 @@
+{
+  "name": "Eric Curry",
+  "email": "eric.curry@yahoo.com",
+  "phone": "001-947-917-4648",
+  "location": "New Billchester, Japan",
+  "education": [
+    {
+      "university": "Harvard Law School",
+      "degree": "LL.M.",
+      "field_of_study": "Intellectual Property Law",
+      "graduation_date": "2020",
+      "gpa": null
+    },
+    {
+      "university": "NYU School of Law",
+      "degree": "J.D.",
+      "field_of_study": "Law",
+      "graduation_date": "2018",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "job_title": "Legal Counsel",
+      "start_date": "2022-12",
+      "end_date": "Present"
+    },
+    {
+      "company": "Vercel",
+      "job_title": "Corporate Lawyer",
+      "start_date": "2021-02",
+      "end_date": "2022-10"
+    }
+  ],
+  "skills": [
+    "Python",
+    "VBA",
+    "Contract Drafting",
+    "Regulatory Compliance",
+    "Case Management",
+    "Due Diligence",
+    "Westlaw",
+    "LexisNexis",
+    "DocuSign",
+    "PostgreSQL",
+    "SQL Server",
+    "Azure",
+    "Microsoft 365",
+    "Google Workspace",
+    "Litigation",
+    "GDPR Compliance",
+    "Negotiation",
+    "Legal Billing",
+    "Client Counseling",
+    "Legal Opinions"
+  ],
+  "projects": [
+    {
+      "name": "Compliance Program",
+      "description": "Designed and implemented Legal Intake Workflow with Contract Drafting, integrating with Litigation for seamless data flow"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Compliance & Ethics Professional (CCEP)",
+      "issuer": "SCCE",
+      "date": "2020"
+    },
+    {
+      "name": "Certified Information Privacy Professional (CIPP/US)",
+      "issuer": "IAPP",
+      "date": "2020"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Michelle Miles",
+  "email": "michelle.miles@protonmail.com",
+  "phone": "(337)894-0265x42351",
+  "location": "West Melanieview, UAE",
+  "education": [
+    {
+      "university": "King's College London",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": "3.36"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "job_title": "Design Lead",
+      "start_date": "2025-04",
+      "end_date": "Present"
+    }
+  ],
+  "skills": [
+    "Python",
+    "JavaScript",
+    "Figma",
+    "Framer",
+    "Adobe Creative Suite",
+    "Hotjar",
+    "Firebase",
+    "Vercel",
+    "Netlify",
+    "Cloudflare",
+    "User Research",
+    "Design Thinking",
+    "Usability Testing",
+    "Information Architecture",
+    "Accessibility (WCAG)"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Compliance & Ethics Professional (CCEP)",
+      "issuer": "SCCE",
+      "date": "2023"
+    }
+  ]
+}

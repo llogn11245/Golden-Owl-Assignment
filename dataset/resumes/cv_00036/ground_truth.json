@@ -1,0 +1,85 @@
+{
+  "name": "Mary Grimes",
+  "email": "mary.grimes@protonmail.com",
+  "phone": "887.555.8867x533",
+  "location": "Williamsfort, France",
+  "education": [
+    {
+      "university": "University of Southern California",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "job_title": "SRE",
+      "start_date": "2023-04",
+      "end_date": "Present"
+    },
+    {
+      "company": "SkillBridge",
+      "job_title": "Infrastructure Engineer",
+      "start_date": "2021-02",
+      "end_date": "2023-02"
+    },
+    {
+      "company": "Datadog",
+      "job_title": "Platform Engineer",
+      "start_date": "2017-04",
+      "end_date": "2020-10"
+    },
+    {
+      "company": "Twilio",
+      "job_title": "DevOps Engineer",
+      "start_date": "2014-01",
+      "end_date": "2017-01"
+    }
+  ],
+  "skills": [
+    "Python",
+    "PowerShell",
+    "CDK",
+    "ArgoCD",
+    "Crossplane",
+    "Istio",
+    "Kubernetes",
+    "Envoy",
+    "Skopeo",
+    "Docker",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Grafana",
+    "ELK Stack",
+    "Datadog",
+    "PagerDuty",
+    "Thanos",
+    "Azure",
+    "Oracle Cloud",
+    "Hetzner",
+    "AWS",
+    "Linode",
+    "Kale",
+    "Kubeflow",
+    "Seldon",
+    "MLflow",
+    "TensorFlow Serving",
+    "GitOps",
+    "Zero Trust"
+  ],
+  "projects": [
+    {
+      "name": "Container Registry",
+      "description": "Designed and implemented Log Aggregation Platform with Kale, integrating with Python for seamless data flow"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Basic Life Support (BLS)",
+      "issuer": "American Heart Association",
+      "date": "2022"
+    }
+  ]
+}

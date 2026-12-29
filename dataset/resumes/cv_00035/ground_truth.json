@@ -1,0 +1,74 @@
+{
+  "name": "John Kennedy",
+  "email": "john.kennedy@gmail.com",
+  "phone": "682.263.9821x465",
+  "location": "Jessicashire, Canada",
+  "education": [
+    {
+      "university": "Johns Hopkins University",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": "3.14"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "job_title": "Software Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present"
+    },
+    {
+      "company": "CodeReview.io",
+      "job_title": "Platform Engineer",
+      "start_date": "2020-11",
+      "end_date": "2023-03"
+    },
+    {
+      "company": "Snowflake",
+      "job_title": "Software Engineer",
+      "start_date": "2018-05",
+      "end_date": "2020-10"
+    }
+  ],
+  "skills": [
+    "Ruby",
+    "PHP",
+    "Rust",
+    "LangChain",
+    "NestJS",
+    "FastAPI",
+    "Rails",
+    "Express.js",
+    "MySQL",
+    "PostgreSQL",
+    "CockroachDB",
+    "Cassandra",
+    "ArgoCD",
+    "GitHub Actions",
+    "Kubernetes",
+    "Kafka",
+    "gRPC",
+    "Heroku",
+    "GCP",
+    "DigitalOcean",
+    "Railway",
+    "Anthropic",
+    "OpenAI API",
+    "Hugging Face",
+    "AWS Bedrock",
+    "TDD",
+    "Microservices",
+    "GraphQL",
+    "LLM Integration"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Clinical Research Coordinator (CCRC)",
+      "issuer": "ACRP",
+      "date": "2024"
+    }
+  ]
+}

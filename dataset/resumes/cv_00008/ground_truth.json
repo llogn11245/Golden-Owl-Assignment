@@ -1,0 +1,83 @@
+{
+  "name": "Tanya Campos",
+  "email": "tanya.campos@outlook.com",
+  "phone": "001-734-265-7871x331",
+  "location": "New Jeffrey, Singapore",
+  "education": [
+    {
+      "university": "UCL Institute of Education",
+      "degree": "B.Ed.",
+      "field_of_study": "Secondary Education",
+      "graduation_date": "2016",
+      "gpa": "3.28"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "job_title": "Curriculum Developer",
+      "start_date": "2023-09",
+      "end_date": "Present"
+    },
+    {
+      "company": "Amazon",
+      "job_title": "Academic Advisor",
+      "start_date": "2022-06",
+      "end_date": "2023-09"
+    },
+    {
+      "company": "PromptStack",
+      "job_title": "Academic Advisor",
+      "start_date": "2019-09",
+      "end_date": "2022-04"
+    },
+    {
+      "company": "Datadog",
+      "job_title": "Instructional Designer",
+      "start_date": "2015-11",
+      "end_date": "2019-07"
+    }
+  ],
+  "skills": [
+    "HTML",
+    "H5P",
+    "Google Classroom",
+    "Articulate Storyline",
+    "Moodle",
+    "Adobe Captivate",
+    "Tableau",
+    "Zoom",
+    "Gradescope",
+    "PowerPoint",
+    "PostgreSQL",
+    "MySQL",
+    "Microsoft 365 Education",
+    "Google Workspace for Education",
+    "AWS",
+    "Blended Learning",
+    "Student Assessment",
+    "Lesson Planning",
+    "Student Mentoring",
+    "Rubric Design",
+    "Course Design",
+    "Faculty Development"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "ISTE Certified Educator",
+      "issuer": "ISTE",
+      "date": "2025"
+    },
+    {
+      "name": "Cambridge CELTA",
+      "issuer": "Cambridge Assessment English",
+      "date": "2024"
+    },
+    {
+      "name": "Google Certified Educator Level 2",
+      "issuer": "Google",
+      "date": "2025"
+    }
+  ]
+}

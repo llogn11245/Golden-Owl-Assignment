@@ -1,0 +1,79 @@
+{
+  "name": "Wendy Phillips",
+  "email": "wendy.phillips@gmail.com",
+  "phone": "+1-664-409-0974x39533",
+  "location": "Lake Debbieport, Australia",
+  "education": [
+    {
+      "university": "Yale Law School",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null
+    },
+    {
+      "university": "King's College London",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": "2.96"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "job_title": "Software QA Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present"
+    },
+    {
+      "company": "PipelineIO",
+      "job_title": "Software QA Engineer",
+      "start_date": "2021-05",
+      "end_date": "2022-01"
+    },
+    {
+      "company": "Google",
+      "job_title": "Test Automation Engineer",
+      "start_date": "2019-09",
+      "end_date": "2021-01"
+    }
+  ],
+  "skills": [
+    "Python",
+    "C#",
+    "Java",
+    "JavaScript",
+    "Cypress",
+    "Selenium",
+    "PyTest",
+    "Postman",
+    "JMeter",
+    "Docker",
+    "MongoDB",
+    "MySQL",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Azure",
+    "GCP",
+    "TDD",
+    "Test Planning",
+    "Performance Testing",
+    "BDD",
+    "Security Testing"
+  ],
+  "projects": [
+    {
+      "name": "Test Automation Framework",
+      "description": "Developed Regression Suite using Selenium, reducing processing time by 60% through algorithmic improvements"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Financial Risk Manager (FRM)",
+      "issuer": "GARP",
+      "date": "2020"
+    }
+  ]
+}

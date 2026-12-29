@@ -1,0 +1,62 @@
+John Kennedy
+
+john.kennedy@gmail.com | 682.263.9821x465 | Jessicashire, Canada
+https://linkedin.com/in/john-kennedy
+
+SUMMARY
+
+Senior technical leader specializing in backend engineering with expertise in Ruby, PHP, Rust.
+Proven success in technical vision, team development, and stakeholder management.
+
+WORK EXPERIENCE
+
+Software Engineer
+OpenAI (full-time)
+
+Mentored team of 5 junior developers on Ruby best practices
+Reduced infrastructure costs by 50% through optimization using Azure
+
+Platform Engineer
+CodeReview.io (internship)
+
+2023-05 — Present
+
+2020-11 — 2023-03
+
+Mentored team of 4 junior developers on Kafka best practices
+Built automated CI/CD pipelines with Cassandra, reducing deployment time by 53%
+Optimized database queries using Hugging Face, improving query performance by 66%
+Optimized database queries using Hugging Face, improving query performance by 60%
+
+Software Engineer
+Snowflake (full-time)
+
+2018-05 — 2020-10
+
+Optimized database queries using Render, improving query performance by 69%
+Implemented caching layer with Hugging Face, reducing database load by 24%
+Designed and implemented message queue system using Actix, processing 100+ messages/hour
+
+EDUCATION
+
+Ph.D. in Mathematics
+Johns Hopkins University — GPA: 3.14
+
+SKILLS
+
+2016
+
+Ruby, PHP, Rust, LangChain, NestJS, FastAPI, Rails, Express.js, MySQL, PostgreSQL,
+CockroachDB, Cassandra, ArgoCD, GitHub Actions, Kubernetes, Kafka, gRPC, Heroku, GCP,
+DigitalOcean, Railway, Anthropic, OpenAI API, Hugging Face, AWS Bedrock, TDD,
+Microservices, GraphQL, LLM Integration
+
+CERTIFICATIONS
+
+Certified Clinical Research Coordinator (CCRC) — ACRP (2024)
+
+ADDITIONAL
+
+Hobby: Volunteer tutoring
+
+

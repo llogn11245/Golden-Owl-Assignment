@@ -1,0 +1,89 @@
+{
+  "name": "Matthew Fernandez",
+  "email": "matthew.fernandez@protonmail.com",
+  "phone": "2134267736",
+  "location": "Smithfurt, Brazil",
+  "education": [
+    {
+      "university": "London School of Economics",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": "3.99"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Uber",
+      "job_title": "AI Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present"
+    },
+    {
+      "company": "Figma",
+      "job_title": "Backend Developer",
+      "start_date": "2019-03",
+      "end_date": "2023-03"
+    },
+    {
+      "company": "ResumeAI",
+      "job_title": "AI Engineer",
+      "start_date": "2017-12",
+      "end_date": "2019-01"
+    },
+    {
+      "company": "Figma",
+      "job_title": "Backend Developer",
+      "start_date": "2015-03",
+      "end_date": "2017-09"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "C#",
+    "Rust",
+    "Go",
+    "FastAPI",
+    "Gin",
+    "Express.js",
+    "DynamoDB",
+    "Supabase",
+    "PostgreSQL",
+    "CockroachDB",
+    "MongoDB",
+    "Kafka",
+    "RabbitMQ",
+    "Docker",
+    "Ansible",
+    "Nginx",
+    "Fly.io",
+    "Cloudflare",
+    "Azure",
+    "Railway",
+    "Anthropic",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Google Gemini",
+    "Claude API",
+    "Microservices",
+    "CI/CD",
+    "Event-Driven Architecture"
+  ],
+  "projects": [
+    {
+      "name": "Payment Processing System",
+      "description": "Developed User Management API using Go, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "User Management API",
+      "description": "Designed Microservices Platform leveraging TypeScript microservices architecture with Express.js for caching"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2024"
+    }
+  ]
+}

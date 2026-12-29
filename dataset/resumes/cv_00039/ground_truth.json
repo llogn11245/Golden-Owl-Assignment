@@ -1,0 +1,76 @@
+{
+  "name": "Joseph Knight",
+  "email": "joseph.knight@outlook.com",
+  "phone": "(422)519-6937",
+  "location": "Littlemouth, Netherlands",
+  "education": [
+    {
+      "university": "Georgia Tech",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2011",
+      "gpa": "2.88"
+    },
+    {
+      "university": "Georgetown University Law Center",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": "3.70"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "job_title": "Full-Stack Developer",
+      "start_date": "2023-04",
+      "end_date": "Present"
+    },
+    {
+      "company": "ParseLab",
+      "job_title": "Full-Stack Developer",
+      "start_date": "2020-09",
+      "end_date": "2023-04"
+    },
+    {
+      "company": "Uber",
+      "job_title": "React Developer",
+      "start_date": "2015-09",
+      "end_date": "2020-03"
+    },
+    {
+      "company": "Block",
+      "job_title": "React Developer",
+      "start_date": "2014-06",
+      "end_date": "2015-09"
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Python",
+    "Next.js",
+    "Angular",
+    "Playwright",
+    "ESLint",
+    "PostgreSQL",
+    "IndexedDB",
+    "Supabase",
+    "MongoDB",
+    "AWS Amplify",
+    "Render",
+    "Netlify",
+    "Vercel",
+    "Component-Driven Development",
+    "Progressive Web Apps",
+    "Agile",
+    "Responsive Design"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "CPA (Certified Public Accountant)",
+      "issuer": "AICPA",
+      "date": "2025"
+    }
+  ]
+}

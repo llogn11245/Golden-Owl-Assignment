@@ -1,0 +1,87 @@
+{
+  "name": "Jennifer Oliver",
+  "email": "jennifer.oliver@oliver.dev",
+  "phone": "(532)626-0256",
+  "location": "Port Jacqueline, USA",
+  "education": [
+    {
+      "university": "University of Washington",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "2.89"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "job_title": "SRE",
+      "start_date": "2023-11",
+      "end_date": "Present"
+    },
+    {
+      "company": "Microsoft",
+      "job_title": "DevOps Engineer",
+      "start_date": "2022-09",
+      "end_date": "2023-09"
+    },
+    {
+      "company": "Apple",
+      "job_title": "Cloud Engineer",
+      "start_date": "2018-11",
+      "end_date": "2022-09"
+    }
+  ],
+  "skills": [
+    "Rust",
+    "PowerShell",
+    "Bash",
+    "Crossplane",
+    "CloudFormation",
+    "Terraform",
+    "CDK",
+    "Envoy",
+    "Istio",
+    "Buildah",
+    "K3s",
+    "Skopeo",
+    "Azure DevOps",
+    "Jenkins",
+    "Tekton",
+    "CircleCI",
+    "Argo Workflows",
+    "ELK Stack",
+    "Grafana",
+    "PagerDuty",
+    "Opsgenie",
+    "Prometheus",
+    "GCP",
+    "Oracle Cloud",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "Kale",
+    "Seldon",
+    "Platform Engineering",
+    "Zero Trust",
+    "Chaos Engineering",
+    "GitOps"
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregation Platform",
+      "description": "Implemented Infrastructure as Code using Rust, achieving 99.9% uptime and handling 50k+ requests daily"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Digital Marketing Professional (CDMP)",
+      "issuer": "Digital Marketing Institute",
+      "date": "2022"
+    },
+    {
+      "name": "AWS Certified Developer – Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2022"
+    }
+  ]
+}

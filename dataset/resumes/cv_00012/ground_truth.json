@@ -1,0 +1,69 @@
+{
+  "name": "Kristopher Harvey",
+  "email": "kristopher.harvey@yahoo.com",
+  "phone": "(799)385-4353x46247",
+  "location": "South Christineshire, Canada",
+  "education": [
+    {
+      "university": "University of Michigan",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2023",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Notion",
+      "job_title": "SDET",
+      "start_date": "2024-11",
+      "end_date": "Present"
+    }
+  ],
+  "skills": [
+    "C#",
+    "Python",
+    "Java",
+    "JavaScript",
+    "Ruby",
+    "JUnit",
+    "Selenium",
+    "Cypress",
+    "TestNG",
+    "Appium",
+    "Sauce Labs",
+    "Postman",
+    "Git",
+    "Redis",
+    "MySQL",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Security Testing",
+    "CI/CD Testing",
+    "Agile Testing",
+    "BDD"
+  ],
+  "projects": [
+    {
+      "name": "Mobile Testing",
+      "description": "Created Test Data Generator leveraging Selenium for core functionality and Cypress for optimization"
+    },
+    {
+      "name": "Performance Testing Suite",
+      "description": "Created Performance Testing Suite leveraging Python for core functionality and Ruby for optimization"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "SHRM-CP",
+      "issuer": "SHRM",
+      "date": "2020"
+    },
+    {
+      "name": "Google Analytics Certification",
+      "issuer": "Google",
+      "date": "2026"
+    }
+  ]
+}

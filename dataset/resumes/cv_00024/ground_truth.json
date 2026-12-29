@@ -1,0 +1,66 @@
+{
+  "name": "Kristy Robinson",
+  "email": "kristy.robinson@gmail.com",
+  "phone": "001-645-829-9124x190",
+  "location": "Davidborough, Canada",
+  "education": [
+    {
+      "university": "University of Chicago Booth School of Business",
+      "degree": "B.B.A.",
+      "field_of_study": "Accounting",
+      "graduation_date": "2015",
+      "gpa": "3.16"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "job_title": "FP&A Analyst",
+      "start_date": "2022-08",
+      "end_date": "Present"
+    },
+    {
+      "company": "Tesla",
+      "job_title": "Risk Analyst",
+      "start_date": "2020-02",
+      "end_date": "2022-08"
+    },
+    {
+      "company": "Tesla",
+      "job_title": "Investment Analyst",
+      "start_date": "2016-03",
+      "end_date": "2019-09"
+    }
+  ],
+  "skills": [
+    "Python",
+    "VBA",
+    "SAP FI/CO",
+    "Oracle NetSuite",
+    "Alteryx",
+    "SAP",
+    "Anaplan",
+    "QuickBooks",
+    "Power BI",
+    "SQL Server",
+    "BigQuery",
+    "Snowflake",
+    "PostgreSQL",
+    "Azure",
+    "GCP",
+    "Audit Preparation",
+    "Risk Management",
+    "Corporate Governance",
+    "Scenario Planning",
+    "Variance Analysis",
+    "M&A Analysis",
+    "Internal Controls"
+  ],
+  "projects": [
+    {
+      "name": "FP&A Scenario Planner",
+      "description": "Designed and implemented FP&A Scenario Planner with Alteryx, integrating with Risk Management for seamless data flow"
+    }
+  ],
+  "certifications": []
+}

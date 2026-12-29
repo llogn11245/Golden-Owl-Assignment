@@ -1,0 +1,78 @@
+{
+  "name": "Dawn Summers",
+  "email": "dawn.summers@protonmail.com",
+  "phone": "245.617.1236x8516",
+  "location": "South Miguelview, Australia",
+  "education": [
+    {
+      "university": "EPFL",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": "3.08"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "job_title": "Research Scientist",
+      "start_date": "2025-08",
+      "end_date": "Present"
+    },
+    {
+      "company": "CloudNova",
+      "job_title": "NLP Engineer",
+      "start_date": "2021-01",
+      "end_date": "2025-02"
+    },
+    {
+      "company": "ScaleGrid",
+      "job_title": "Data Scientist",
+      "start_date": "2018-02",
+      "end_date": "2020-11"
+    },
+    {
+      "company": "Figma",
+      "job_title": "ML Engineer",
+      "start_date": "2016-10",
+      "end_date": "2017-09"
+    },
+    {
+      "company": "Amazon",
+      "job_title": "AI Engineer",
+      "start_date": "2015-10",
+      "end_date": "2016-06"
+    }
+  ],
+  "skills": [
+    "R",
+    "Julia",
+    "Python",
+    "MATLAB",
+    "Claude API",
+    "Scikit-learn",
+    "LightGBM",
+    "Kubeflow",
+    "MLflow",
+    "Polars",
+    "BigQuery",
+    "PostgreSQL",
+    "Redshift",
+    "Qdrant",
+    "Hugging Face Endpoints",
+    "Lambda Labs",
+    "GCP Vertex AI",
+    "AWS SageMaker",
+    "Databricks",
+    "RAG",
+    "Computer Vision"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Medical Assistant (CMA)",
+      "issuer": "AAMA",
+      "date": "2025"
+    }
+  ]
+}

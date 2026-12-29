@@ -1,0 +1,78 @@
+{
+  "name": "Adam Ballard",
+  "email": "adam.ballard@outlook.com",
+  "phone": "882-917-5946x4743",
+  "location": "East Patrickstad, Singapore",
+  "education": [
+    {
+      "university": "Wharton School, University of Pennsylvania",
+      "degree": "M.Acc.",
+      "field_of_study": "Accounting",
+      "graduation_date": "2014",
+      "gpa": "3.98"
+    },
+    {
+      "university": "Columbia Business School",
+      "degree": "B.Sc.",
+      "field_of_study": "Finance",
+      "graduation_date": "2014",
+      "gpa": "3.37"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "job_title": "Investment Analyst",
+      "start_date": "2023-02",
+      "end_date": "Present"
+    },
+    {
+      "company": "Cloudflare",
+      "job_title": "FP&A Analyst",
+      "start_date": "2018-09",
+      "end_date": "2022-09"
+    },
+    {
+      "company": "CodeReview.io",
+      "job_title": "FP&A Analyst",
+      "start_date": "2014-05",
+      "end_date": "2018-03"
+    }
+  ],
+  "skills": [
+    "SAP FI/CO",
+    "Budgeting & Forecasting",
+    "Alteryx",
+    "Anaplan",
+    "FactSet",
+    "SAP",
+    "Tableau",
+    "SQL Server",
+    "PostgreSQL",
+    "Azure",
+    "GCP",
+    "AWS",
+    "Risk Management",
+    "Scenario Planning",
+    "Audit Preparation",
+    "Cost Accounting",
+    "IFRS",
+    "M&A Analysis",
+    "Internal Controls",
+    "KPI Reporting",
+    "Financial Statements Analysis"
+  ],
+  "projects": [
+    {
+      "name": "Risk Register",
+      "description": "Created Close Process Automation leveraging Audit Preparation for core functionality and SAP FI/CO for optimization"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "FP&A Certified Corporate Financial Planning & Analysis Professional",
+      "issuer": "AFP",
+      "date": "2023"
+    }
+  ]
+}

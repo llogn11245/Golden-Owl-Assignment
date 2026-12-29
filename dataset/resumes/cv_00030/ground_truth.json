@@ -1,0 +1,94 @@
+{
+  "name": "Deborah Miller",
+  "email": "deborah.miller@outlook.com",
+  "phone": "928.612.0679",
+  "location": "East Keithport, UK",
+  "education": [
+    {
+      "university": "UC Berkeley",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": null
+    },
+    {
+      "university": "Johns Hopkins University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "job_title": "Data Scientist",
+      "start_date": "2023-11",
+      "end_date": "Present"
+    },
+    {
+      "company": "Vercel",
+      "job_title": "Data Scientist",
+      "start_date": "2021-08",
+      "end_date": "2023-07"
+    },
+    {
+      "company": "Datadog",
+      "job_title": "NLP Engineer",
+      "start_date": "2018-12",
+      "end_date": "2021-05"
+    },
+    {
+      "company": "SkillBridge",
+      "job_title": "ML Engineer",
+      "start_date": "2017-11",
+      "end_date": "2018-09"
+    }
+  ],
+  "skills": [
+    "R",
+    "Go",
+    "Python",
+    "LlamaIndex",
+    "Keras",
+    "MLflow",
+    "Spark",
+    "Dagster",
+    "Databricks",
+    "Qdrant",
+    "BigQuery",
+    "Azure ML",
+    "GCP Vertex AI",
+    "Bedrock",
+    "LLM Evaluation",
+    "Deep Learning",
+    "A/B Testing"
+  ],
+  "projects": [
+    {
+      "name": "NLP Text Analyzer",
+      "description": "Implemented ML Model Training Pipeline using R, achieving 99.9% uptime and handling 50k+ requests daily"
+    },
+    {
+      "name": "Predictive Analytics Platform",
+      "description": "Implemented Data Warehouse using Go, achieving 99.9% uptime and handling 50k+ requests daily"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Scrum Master (CSM)",
+      "issuer": "Scrum Alliance",
+      "date": "2023"
+    },
+    {
+      "name": "Six Sigma Green Belt",
+      "issuer": "ASQ",
+      "date": "2021"
+    },
+    {
+      "name": "AWS Certified Developer – Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2020"
+    }
+  ]
+}

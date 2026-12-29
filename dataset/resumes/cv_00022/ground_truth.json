@@ -1,0 +1,95 @@
+{
+  "name": "Gary Owens",
+  "email": "gary.owens@owens.dev",
+  "phone": "2367690967",
+  "location": "Karenchester, Netherlands",
+  "education": [
+    {
+      "university": "Purdue University",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.83"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "job_title": "Data Scientist",
+      "start_date": "2023-09",
+      "end_date": "Present"
+    },
+    {
+      "company": "Figma",
+      "job_title": "Data Scientist",
+      "start_date": "2021-06",
+      "end_date": "2023-09"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "job_title": "Data Analyst",
+      "start_date": "2020-06",
+      "end_date": "2021-05"
+    },
+    {
+      "company": "Snowflake",
+      "job_title": "Data Analyst",
+      "start_date": "2016-09",
+      "end_date": "2020-03"
+    }
+  ],
+  "skills": [
+    "SQL",
+    "Julia",
+    "Scala",
+    "LlamaIndex",
+    "Scikit-learn",
+    "Claude API",
+    "OpenAI API",
+    "Airflow",
+    "Dagster",
+    "Weights & Biases",
+    "PostgreSQL",
+    "Pinecone",
+    "Redshift",
+    "Qdrant",
+    "Weaviate",
+    "Bedrock",
+    "AWS SageMaker",
+    "Azure ML",
+    "LLM Evaluation",
+    "RAG",
+    "Vector Databases"
+  ],
+  "projects": [
+    {
+      "name": "NLP Text Analyzer",
+      "description": "Designed BI Dashboard leveraging SQL microservices architecture with Julia for caching"
+    },
+    {
+      "name": "Anomaly Detection System",
+      "description": "Developed Predictive Analytics Platform using SQL, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "ML Model Training Pipeline",
+      "description": "Implemented Data Quality Monitor using SQL, achieving 99.9% uptime and handling 50k+ requests daily"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CSPO",
+      "issuer": "Scrum Alliance",
+      "date": "2023"
+    },
+    {
+      "name": "Meta Certified Digital Marketing Associate",
+      "issuer": "Meta",
+      "date": "2026"
+    },
+    {
+      "name": "AWS Certified Developer – Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2024"
+    }
+  ]
+}

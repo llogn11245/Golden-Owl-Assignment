@@ -1,0 +1,87 @@
+{
+  "name": "Mark Lee",
+  "email": "mark.lee@lee.dev",
+  "phone": "001-967-263-2016x328",
+  "location": "Port David, Brazil",
+  "education": [
+    {
+      "university": "Technion",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2014",
+      "gpa": "3.79"
+    },
+    {
+      "university": "Johns Hopkins University",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2013",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Notion",
+      "job_title": "React Native Developer",
+      "start_date": "2022-11",
+      "end_date": "Present"
+    },
+    {
+      "company": "InfraCore",
+      "job_title": "Mobile Developer",
+      "start_date": "2019-03",
+      "end_date": "2022-08"
+    },
+    {
+      "company": "ResumeAI",
+      "job_title": "React Native Developer",
+      "start_date": "2017-06",
+      "end_date": "2019-03"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "Kotlin",
+    "Dart",
+    "Objective-C",
+    "Expo",
+    "KMP",
+    "Android Studio",
+    "Xcode",
+    "App Center",
+    "Hive",
+    "SQLite",
+    "Realm",
+    "Firebase Firestore",
+    "Core Data",
+    "RevenueCat",
+    "Supabase",
+    "Firebase",
+    "Clean Architecture",
+    "Offline-First",
+    "CI/CD for Mobile"
+  ],
+  "projects": [
+    {
+      "name": "App Store Optimization",
+      "description": "Implemented App Analytics using TypeScript, achieving 99.9% uptime and handling 50k+ requests daily"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Basic Life Support (BLS)",
+      "issuer": "American Heart Association",
+      "date": "2021"
+    },
+    {
+      "name": "HubSpot Content Marketing Certification",
+      "issuer": "HubSpot",
+      "date": "2021"
+    },
+    {
+      "name": "Meta Certified Digital Marketing Associate",
+      "issuer": "Meta",
+      "date": "2024"
+    }
+  ]
+}

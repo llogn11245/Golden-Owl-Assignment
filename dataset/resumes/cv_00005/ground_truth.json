@@ -1,0 +1,84 @@
+{
+  "name": "Shannon Hernandez",
+  "email": "shannon.hernandez@yahoo.com",
+  "phone": "(669)216-6978",
+  "location": "Lake Nicoleview, Singapore",
+  "education": [
+    {
+      "university": "Columbia University",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": null
+    },
+    {
+      "university": "Carnegie Mellon University",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Figma",
+      "job_title": "Data Scientist",
+      "start_date": "2022-06",
+      "end_date": "Present"
+    },
+    {
+      "company": "CodeReview.io",
+      "job_title": "AI Product Engineer",
+      "start_date": "2021-01",
+      "end_date": "2022-04"
+    },
+    {
+      "company": "Airbnb",
+      "job_title": "ML Engineer",
+      "start_date": "2019-04",
+      "end_date": "2020-12"
+    }
+  ],
+  "skills": [
+    "Python",
+    "SQL",
+    "MATLAB",
+    "Scikit-learn",
+    "Hugging Face",
+    "OpenCV",
+    "JAX",
+    "LlamaIndex",
+    "Polars",
+    "Spark",
+    "MLflow",
+    "Weights & Biases",
+    "Snowflake",
+    "Pinecone",
+    "Weaviate",
+    "Redshift",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "Databricks",
+    "A/B Testing",
+    "RAG",
+    "Statistical Modeling",
+    "Deep Learning"
+  ],
+  "projects": [
+    {
+      "name": "Data Quality Monitor",
+      "description": "Implemented Data Quality Monitor using SQL, achieving 99.9% uptime and handling 50k+ requests daily"
+    },
+    {
+      "name": "A/B Testing Framework",
+      "description": "Implemented Data Quality Monitor using MATLAB, achieving 99.9% uptime and handling 50k+ requests daily"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2022"
+    }
+  ]
+}

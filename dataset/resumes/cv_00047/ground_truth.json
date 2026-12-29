@@ -1,0 +1,58 @@
+{
+  "name": "Nicholas Edwards",
+  "email": "nicholas.edwards@gmail.com",
+  "phone": "245-727-1111x61528",
+  "location": "South Michaelchester, India",
+  "education": [
+    {
+      "university": "Duke University School of Medicine",
+      "degree": "M.S.N.",
+      "field_of_study": "Nursing Leadership",
+      "graduation_date": "2019",
+      "gpa": "2.92"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Figma",
+      "job_title": "Pharmacy Technician",
+      "start_date": "2025-01",
+      "end_date": "Present"
+    },
+    {
+      "company": "PipelineIO",
+      "job_title": "Healthcare Administrator",
+      "start_date": "2022-08",
+      "end_date": "2025-01"
+    }
+  ],
+  "skills": [
+    "SQL",
+    "R",
+    "Cerner",
+    "HL7 FHIR",
+    "Meditech",
+    "Doximity",
+    "STATISTICA",
+    "REDCap",
+    "Tableau",
+    "SQL Server",
+    "PostgreSQL",
+    "AWS HealthLake",
+    "Azure Health Data Services",
+    "HIPAA Compliance",
+    "Quality Improvement",
+    "Patient Care",
+    "Vital Signs Monitoring",
+    "Medication Administration",
+    "Medical Terminology"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Registered Nurse (RN)",
+      "issuer": "State Board of Nursing",
+      "date": "2025"
+    }
+  ]
+}

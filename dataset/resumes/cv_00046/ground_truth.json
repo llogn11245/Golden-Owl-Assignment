@@ -1,0 +1,55 @@
+{
+  "name": "Lauren Joseph",
+  "email": "lauren.joseph@yahoo.com",
+  "phone": "(998)547-8961x1836",
+  "location": "Morganmouth, India",
+  "education": [
+    {
+      "university": "McGill University",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "job_title": "Help Desk Analyst",
+      "start_date": "2025-11",
+      "end_date": "Present"
+    },
+    {
+      "company": "Shopify",
+      "job_title": "Network Administrator",
+      "start_date": "2024-03",
+      "end_date": "2025-07"
+    },
+    {
+      "company": "Netflix",
+      "job_title": "System Administrator",
+      "start_date": "2021-06",
+      "end_date": "2024-03"
+    }
+  ],
+  "skills": [
+    "Python",
+    "VBA",
+    "Bash",
+    "SQL",
+    "PowerShell",
+    "SharePoint",
+    "Exchange",
+    "Zabbix",
+    "SolarWinds",
+    "MySQL",
+    "SQL Server",
+    "PostgreSQL",
+    "Azure",
+    "Google Workspace",
+    "ITIL",
+    "Incident Management"
+  ],
+  "projects": [],
+  "certifications": []
+}

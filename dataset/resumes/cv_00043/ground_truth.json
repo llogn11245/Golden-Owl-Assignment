@@ -1,0 +1,61 @@
+{
+  "name": "Samantha Bentley",
+  "email": "samantha.bentley@gmail.com",
+  "phone": "337-909-8593",
+  "location": "Debraville, Canada",
+  "education": [
+    {
+      "university": "Duke University School of Medicine",
+      "degree": "M.S.N.",
+      "field_of_study": "Nursing Leadership",
+      "graduation_date": "2017",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Google",
+      "job_title": "Physical Therapist",
+      "start_date": "2025-12",
+      "end_date": "Present"
+    },
+    {
+      "company": "SkillBridge",
+      "job_title": "Clinical Research Coordinator",
+      "start_date": "2022-02",
+      "end_date": "2025-11"
+    },
+    {
+      "company": "Palantir",
+      "job_title": "Registered Nurse",
+      "start_date": "2019-04",
+      "end_date": "2021-10"
+    }
+  ],
+  "skills": [
+    "R",
+    "Meditech",
+    "Epic EHR",
+    "Patient Charting",
+    "Doximity",
+    "HIPAA Compliance Tools",
+    "SQL Server",
+    "PostgreSQL",
+    "AWS HealthLake",
+    "Azure Health Data Services",
+    "Infection Control",
+    "Quality Improvement",
+    "Clinical Documentation",
+    "Triage",
+    "Clinical Assessment",
+    "Medical Terminology"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Basic Life Support (BLS)",
+      "issuer": "American Heart Association",
+      "date": "2023"
+    }
+  ]
+}

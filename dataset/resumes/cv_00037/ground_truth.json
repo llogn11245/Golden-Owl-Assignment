@@ -1,0 +1,86 @@
+{
+  "name": "Roberta Hughes",
+  "email": "roberta.hughes@protonmail.com",
+  "phone": "+1-427-802-8951x71870",
+  "location": "North Terrance, France",
+  "education": [
+    {
+      "university": "NYU Stern School of Business",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2014",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "job_title": "Server-Side Developer",
+      "start_date": "2026-02",
+      "end_date": "Present"
+    },
+    {
+      "company": "Vercel",
+      "job_title": "Backend Developer",
+      "start_date": "2021-02",
+      "end_date": "2025-08"
+    },
+    {
+      "company": "Spotify",
+      "job_title": "API Developer",
+      "start_date": "2018-11",
+      "end_date": "2020-11"
+    },
+    {
+      "company": "Apple",
+      "job_title": "Backend Developer",
+      "start_date": "2016-12",
+      "end_date": "2018-10"
+    }
+  ],
+  "skills": [
+    "PHP",
+    "Kotlin",
+    "TypeScript",
+    "Java",
+    "LangChain",
+    "NestJS",
+    "Gin",
+    "ASP.NET",
+    "Elasticsearch",
+    "DynamoDB",
+    "Neon",
+    "SQLite",
+    "PostgreSQL",
+    "Jenkins",
+    "GitHub Actions",
+    "RabbitMQ",
+    "Fly.io",
+    "Heroku",
+    "DigitalOcean",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Claude API",
+    "Anthropic",
+    "Replicate",
+    "CI/CD",
+    "Scrum"
+  ],
+  "projects": [
+    {
+      "name": "Search Engine",
+      "description": "Developed File Processing Service using PHP, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "Database Proxy",
+      "description": "Designed and implemented API Gateway with NestJS, integrating with LangChain for seamless data flow"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Information Security Manager (CISM)",
+      "issuer": "ISACA",
+      "date": "2026"
+    }
+  ]
+}

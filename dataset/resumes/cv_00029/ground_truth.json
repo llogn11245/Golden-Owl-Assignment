@@ -1,0 +1,81 @@
+{
+  "name": "Vincent King",
+  "email": "vincent.king@gmail.com",
+  "phone": "511.367.1902x2941",
+  "location": "Obrienbury, UK",
+  "education": [
+    {
+      "university": "Georgia Tech",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": null
+    },
+    {
+      "university": "University of Southern California",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "job_title": "UX Designer",
+      "start_date": "2025-02",
+      "end_date": "Present"
+    },
+    {
+      "company": "TechFlow AI",
+      "job_title": "Visual Designer",
+      "start_date": "2024-05",
+      "end_date": "2025-01"
+    },
+    {
+      "company": "CloudNova",
+      "job_title": "UI Designer",
+      "start_date": "2021-08",
+      "end_date": "2024-03"
+    }
+  ],
+  "skills": [
+    "CSS",
+    "JavaScript",
+    "Python",
+    "InVision",
+    "Sketch",
+    "Framer",
+    "Adobe XD",
+    "Figma",
+    "Maze",
+    "Storybook",
+    "Firebase",
+    "Cloudflare",
+    "Netlify",
+    "Vercel",
+    "Design Systems",
+    "User Research"
+  ],
+  "projects": [
+    {
+      "name": "Motion Design",
+      "description": "Built Brand Identity using InVision and Figma, enabling automated processing and improving efficiency by 40%"
+    },
+    {
+      "name": "Accessibility Guidelines",
+      "description": "Implemented Icon Library using Figma, achieving 99.9% uptime and handling 50k+ requests daily"
+    },
+    {
+      "name": "Design Tokens",
+      "description": "Built Design System with Sketch and Figma, serving 10,000+ daily active users"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Solutions Architect Expert",
+      "issuer": "Microsoft",
+      "date": "2021"
+    }
+  ]
+}

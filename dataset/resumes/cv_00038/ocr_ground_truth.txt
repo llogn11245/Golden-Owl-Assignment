@@ -1,0 +1,145 @@
+Nathan Malone
+Cybersecurity
+
+C O N TA C T
+
+Profile
+
+Engineering leader with deep technical background in Bash, Rust, and
+OWASP ZAP. 9 years of experience delivering enterprise-scale solutions.
+
+@ nathan.malone@outlook.com
+
+Experience
+
+T +1-309-313-4316
+
+L
+
+in
+
+Jacksonport, Singapore
+
+https://linkedin.com/in/nathan-
+malone
+
+GH https://github.com/nathanmalone
+
+S K I L L S
+
+Bash
+
+Rust
+
+OWASP ZAP
+
+Sigma
+
+Wireshark
+
+Splunk
+
+Hashicorp Vault
+
+PostgreSQL
+
+Elasticsearch
+
+MongoDB
+
+Redis
+
+AWS Security Hub
+
+Azure Sentinel
+
+GCP Security Command Center
+
+OWASP Top 10
+
+Zero Trust Architecture
+
+C E RT I F I C AT I O N S
+
+Scrum Master (CSM)
+Scrum Alliance
+Six Sigma Green Belt
+ASQ
+OSCP
+Offensive Security
+
+O T H E R
+
+References available upon request
+French (Conversational)
+
+AppSec Engineer
+DeployFast
+Built secure CI/CD pipeline using CrowdStrike, preventing 50000+ security
+issues
+Created vulnerability management program using CrowdStrike, reducing
+CVEs by 35%
+Built incident response automation using CrowdStrike, reducing recovery
+time by 46%
+
+2025-06 — Present
+
+AppSec Engineer
+Netflix
+Implemented security monitoring using Threat Modeling, detecting 5000+
+threats
+Built secure CI/CD pipeline using Threat Modeling, preventing 500+ security
+issues
+Implemented security monitoring using Nmap, detecting 5000+ threats
+
+2021-11 — 2025-05
+
+Penetration Tester
+Vercel
+Designed zero-trust architecture using PowerShell, securing 10000+
+endpoints
+Built secure CI/CD pipeline using Snort, preventing 10000+ security issues
+Implemented encryption solution using Angular, protecting 50000+ records
+Designed zero-trust architecture using PowerShell, securing 5000+
+endpoints
+
+2019-08 — 2021-07
+
+Security Architect
+ScaleGrid
+Built security automation using Hashicorp Vault, reducing incident response
+time by 67%
+Built security automation using Hashicorp Vault, reducing incident response
+time by 37%
+Created security awareness training using Incident Response, reducing
+phishing clicks by 18%
+
+2017-06 — 2019-08
+
+Education
+
+B.Eng. in Data Science
+Columbia University
+
+M.Eng. in Information Technology
+Tsinghua University
+
+Projects
+
+2016
+
+2013
+
+Security Audit System
+Built Security Awareness Training using Bash and Splunk, enabling
+automated processing and improving efficiency by 40%
+
+Encryption Utility
+Designed Incident Response Platform leveraging Sigma microservices
+architecture with Splunk for caching
+
+Incident Response Platform
+Built Security Audit System with Wireshark and Bash, serving 10,000+ daily
+active users
+
+

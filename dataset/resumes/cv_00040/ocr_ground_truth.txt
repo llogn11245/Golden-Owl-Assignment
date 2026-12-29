@@ -1,0 +1,123 @@
+Adam Ballard
+
+Finance / Accounting
+
+CONTACT
+
+adam.ballard@outlook.com
+882-917-5946x4743
+East Patrickstad, Singapore
+https://linkedin.com/in/adam-ballard
+https://github.com/adamballard
+
+SKILLS
+
+SAP FI/CO
+
+Budgeting & Forecasting
+
+Alteryx
+
+Anaplan
+
+FactSet
+
+SAP
+
+Tableau
+
+SQL Server
+
+PostgreSQL
+
+Azure
+
+GCP
+
+AWS
+
+Risk Management
+
+Scenario Planning
+
+Audit Preparation
+
+Cost Accounting
+
+IFRS M&A Analysis
+
+Internal Controls
+
+KPI Reporting
+
+Financial Statements Analysis
+
+CERTIFICATIONS
+
+FP&A Certified Corporate Financial
+Planning & Analysis Professional
+AFP, 2023
+
+ADDITIONAL
+
+Hackathon 1st Place — IEEE 2021
+Reading financial news
+
+Profile
+
+Accomplished corporate finance leader with 12+ years of experience
+leading financial analysis initiatives and developing high-performing
+teams.
+
+Experience
+
+Investment Analyst
+TechFlow AI
+Designed cost-reduction program across budget cycles, saving 97K
+annually
+Managed budgeting and forecasting process, improving forecast
+accuracy by 29%
+
+2023-02 — Present
+
+FP&A Analyst
+Cloudflare
+Designed KPI dashboards for FP&A reporting, tracking 14 financial
+metrics in SAP
+Designed three-statement models and board reporting for cost-reduction
+programs using Alteryx
+Improved monthly close and variance analysis in Excel, surfacing 362K in
+cost savings
+
+2018-09 — 2022-09
+
+FP&A Analyst
+CodeReview.io
+Built budgeting and forecasting process, improving forecast accuracy by
+25%
+Owned cost-reduction program across financial reporting, saving 305K
+annually
+Designed scenario models in AWS, supporting pricing and investment
+decisions
+
+2014-05 — 2018-03
+
+Education
+
+M.Acc. in Accounting
+Wharton School, University of Pennsylvania
+
+B.Sc. in Finance
+Columbia Business School
+
+Projects
+
+2014
+
+2014
+
+Risk Register
+Created Close Process Automation leveraging Audit Preparation for core
+functionality and SAP FI/CO for optimization
+
+

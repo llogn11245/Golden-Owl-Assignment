@@ -1,0 +1,78 @@
+{
+  "name": "Angela Patterson",
+  "email": "angela.patterson@patterson.dev",
+  "phone": "820.646.5375x564",
+  "location": "South Andrewside, UAE",
+  "education": [
+    {
+      "university": "University of Melbourne",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.97"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "job_title": "NLP Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present"
+    },
+    {
+      "company": "Netflix",
+      "job_title": "AI Product Engineer",
+      "start_date": "2023-06",
+      "end_date": "2025-08"
+    },
+    {
+      "company": "OpenAI",
+      "job_title": "AI Product Engineer",
+      "start_date": "2019-07",
+      "end_date": "2023-04"
+    }
+  ],
+  "skills": [
+    "Julia",
+    "MATLAB",
+    "Python",
+    "Claude API",
+    "OpenAI API",
+    "XGBoost",
+    "Dagster",
+    "Polars",
+    "Pandas",
+    "DVC",
+    "PostgreSQL",
+    "Pinecone",
+    "GCP Vertex AI",
+    "Azure ML",
+    "AWS SageMaker",
+    "Bedrock",
+    "Computer Vision",
+    "Vector Databases"
+  ],
+  "projects": [
+    {
+      "name": "Predictive Analytics Platform",
+      "description": "Built Computer Vision System with Python and MATLAB, serving 10,000+ daily active users"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "date": "2021"
+    },
+    {
+      "name": "Certified Digital Marketing Professional (CDMP)",
+      "issuer": "Digital Marketing Institute",
+      "date": "2020"
+    },
+    {
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2022"
+    }
+  ]
+}

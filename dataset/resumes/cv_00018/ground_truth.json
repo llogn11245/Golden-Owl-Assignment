@@ -1,0 +1,70 @@
+{
+  "name": "Kayla Cruz",
+  "email": "kayla.cruz@outlook.com",
+  "phone": "001-734-806-0883",
+  "location": "Lake Samanthamouth, France",
+  "education": [
+    {
+      "university": "Erasmus University Rotterdam",
+      "degree": "B.A.",
+      "field_of_study": "Marketing",
+      "graduation_date": "2024",
+      "gpa": "2.94"
+    },
+    {
+      "university": "Michigan State University",
+      "degree": "B.B.A.",
+      "field_of_study": "Business Administration",
+      "graduation_date": "2020",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Notion",
+      "job_title": "SEO Specialist",
+      "start_date": "2024-05",
+      "end_date": "Present"
+    }
+  ],
+  "skills": [
+    "LinkedIn Campaign Manager",
+    "HubSpot",
+    "Adobe Analytics",
+    "Moz",
+    "Snowflake",
+    "BigQuery",
+    "PostgreSQL",
+    "AWS",
+    "Adobe Experience Cloud",
+    "GCP",
+    "Attribution Modeling",
+    "Email Marketing",
+    "A/B Testing",
+    "Brand Positioning",
+    "Market Research",
+    "Media Buying"
+  ],
+  "projects": [
+    {
+      "name": "Brand Refresh",
+      "description": "Built Integrated Campaign Launch using Brand Positioning and Moz, enabling automated processing and improving efficiency by 40%"
+    },
+    {
+      "name": "Webinar Series",
+      "description": "Created Product Launch Campaign leveraging Brand Positioning for core functionality and HubSpot for optimization"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HubSpot Content Marketing Certification",
+      "issuer": "HubSpot",
+      "date": "2020"
+    },
+    {
+      "name": "Meta Certified Digital Marketing Associate",
+      "issuer": "Meta",
+      "date": "2021"
+    }
+  ]
+}

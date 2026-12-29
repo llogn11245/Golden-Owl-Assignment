@@ -1,0 +1,72 @@
+{
+  "name": "Deborah Figueroa",
+  "email": "deborah.figueroa@gmail.com",
+  "phone": "+1-768-401-1280",
+  "location": "Andersonport, Netherlands",
+  "education": [
+    {
+      "university": "UT Austin",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "job_title": "NLP Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present"
+    },
+    {
+      "company": "Apple",
+      "job_title": "LLM Engineer",
+      "start_date": "2019-11",
+      "end_date": "2023-09"
+    },
+    {
+      "company": "CloudNova",
+      "job_title": "NLP Engineer",
+      "start_date": "2017-10",
+      "end_date": "2019-05"
+    },
+    {
+      "company": "Supabase",
+      "job_title": "ML Engineer",
+      "start_date": "2016-10",
+      "end_date": "2017-07"
+    }
+  ],
+  "skills": [
+    "Python",
+    "Go",
+    "R",
+    "Scala",
+    "JAX",
+    "LlamaIndex",
+    "Dagster",
+    "Weights & Biases",
+    "ChromaDB",
+    "Snowflake",
+    "MongoDB",
+    "PostgreSQL",
+    "Redshift",
+    "GCP Vertex AI",
+    "Hugging Face Endpoints",
+    "Databricks",
+    "Vector Databases",
+    "MLOps",
+    "NLP",
+    "LLM Evaluation",
+    "Feature Engineering"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Information Security Manager (CISM)",
+      "issuer": "ISACA",
+      "date": "2025"
+    }
+  ]
+}

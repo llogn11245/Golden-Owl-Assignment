@@ -1,0 +1,73 @@
+{
+  "name": "Michael Turner",
+  "email": "michael.turner@protonmail.com",
+  "phone": "+1-991-390-5865x18506",
+  "location": "Yumouth, UK",
+  "education": [
+    {
+      "university": "Yale Law School",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": null
+    },
+    {
+      "university": "University of Washington",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2021",
+      "gpa": "3.81"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Notion",
+      "job_title": "Software Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present"
+    },
+    {
+      "company": "DeployFast",
+      "job_title": "Platform Engineer",
+      "start_date": "2021-12",
+      "end_date": "2022-09"
+    }
+  ],
+  "skills": [
+    "Python",
+    "C#",
+    "Ruby",
+    "Flask",
+    "ASP.NET",
+    "FastAPI",
+    "LlamaIndex",
+    "Spring Boot",
+    "MySQL",
+    "MongoDB",
+    "PlanetScale",
+    "GitHub Actions",
+    "gRPC",
+    "Cloudflare",
+    "Heroku",
+    "Render",
+    "GCP",
+    "Azure OpenAI",
+    "OpenAI API",
+    "CI/CD",
+    "LLM Integration",
+    "Event-Driven Architecture",
+    "REST API Design",
+    "GraphQL"
+  ],
+  "projects": [
+    {
+      "name": "Database Proxy",
+      "description": "Developed User Management API using Spring Boot, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "Cache Layer",
+      "description": "Developed User Management API using LlamaIndex, reducing processing time by 60% through algorithmic improvements"
+    }
+  ],
+  "certifications": []
+}

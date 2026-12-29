@@ -1,0 +1,109 @@
+Matthew Morales DDS
+
+Email:
+
+matthew.morales.dds@protonmail.com Phone:
+
+2719545168
+
+Location:
+
+Brownhaven, India
+
+LinkedIn:
+
+https://
+linkedin.com/
+in/matthew-
+morales-dds
+
+PROFESSIONAL SUMMARY
+
+Engineering leader with deep technical background in C#, Python, and Ruby. 11 years of
+experience delivering enterprise-scale solutions.
+
+EMPLOYMENT HISTORY
+
+2022-06 – Present
+
+2020-12 – 2022-04
+
+2018-08 – 2020-06
+
+2015-01 – 2018-04
+
+EDUCATION
+
+2014
+
+2015
+
+TECHNICAL SKILLS
+
+Test Automation Engineer at Shopify
+Built security testing automation using Test Planning, finding
+1000+ vulnerabilities Developed API testing framework using
+Playwright, testing 5000+ endpoints
+
+QA Lead at Spotify
+Built security testing automation using Jira, finding 100+
+vulnerabilities Created test reporting dashboard using Ruby,
+tracking 5000+ test metrics Created test reporting dashboard
+using Ruby, tracking 50000+ test metrics Implemented shift-left
+testing using Test Planning, reducing bug escape rate by 38%
+
+QA Lead at Confluent
+Developed API testing framework using JUnit, testing 10000+
+endpoints Built accessibility testing using JUnit, ensuring
+compliance for 100+ pages
+
+QA Lead at NeuroLink Labs
+Built accessibility testing using Cypress, ensuring compliance
+for 50000+ pages Implemented shift-left testing using SoapUI,
+reducing bug escape rate by 59% Developed test automation
+framework using PostgreSQL, achieving 17% automation coverage
+Developed test automation framework using Cypress, achieving 31%
+automation coverage
+
+M.Tech. in Artificial Intelligence, Georgetown University Law
+Center
+
+M.Sc. in Electrical Engineering, University of Toronto — GPA:
+3.52
+
+C#
+
+PyTest
+
+JUnit
+
+Python
+
+TestNG
+
+BrowserStack
+
+Ruby
+
+Playwright
+
+JMeter
+
+JavaScript
+
+Selenium
+
+Git
+
+CERTIFICATIONS
+
+2026
+
+Certified Information Privacy Professional (CIPP/US) — IAPP
+
+ADDITIONAL
+
+PUBLICATION: "Performance material kind appear environment capital explain thing" —
+ArXiv 2023
+
+

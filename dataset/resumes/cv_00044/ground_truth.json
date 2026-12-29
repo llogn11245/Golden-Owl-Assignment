@@ -1,0 +1,74 @@
+{
+  "name": "Trevor Foley",
+  "email": "trevor.foley@gmail.com",
+  "phone": "958-350-6431",
+  "location": "Lake Danielle, Singapore",
+  "education": [
+    {
+      "university": "EPFL",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "job_title": "Server-Side Developer",
+      "start_date": "2025-05",
+      "end_date": "Present"
+    },
+    {
+      "company": "CloudNova",
+      "job_title": "Software Engineer",
+      "start_date": "2023-01",
+      "end_date": "2025-01"
+    }
+  ],
+  "skills": [
+    "Rust",
+    "Kotlin",
+    "Spring Boot",
+    "FastAPI",
+    "SQLite",
+    "MongoDB",
+    "Neon",
+    "Supabase",
+    "Jenkins",
+    "Nginx",
+    "GCP",
+    "Vercel",
+    "Railway",
+    "Heroku",
+    "Render",
+    "Claude API",
+    "OpenAI API",
+    "Replicate",
+    "Hugging Face",
+    "Google Gemini",
+    "TDD",
+    "GraphQL",
+    "REST API Design",
+    "Agile",
+    "CI/CD"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Registered Nurse (RN)",
+      "issuer": "State Board of Nursing",
+      "date": "2023"
+    },
+    {
+      "name": "Scrum Master (CSM)",
+      "issuer": "Scrum Alliance",
+      "date": "2021"
+    },
+    {
+      "name": "Professional Scrum Master (PSM)",
+      "issuer": "Scrum.org",
+      "date": "2021"
+    }
+  ]
+}

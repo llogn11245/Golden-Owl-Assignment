@@ -1,0 +1,72 @@
+Joseph Knight
+
+joseph.knight@outlook.com | (422)519-6937 | Littlemouth, Netherlands | https://github.com/
+josephknight
+
+SUMMARY
+
+Distinguished technologist with 12 years shaping frontend engineering practice. Deep expertise in
+Dart, Python, Next.js and proven ability to influence C-level decisions.
+
+WORK EXPERIENCE
+
+Full-Stack Developer
+PipelineIO (internship)
+
+2023-04 — Present
+
+Created accessible UI components using Tailwind CSS, achieving WCAG AA compliance
+Built interactive data visualizations using JavaScript, serving 500+ daily users
+
+Full-Stack Developer
+ParseLab (full-time)
+
+2020-09 — 2023-04
+
+Implemented state management solution using Netlify, reducing API calls by 16%
+Developed design system using Supabase, standardizing UI across 10000+ applications
+Developed design system using Netlify, standardizing UI across 5000+ applications
+
+React Developer
+Uber (full-time)
+
+2015-09 — 2020-03
+
+Built real-time collaboration features using Astro, serving 50000+ concurrent users
+Implemented automated testing framework using Astro, achieving 52% code coverage
+
+React Developer
+Block (contract)
+
+2014-06 — 2015-09
+
+Built reusable component library using Prettier, used by 50000+ developers
+Implemented state management solution using Prettier, reducing API calls by 43%
+
+EDUCATION
+
+Ph.D. in Software Engineering
+Georgia Tech — GPA: 2.88
+
+M.Tech. in Software Engineering
+Georgetown University Law Center — GPA: 3.70
+
+SKILLS
+
+2011
+
+2013
+
+Dart, Python, Next.js, Angular, Playwright, ESLint, PostgreSQL, IndexedDB, Supabase,
+MongoDB, AWS Amplify, Render, Netlify, Vercel, Component-Driven Development,
+Progressive Web Apps, Agile, Responsive Design
+
+CERTIFICATIONS
+
+CPA (Certified Public Accountant) — AICPA (2025)
+
+ADDITIONAL
+
+Award: Best Paper Award — MLH 2021
+
+

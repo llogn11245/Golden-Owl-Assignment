@@ -1,0 +1,78 @@
+{
+  "name": "Kristen Lee",
+  "email": "kristen.lee@gmail.com",
+  "phone": "+1-762-999-4680x44369",
+  "location": "Ramosborough, UK",
+  "education": [
+    {
+      "university": "Erasmus University Rotterdam",
+      "degree": "B.B.A.",
+      "field_of_study": "Business Administration",
+      "graduation_date": "2019",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "job_title": "SEO Specialist",
+      "start_date": "2024-08",
+      "end_date": "Present"
+    },
+    {
+      "company": "Apple",
+      "job_title": "Brand Manager",
+      "start_date": "2021-06",
+      "end_date": "2024-08"
+    }
+  ],
+  "skills": [
+    "Python",
+    "Google Ads",
+    "LinkedIn Campaign Manager",
+    "Mailchimp",
+    "Meta Ads Manager",
+    "Braze",
+    "Buffer",
+    "Ahrefs",
+    "BigQuery",
+    "Snowflake",
+    "PostgreSQL",
+    "AWS",
+    "Adobe Experience Cloud",
+    "GCP",
+    "Attribution Modeling",
+    "PR & Communications",
+    "SEM",
+    "Email Marketing",
+    "Content Strategy",
+    "Customer Segmentation",
+    "Market Research"
+  ],
+  "projects": [
+    {
+      "name": "Email Nurture Series",
+      "description": "Developed Social Media Playbook using Content Strategy, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "Customer Referral Program",
+      "description": "Created Influencer Partnership leveraging Buffer for core functionality and SEM for optimization"
+    },
+    {
+      "name": "Landing Page Optimization",
+      "description": "Designed Email Nurture Series leveraging Attribution Modeling microservices architecture with Mailchimp for caching"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Semrush SEO Toolkit Certification",
+      "issuer": "Semrush",
+      "date": "2025"
+    },
+    {
+      "name": "Certified Digital Marketing Professional (CDMP)",
+      "issuer": "Digital Marketing Institute",
+      "date": "2021"
+    }
+  ]
+}

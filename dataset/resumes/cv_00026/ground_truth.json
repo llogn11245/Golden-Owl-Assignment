@@ -1,0 +1,70 @@
+{
+  "name": "Lisa Gillespie",
+  "email": "lisa.gillespie@yahoo.com",
+  "phone": "001-877-769-4531x47379",
+  "location": "South Melissaburgh, Brazil",
+  "education": [
+    {
+      "university": "UC Berkeley",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": null
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "job_title": "Product Manager",
+      "start_date": "2023-09",
+      "end_date": "Present"
+    },
+    {
+      "company": "Salesforce",
+      "job_title": "Product Owner",
+      "start_date": "2022-06",
+      "end_date": "2023-03"
+    },
+    {
+      "company": "HashiCorp",
+      "job_title": "VP of Product",
+      "start_date": "2021-05",
+      "end_date": "2022-01"
+    }
+  ],
+  "skills": [
+    "R",
+    "JavaScript",
+    "SQL",
+    "Python",
+    "Confluence",
+    "Productboard",
+    "Aha!",
+    "Notion",
+    "Zoom",
+    "Miro",
+    "Mixpanel",
+    "Hotjar",
+    "Figma",
+    "MySQL",
+    "PostgreSQL",
+    "BigQuery",
+    "Snowflake",
+    "Azure",
+    "AWS",
+    "GCP",
+    "Roadmap Planning",
+    "Agile",
+    "Kanban",
+    "User Research",
+    "Scrum"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Azure Solutions Architect Expert",
+      "issuer": "Microsoft",
+      "date": "2024"
+    }
+  ]
+}

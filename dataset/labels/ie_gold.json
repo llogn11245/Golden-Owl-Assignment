@@ -1,0 +1,3852 @@
+{
+  "cv_00001": {
+    "name": "Michelle Miles",
+    "email": "michelle.miles@protonmail.com",
+    "phone": "(337)894-0265x42351",
+    "location": "West Melanieview, UAE",
+    "education": [
+      {
+        "university": "King's College London",
+        "degree": "M.Tech.",
+        "field_of_study": "Data Science",
+        "graduation_date": "2022",
+        "gpa": "3.36"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Anthropic",
+        "job_title": "Design Lead",
+        "start_date": "2025-04",
+        "end_date": "Present"
+      }
+    ],
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Figma",
+      "Framer",
+      "Adobe Creative Suite",
+      "Hotjar",
+      "Firebase",
+      "Vercel",
+      "Netlify",
+      "Cloudflare",
+      "User Research",
+      "Design Thinking",
+      "Usability Testing",
+      "Information Architecture",
+      "Accessibility (WCAG)"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Certified Compliance & Ethics Professional (CCEP)",
+        "issuer": "SCCE",
+        "date": "2023"
+      }
+    ]
+  },
+  "cv_00002": {
+    "name": "Monica Herrera",
+    "email": "monica.herrera@gmail.com",
+    "phone": "(518)349-5931x0341",
+    "location": "Ramirezstad, France",
+    "education": [
+      {
+        "university": "Harvard Medical School",
+        "degree": "M.S.N.",
+        "field_of_study": "Nursing Leadership",
+        "graduation_date": "2024",
+        "gpa": "3.56"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Confluent",
+        "job_title": "Physical Therapist",
+        "start_date": "2026-03",
+        "end_date": "Present"
+      }
+    ],
+    "skills": [
+      "Python",
+      "HL7 FHIR",
+      "Allscripts",
+      "Patient Charting",
+      "Doximity",
+      "REDCap",
+      "STATISTICA",
+      "SQL Server",
+      "PostgreSQL",
+      "Azure Health Data Services",
+      "AWS HealthLake",
+      "Triage",
+      "Care Coordination",
+      "Medication Administration",
+      "Clinical Assessment"
+    ],
+    "projects": [
+      {
+        "name": "Patient Care Protocol",
+        "description": "Implemented Clinical Trial Management using REDCap, achieving 99.9% uptime and handling 50k+ requests daily"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Medical Assistant (CMA)",
+        "issuer": "AAMA",
+        "date": "2021"
+      },
+      {
+        "name": "Epic Certified Professional",
+        "issuer": "Epic Systems",
+        "date": "2026"
+      },
+      {
+        "name": "Basic Life Support (BLS)",
+        "issuer": "American Heart Association",
+        "date": "2023"
+      }
+    ]
+  },
+  "cv_00003": {
+    "name": "Lisa Jackson",
+    "email": "lisa.jackson@gmail.com",
+    "phone": "001-832-676-4835x0305",
+    "location": "East Robinshire, Australia",
+    "education": [
+      {
+        "university": "NYU Stern School of Business",
+        "degree": "B.Sc.",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2018",
+        "gpa": "2.88"
+      },
+      {
+        "university": "Carnegie Mellon University",
+        "degree": "B.Sc.",
+        "field_of_study": "Information Technology",
+        "graduation_date": "2018",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Airbnb",
+        "job_title": "UI Engineer",
+        "start_date": "2025-04",
+        "end_date": "Present"
+      },
+      {
+        "company": "Tesla",
+        "job_title": "Web Developer",
+        "start_date": "2022-10",
+        "end_date": "2025-01"
+      },
+      {
+        "company": "Salesforce",
+        "job_title": "Frontend Developer",
+        "start_date": "2022-03",
+        "end_date": "2022-09"
+      },
+      {
+        "company": "Apple",
+        "job_title": "Full-Stack Developer",
+        "start_date": "2020-03",
+        "end_date": "2021-11"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Dart",
+      "CSS",
+      "Astro",
+      "Angular",
+      "Jest",
+      "Cypress",
+      "Figma",
+      "Prettier",
+      "Playwright",
+      "Supabase",
+      "MongoDB",
+      "Render",
+      "Vercel",
+      "Progressive Web Apps",
+      "Component-Driven Development",
+      "Accessibility (WCAG)",
+      "Responsive Design"
+    ],
+    "projects": [
+      {
+        "name": "SPA Framework",
+        "description": "Built UI Design System with Dart and Angular, serving 10,000+ daily active users"
+      },
+      {
+        "name": "Progressive Web App",
+        "description": "Built React Component Library using Dart and Playwright, enabling automated processing and improving efficiency by 40%"
+      },
+      {
+        "name": "Admin Panel",
+        "description": "Built E-commerce Platform with Cypress and CSS, serving 10,000+ daily active users"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Teaching Certificate",
+        "issuer": "State Department of Education",
+        "date": "2024"
+      }
+    ]
+  },
+  "cv_00004": {
+    "name": "Emily Rios",
+    "email": "emily.rios@yahoo.com",
+    "phone": "(772)542-3884x9696",
+    "location": "New Trevor, Germany",
+    "education": [
+      {
+        "university": "Teachers College, Columbia University",
+        "degree": "Ph.D.",
+        "field_of_study": "Education",
+        "graduation_date": "2022",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Spotify",
+        "job_title": "Curriculum Developer",
+        "start_date": "2025-07",
+        "end_date": "Present"
+      },
+      {
+        "company": "Anthropic",
+        "job_title": "University Lecturer",
+        "start_date": "2024-03",
+        "end_date": "2025-05"
+      }
+    ],
+    "skills": [
+      "HTML",
+      "Google Classroom",
+      "Moodle",
+      "Articulate Storyline",
+      "Tableau",
+      "Panopto",
+      "Turnitin",
+      "PostgreSQL",
+      "MySQL",
+      "Microsoft 365 Education",
+      "AWS",
+      "Google Workspace for Education",
+      "Instructional Design (ADDIE)",
+      "Blended Learning",
+      "Course Design",
+      "Accreditation Reporting",
+      "Faculty Development",
+      "Rubric Design",
+      "Lecture Delivery"
+    ],
+    "projects": [
+      {
+        "name": "Course Video Library",
+        "description": "Implemented Curriculum Redesign using Turnitin, achieving 99.9% uptime and handling 50k+ requests daily"
+      },
+      {
+        "name": "Competency-Based Program",
+        "description": "Developed Competency-Based Program using Google Classroom, reducing processing time by 60% through algorithmic improvements"
+      }
+    ],
+    "certifications": []
+  },
+  "cv_00005": {
+    "name": "Shannon Hernandez",
+    "email": "shannon.hernandez@yahoo.com",
+    "phone": "(669)216-6978",
+    "location": "Lake Nicoleview, Singapore",
+    "education": [
+      {
+        "university": "Columbia University",
+        "degree": "M.Eng.",
+        "field_of_study": "Electrical Engineering",
+        "graduation_date": "2018",
+        "gpa": null
+      },
+      {
+        "university": "Carnegie Mellon University",
+        "degree": "Ph.D.",
+        "field_of_study": "Cybersecurity",
+        "graduation_date": "2018",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Figma",
+        "job_title": "Data Scientist",
+        "start_date": "2022-06",
+        "end_date": "Present"
+      },
+      {
+        "company": "CodeReview.io",
+        "job_title": "AI Product Engineer",
+        "start_date": "2021-01",
+        "end_date": "2022-04"
+      },
+      {
+        "company": "Airbnb",
+        "job_title": "ML Engineer",
+        "start_date": "2019-04",
+        "end_date": "2020-12"
+      }
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "MATLAB",
+      "Scikit-learn",
+      "Hugging Face",
+      "OpenCV",
+      "JAX",
+      "LlamaIndex",
+      "Polars",
+      "Spark",
+      "MLflow",
+      "Weights & Biases",
+      "Snowflake",
+      "Pinecone",
+      "Weaviate",
+      "Redshift",
+      "Bedrock",
+      "Hugging Face Endpoints",
+      "Databricks",
+      "A/B Testing",
+      "RAG",
+      "Statistical Modeling",
+      "Deep Learning"
+    ],
+    "projects": [
+      {
+        "name": "Data Quality Monitor",
+        "description": "Implemented Data Quality Monitor using SQL, achieving 99.9% uptime and handling 50k+ requests daily"
+      },
+      {
+        "name": "A/B Testing Framework",
+        "description": "Implemented Data Quality Monitor using MATLAB, achieving 99.9% uptime and handling 50k+ requests daily"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Google Cloud Professional Data Engineer",
+        "issuer": "Google",
+        "date": "2022"
+      }
+    ]
+  },
+  "cv_00006": {
+    "name": "Gina Carter",
+    "email": "gina.carter@yahoo.com",
+    "phone": "(570)448-2814",
+    "location": "Kathrynside, UAE",
+    "education": [
+      {
+        "university": "Columbia University",
+        "degree": "B.Tech.",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2018",
+        "gpa": "3.13"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "HashiCorp",
+        "job_title": "AI Engineer",
+        "start_date": "2024-04",
+        "end_date": "Present"
+      },
+      {
+        "company": "Confluent",
+        "job_title": "Backend Developer",
+        "start_date": "2022-02",
+        "end_date": "2023-12"
+      },
+      {
+        "company": "Stripe",
+        "job_title": "AI Engineer",
+        "start_date": "2019-07",
+        "end_date": "2021-09"
+      }
+    ],
+    "skills": [
+      "C#",
+      "Python",
+      "Go",
+      "Ruby",
+      "Actix",
+      "FastAPI",
+      "Rails",
+      "MongoDB",
+      "PlanetScale",
+      "Git",
+      "ArgoCD",
+      "Fly.io",
+      "Cloudflare",
+      "Railway",
+      "Anthropic",
+      "Replicate",
+      "Hugging Face",
+      "Azure OpenAI",
+      "Agile",
+      "CI/CD"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Professional Scrum Master (PSM)",
+        "issuer": "Scrum.org",
+        "date": "2023"
+      }
+    ]
+  },
+  "cv_00007": {
+    "name": "Tammy Sellers",
+    "email": "tammy.sellers@protonmail.com",
+    "phone": "+1-357-901-5430x391",
+    "location": "Port Amandaberg, Australia",
+    "education": [
+      {
+        "university": "Georgia Tech",
+        "degree": "Ph.D.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2018",
+        "gpa": null
+      },
+      {
+        "university": "King's College London",
+        "degree": "B.Eng.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2017",
+        "gpa": "3.17"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Palantir",
+        "job_title": "Server-Side Developer",
+        "start_date": "2024-05",
+        "end_date": "Present"
+      },
+      {
+        "company": "Nvidia",
+        "job_title": "LLM Engineer",
+        "start_date": "2021-04",
+        "end_date": "2024-03"
+      },
+      {
+        "company": "InfraCore",
+        "job_title": "Platform Engineer",
+        "start_date": "2019-07",
+        "end_date": "2020-10"
+      }
+    ],
+    "skills": [
+      "C#",
+      "PHP",
+      "Rust",
+      "Spring Boot",
+      "LlamaIndex",
+      "FastAPI",
+      "MySQL",
+      "CockroachDB",
+      "PlanetScale",
+      "Neon",
+      "Helm",
+      "Ansible",
+      "Cloudflare",
+      "Fly.io",
+      "Azure",
+      "Anthropic",
+      "Hugging Face",
+      "Azure OpenAI",
+      "Event-Driven Architecture",
+      "Agile",
+      "GraphQL"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Cambridge CELTA",
+        "issuer": "Cambridge Assessment English",
+        "date": "2026"
+      },
+      {
+        "name": "Certified Information Security Manager (CISM)",
+        "issuer": "ISACA",
+        "date": "2023"
+      }
+    ]
+  },
+  "cv_00008": {
+    "name": "Tanya Campos",
+    "email": "tanya.campos@outlook.com",
+    "phone": "001-734-265-7871x331",
+    "location": "New Jeffrey, Singapore",
+    "education": [
+      {
+        "university": "UCL Institute of Education",
+        "degree": "B.Ed.",
+        "field_of_study": "Secondary Education",
+        "graduation_date": "2016",
+        "gpa": "3.28"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "PromptStack",
+        "job_title": "Curriculum Developer",
+        "start_date": "2023-09",
+        "end_date": "Present"
+      },
+      {
+        "company": "Amazon",
+        "job_title": "Academic Advisor",
+        "start_date": "2022-06",
+        "end_date": "2023-09"
+      },
+      {
+        "company": "PromptStack",
+        "job_title": "Academic Advisor",
+        "start_date": "2019-09",
+        "end_date": "2022-04"
+      },
+      {
+        "company": "Datadog",
+        "job_title": "Instructional Designer",
+        "start_date": "2015-11",
+        "end_date": "2019-07"
+      }
+    ],
+    "skills": [
+      "HTML",
+      "H5P",
+      "Google Classroom",
+      "Articulate Storyline",
+      "Moodle",
+      "Adobe Captivate",
+      "Tableau",
+      "Zoom",
+      "Gradescope",
+      "PowerPoint",
+      "PostgreSQL",
+      "MySQL",
+      "Microsoft 365 Education",
+      "Google Workspace for Education",
+      "AWS",
+      "Blended Learning",
+      "Student Assessment",
+      "Lesson Planning",
+      "Student Mentoring",
+      "Rubric Design",
+      "Course Design",
+      "Faculty Development"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "ISTE Certified Educator",
+        "issuer": "ISTE",
+        "date": "2025"
+      },
+      {
+        "name": "Cambridge CELTA",
+        "issuer": "Cambridge Assessment English",
+        "date": "2024"
+      },
+      {
+        "name": "Google Certified Educator Level 2",
+        "issuer": "Google",
+        "date": "2025"
+      }
+    ]
+  },
+  "cv_00009": {
+    "name": "Maria Brown",
+    "email": "maria.brown@gmail.com",
+    "phone": "001-551-333-3872x6247",
+    "location": "Mortonside, Japan",
+    "education": [
+      {
+        "university": "Stanford University",
+        "degree": "M.Tech.",
+        "field_of_study": "Electrical Engineering",
+        "graduation_date": "2017",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Shopify",
+        "job_title": "AI Engineer",
+        "start_date": "2023-11",
+        "end_date": "Present"
+      },
+      {
+        "company": "CodeReview.io",
+        "job_title": "Platform Engineer",
+        "start_date": "2020-08",
+        "end_date": "2023-10"
+      },
+      {
+        "company": "VectorDB Inc",
+        "job_title": "LLM Engineer",
+        "start_date": "2018-02",
+        "end_date": "2020-07"
+      }
+    ],
+    "skills": [
+      "Kotlin",
+      "Ruby",
+      "Go",
+      "Django",
+      "Actix",
+      "FastAPI",
+      "PostgreSQL",
+      "Elasticsearch",
+      "Cassandra",
+      "Kubernetes",
+      "Nginx",
+      "Jenkins",
+      "ArgoCD",
+      "Kafka",
+      "AWS",
+      "Azure",
+      "Heroku",
+      "DigitalOcean",
+      "Render",
+      "Hugging Face",
+      "Anthropic",
+      "Claude API",
+      "Google Gemini",
+      "Replicate",
+      "Microservices",
+      "Event-Driven Architecture",
+      "TDD",
+      "Scrum"
+    ],
+    "projects": [
+      {
+        "name": "Message Queue System",
+        "description": "Built File Processing Service with Django and Nginx, serving 10,000+ daily active users"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Information Privacy Professional (CIPP/US)",
+        "issuer": "IAPP",
+        "date": "2025"
+      }
+    ]
+  },
+  "cv_00010": {
+    "name": "Matthew Fernandez",
+    "email": "matthew.fernandez@protonmail.com",
+    "phone": "2134267736",
+    "location": "Smithfurt, Brazil",
+    "education": [
+      {
+        "university": "London School of Economics",
+        "degree": "M.Eng.",
+        "field_of_study": "Information Technology",
+        "graduation_date": "2015",
+        "gpa": "3.99"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Uber",
+        "job_title": "AI Engineer",
+        "start_date": "2023-07",
+        "end_date": "Present"
+      },
+      {
+        "company": "Figma",
+        "job_title": "Backend Developer",
+        "start_date": "2019-03",
+        "end_date": "2023-03"
+      },
+      {
+        "company": "ResumeAI",
+        "job_title": "AI Engineer",
+        "start_date": "2017-12",
+        "end_date": "2019-01"
+      },
+      {
+        "company": "Figma",
+        "job_title": "Backend Developer",
+        "start_date": "2015-03",
+        "end_date": "2017-09"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "C#",
+      "Rust",
+      "Go",
+      "FastAPI",
+      "Gin",
+      "Express.js",
+      "DynamoDB",
+      "Supabase",
+      "PostgreSQL",
+      "CockroachDB",
+      "MongoDB",
+      "Kafka",
+      "RabbitMQ",
+      "Docker",
+      "Ansible",
+      "Nginx",
+      "Fly.io",
+      "Cloudflare",
+      "Azure",
+      "Railway",
+      "Anthropic",
+      "Hugging Face",
+      "AWS Bedrock",
+      "Google Gemini",
+      "Claude API",
+      "Microservices",
+      "CI/CD",
+      "Event-Driven Architecture"
+    ],
+    "projects": [
+      {
+        "name": "Payment Processing System",
+        "description": "Developed User Management API using Go, reducing processing time by 60% through algorithmic improvements"
+      },
+      {
+        "name": "User Management API",
+        "description": "Designed Microservices Platform leveraging TypeScript microservices architecture with Express.js for caching"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Machine Learning",
+        "issuer": "Amazon Web Services",
+        "date": "2024"
+      }
+    ]
+  },
+  "cv_00011": {
+    "name": "Richard Gibson",
+    "email": "richard.gibson@yahoo.com",
+    "phone": "(987)423-4309x80500",
+    "location": "New Christopherburgh, Germany",
+    "education": [
+      {
+        "university": "Erasmus University Rotterdam",
+        "degree": "M.Sc.",
+        "field_of_study": "Integrated Marketing Communications",
+        "graduation_date": "2020",
+        "gpa": "3.48"
+      },
+      {
+        "university": "University of Southern California",
+        "degree": "M.B.A.",
+        "field_of_study": "Marketing Strategy",
+        "graduation_date": "2017",
+        "gpa": "3.69"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Airbnb",
+        "job_title": "SEO Specialist",
+        "start_date": "2024-06",
+        "end_date": "Present"
+      },
+      {
+        "company": "Supabase",
+        "job_title": "SEO Specialist",
+        "start_date": "2020-02",
+        "end_date": "2024-02"
+      }
+    ],
+    "skills": [
+      "SQL",
+      "HTML",
+      "Google Ads",
+      "HubSpot",
+      "Google Search Console",
+      "Hootsuite",
+      "Buffer",
+      "BigQuery",
+      "Snowflake",
+      "PostgreSQL",
+      "AWS",
+      "GCP",
+      "Adobe Experience Cloud",
+      "SEM",
+      "Marketing Funnel",
+      "SEO",
+      "PR & Communications",
+      "A/B Testing",
+      "Copywriting",
+      "Campaign Budgeting",
+      "Customer Segmentation",
+      "Media Buying"
+    ],
+    "projects": [
+      {
+        "name": "Email Nurture Series",
+        "description": "Built Landing Page Optimization using Campaign Budgeting and SEM, enabling automated processing and improving efficiency by 40%"
+      },
+      {
+        "name": "Landing Page Optimization",
+        "description": "Developed Email Nurture Series using Customer Segmentation, reducing processing time by 60% through algorithmic improvements"
+      },
+      {
+        "name": "Product Launch Campaign",
+        "description": "Built SEO Content Hub with HubSpot and Marketing Funnel, serving 10,000+ daily active users"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Meta Certified Digital Marketing Associate",
+        "issuer": "Meta",
+        "date": "2023"
+      }
+    ]
+  },
+  "cv_00012": {
+    "name": "Kristopher Harvey",
+    "email": "kristopher.harvey@yahoo.com",
+    "phone": "(799)385-4353x46247",
+    "location": "South Christineshire, Canada",
+    "education": [
+      {
+        "university": "University of Michigan",
+        "degree": "B.Tech.",
+        "field_of_study": "Cybersecurity",
+        "graduation_date": "2023",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Notion",
+        "job_title": "SDET",
+        "start_date": "2024-11",
+        "end_date": "Present"
+      }
+    ],
+    "skills": [
+      "C#",
+      "Python",
+      "Java",
+      "JavaScript",
+      "Ruby",
+      "JUnit",
+      "Selenium",
+      "Cypress",
+      "TestNG",
+      "Appium",
+      "Sauce Labs",
+      "Postman",
+      "Git",
+      "Redis",
+      "MySQL",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Security Testing",
+      "CI/CD Testing",
+      "Agile Testing",
+      "BDD"
+    ],
+    "projects": [
+      {
+        "name": "Mobile Testing",
+        "description": "Created Test Data Generator leveraging Selenium for core functionality and Cypress for optimization"
+      },
+      {
+        "name": "Performance Testing Suite",
+        "description": "Created Performance Testing Suite leveraging Python for core functionality and Ruby for optimization"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "SHRM-CP",
+        "issuer": "SHRM",
+        "date": "2020"
+      },
+      {
+        "name": "Google Analytics Certification",
+        "issuer": "Google",
+        "date": "2026"
+      }
+    ]
+  },
+  "cv_00013": {
+    "name": "Sherry Wood",
+    "email": "sherry.wood@outlook.com",
+    "phone": "(378)449-8084",
+    "location": "Darrellville, Brazil",
+    "education": [
+      {
+        "university": "University of Waterloo",
+        "degree": "B.Tech.",
+        "field_of_study": "Cybersecurity",
+        "graduation_date": "2016",
+        "gpa": null
+      },
+      {
+        "university": "McGill University",
+        "degree": "M.Tech.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2016",
+        "gpa": "3.70"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "PipelineIO",
+        "job_title": "AI Engineer",
+        "start_date": "2024-05",
+        "end_date": "Present"
+      },
+      {
+        "company": "HashiCorp",
+        "job_title": "Backend Developer",
+        "start_date": "2021-11",
+        "end_date": "2024-01"
+      },
+      {
+        "company": "Tesla",
+        "job_title": "Software Engineer",
+        "start_date": "2017-02",
+        "end_date": "2021-08"
+      }
+    ],
+    "skills": [
+      "PHP",
+      "TypeScript",
+      "C#",
+      "Node.js",
+      "LlamaIndex",
+      "LangChain",
+      "Supabase",
+      "Elasticsearch",
+      "Git",
+      "Kafka",
+      "Nginx",
+      "Jenkins",
+      "Heroku",
+      "Railway",
+      "DigitalOcean",
+      "Azure",
+      "Fly.io",
+      "Anthropic",
+      "AWS Bedrock",
+      "Google Gemini",
+      "Replicate",
+      "Agile",
+      "Scrum"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "HashiCorp Terraform Associate",
+        "issuer": "HashiCorp",
+        "date": "2023"
+      }
+    ]
+  },
+  "cv_00014": {
+    "name": "Brittney Campbell",
+    "email": "brittney.campbell@outlook.com",
+    "phone": "853.648.7401",
+    "location": "North Matthewberg, India",
+    "education": [
+      {
+        "university": "MIT",
+        "degree": "M.Sc.",
+        "field_of_study": "Cybersecurity",
+        "graduation_date": "2016",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Datadog",
+        "job_title": "Data Analyst",
+        "start_date": "2024-05",
+        "end_date": "Present"
+      },
+      {
+        "company": "ResumeAI",
+        "job_title": "AI Engineer",
+        "start_date": "2021-09",
+        "end_date": "2024-01"
+      },
+      {
+        "company": "Twilio",
+        "job_title": "Data Scientist",
+        "start_date": "2018-03",
+        "end_date": "2021-06"
+      }
+    ],
+    "skills": [
+      "R",
+      "SQL",
+      "Go",
+      "MATLAB",
+      "OpenCV",
+      "PyTorch",
+      "Airflow",
+      "Spark",
+      "DVC",
+      "NumPy",
+      "ChromaDB",
+      "Snowflake",
+      "Pinecone",
+      "Qdrant",
+      "AWS SageMaker",
+      "Databricks",
+      "Lambda Labs",
+      "GCP Vertex AI",
+      "NLP",
+      "Deep Learning",
+      "A/B Testing",
+      "Prompt Engineering"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "OSCP",
+        "issuer": "Offensive Security",
+        "date": "2020"
+      }
+    ]
+  },
+  "cv_00015": {
+    "name": "Deborah Figueroa",
+    "email": "deborah.figueroa@gmail.com",
+    "phone": "+1-768-401-1280",
+    "location": "Andersonport, Netherlands",
+    "education": [
+      {
+        "university": "UT Austin",
+        "degree": "M.Sc.",
+        "field_of_study": "Mathematics",
+        "graduation_date": "2016",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "PipelineIO",
+        "job_title": "NLP Engineer",
+        "start_date": "2024-01",
+        "end_date": "Present"
+      },
+      {
+        "company": "Apple",
+        "job_title": "LLM Engineer",
+        "start_date": "2019-11",
+        "end_date": "2023-09"
+      },
+      {
+        "company": "CloudNova",
+        "job_title": "NLP Engineer",
+        "start_date": "2017-10",
+        "end_date": "2019-05"
+      },
+      {
+        "company": "Supabase",
+        "job_title": "ML Engineer",
+        "start_date": "2016-10",
+        "end_date": "2017-07"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Go",
+      "R",
+      "Scala",
+      "JAX",
+      "LlamaIndex",
+      "Dagster",
+      "Weights & Biases",
+      "ChromaDB",
+      "Snowflake",
+      "MongoDB",
+      "PostgreSQL",
+      "Redshift",
+      "GCP Vertex AI",
+      "Hugging Face Endpoints",
+      "Databricks",
+      "Vector Databases",
+      "MLOps",
+      "NLP",
+      "LLM Evaluation",
+      "Feature Engineering"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Certified Information Security Manager (CISM)",
+        "issuer": "ISACA",
+        "date": "2025"
+      }
+    ]
+  },
+  "cv_00016": {
+    "name": "Jennifer Oliver",
+    "email": "jennifer.oliver@oliver.dev",
+    "phone": "(532)626-0256",
+    "location": "Port Jacqueline, USA",
+    "education": [
+      {
+        "university": "University of Washington",
+        "degree": "M.Eng.",
+        "field_of_study": "Information Technology",
+        "graduation_date": "2018",
+        "gpa": "2.89"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Cloudflare",
+        "job_title": "SRE",
+        "start_date": "2023-11",
+        "end_date": "Present"
+      },
+      {
+        "company": "Microsoft",
+        "job_title": "DevOps Engineer",
+        "start_date": "2022-09",
+        "end_date": "2023-09"
+      },
+      {
+        "company": "Apple",
+        "job_title": "Cloud Engineer",
+        "start_date": "2018-11",
+        "end_date": "2022-09"
+      }
+    ],
+    "skills": [
+      "Rust",
+      "PowerShell",
+      "Bash",
+      "Crossplane",
+      "CloudFormation",
+      "Terraform",
+      "CDK",
+      "Envoy",
+      "Istio",
+      "Buildah",
+      "K3s",
+      "Skopeo",
+      "Azure DevOps",
+      "Jenkins",
+      "Tekton",
+      "CircleCI",
+      "Argo Workflows",
+      "ELK Stack",
+      "Grafana",
+      "PagerDuty",
+      "Opsgenie",
+      "Prometheus",
+      "GCP",
+      "Oracle Cloud",
+      " Triton Inference Server",
+      "TensorFlow Serving",
+      "Kale",
+      "Seldon",
+      "Platform Engineering",
+      "Zero Trust",
+      "Chaos Engineering",
+      "GitOps"
+    ],
+    "projects": [
+      {
+        "name": "Log Aggregation Platform",
+        "description": "Implemented Infrastructure as Code using Rust, achieving 99.9% uptime and handling 50k+ requests daily"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Digital Marketing Professional (CDMP)",
+        "issuer": "Digital Marketing Institute",
+        "date": "2022"
+      },
+      {
+        "name": "AWS Certified Developer – Associate",
+        "issuer": "Amazon Web Services",
+        "date": "2022"
+      }
+    ]
+  },
+  "cv_00017": {
+    "name": "Shelby Walker",
+    "email": "shelby.walker@yahoo.com",
+    "phone": "+1-636-454-1458x68501",
+    "location": "Benjaminchester, Singapore",
+    "education": [
+      {
+        "university": "KAIST",
+        "degree": "Ph.D.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2017",
+        "gpa": "2.84"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Notion",
+        "job_title": "AI Product Engineer",
+        "start_date": "2022-07",
+        "end_date": "Present"
+      },
+      {
+        "company": "ResumeAI",
+        "job_title": "AI Engineer",
+        "start_date": "2020-06",
+        "end_date": "2022-04"
+      }
+    ],
+    "skills": [
+      "SQL",
+      "MATLAB",
+      "R",
+      "XGBoost",
+      "LlamaIndex",
+      "JAX",
+      "LangChain",
+      "Scikit-learn",
+      "Spark",
+      "NumPy",
+      "MLflow",
+      "PostgreSQL",
+      "Qdrant",
+      "Redshift",
+      "Hugging Face Endpoints",
+      "AWS SageMaker",
+      "GCP Vertex AI",
+      "Azure ML",
+      "Feature Engineering",
+      "Deep Learning",
+      "RAG"
+    ],
+    "projects": [
+      {
+        "name": "Predictive Analytics Platform",
+        "description": "Developed ML Model Training Pipeline using R, reducing processing time by 60% through algorithmic improvements"
+      },
+      {
+        "name": "Recommendation Engine",
+        "description": "Designed and implemented BI Dashboard with R, integrating with SQL for seamless data flow"
+      },
+      {
+        "name": "BI Dashboard",
+        "description": "Designed Data Warehouse leveraging SQL microservices architecture with R for caching"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Instructional Designer",
+        "issuer": "ATD",
+        "date": "2026"
+      }
+    ]
+  },
+  "cv_00018": {
+    "name": "Kayla Cruz",
+    "email": "kayla.cruz@outlook.com",
+    "phone": "001-734-806-0883",
+    "location": "Lake Samanthamouth, France",
+    "education": [
+      {
+        "university": "Erasmus University Rotterdam",
+        "degree": "B.A.",
+        "field_of_study": "Marketing",
+        "graduation_date": "2024",
+        "gpa": "2.94"
+      },
+      {
+        "university": "Michigan State University",
+        "degree": "B.B.A.",
+        "field_of_study": "Business Administration",
+        "graduation_date": "2020",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Notion",
+        "job_title": "SEO Specialist",
+        "start_date": "2024-05",
+        "end_date": "Present"
+      }
+    ],
+    "skills": [
+      "LinkedIn Campaign Manager",
+      "HubSpot",
+      "Adobe Analytics",
+      "Moz",
+      "Snowflake",
+      "BigQuery",
+      "PostgreSQL",
+      "AWS",
+      "Adobe Experience Cloud",
+      "GCP",
+      "Attribution Modeling",
+      "Email Marketing",
+      "A/B Testing",
+      "Brand Positioning",
+      "Market Research",
+      "Media Buying"
+    ],
+    "projects": [
+      {
+        "name": "Brand Refresh",
+        "description": "Built Integrated Campaign Launch using Brand Positioning and Moz, enabling automated processing and improving efficiency by 40%"
+      },
+      {
+        "name": "Webinar Series",
+        "description": "Created Product Launch Campaign leveraging Brand Positioning for core functionality and HubSpot for optimization"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "HubSpot Content Marketing Certification",
+        "issuer": "HubSpot",
+        "date": "2020"
+      },
+      {
+        "name": "Meta Certified Digital Marketing Associate",
+        "issuer": "Meta",
+        "date": "2021"
+      }
+    ]
+  },
+  "cv_00019": {
+    "name": "Kristen Lee",
+    "email": "kristen.lee@gmail.com",
+    "phone": "+1-762-999-4680x44369",
+    "location": "Ramosborough, UK",
+    "education": [
+      {
+        "university": "Erasmus University Rotterdam",
+        "degree": "B.B.A.",
+        "field_of_study": "Business Administration",
+        "graduation_date": "2019",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Spotify",
+        "job_title": "SEO Specialist",
+        "start_date": "2024-08",
+        "end_date": "Present"
+      },
+      {
+        "company": "Apple",
+        "job_title": "Brand Manager",
+        "start_date": "2021-06",
+        "end_date": "2024-08"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Google Ads",
+      "LinkedIn Campaign Manager",
+      "Mailchimp",
+      "Meta Ads Manager",
+      "Braze",
+      "Buffer",
+      "Ahrefs",
+      "BigQuery",
+      "Snowflake",
+      "PostgreSQL",
+      "AWS",
+      "Adobe Experience Cloud",
+      "GCP",
+      "Attribution Modeling",
+      "PR & Communications",
+      "SEM",
+      "Email Marketing",
+      "Content Strategy",
+      "Customer Segmentation",
+      "Market Research"
+    ],
+    "projects": [
+      {
+        "name": "Email Nurture Series",
+        "description": "Developed Social Media Playbook using Content Strategy, reducing processing time by 60% through algorithmic improvements"
+      },
+      {
+        "name": "Customer Referral Program",
+        "description": "Created Influencer Partnership leveraging Buffer for core functionality and SEM for optimization"
+      },
+      {
+        "name": "Landing Page Optimization",
+        "description": "Designed Email Nurture Series leveraging Attribution Modeling microservices architecture with Mailchimp for caching"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Semrush SEO Toolkit Certification",
+        "issuer": "Semrush",
+        "date": "2025"
+      },
+      {
+        "name": "Certified Digital Marketing Professional (CDMP)",
+        "issuer": "Digital Marketing Institute",
+        "date": "2021"
+      }
+    ]
+  },
+  "cv_00020": {
+    "name": "Mark Lee",
+    "email": "mark.lee@lee.dev",
+    "phone": "001-967-263-2016x328",
+    "location": "Port David, Brazil",
+    "education": [
+      {
+        "university": "Technion",
+        "degree": "B.Eng.",
+        "field_of_study": "Electrical Engineering",
+        "graduation_date": "2014",
+        "gpa": "3.79"
+      },
+      {
+        "university": "Johns Hopkins University",
+        "degree": "M.Eng.",
+        "field_of_study": "Data Science",
+        "graduation_date": "2013",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Notion",
+        "job_title": "React Native Developer",
+        "start_date": "2022-11",
+        "end_date": "Present"
+      },
+      {
+        "company": "InfraCore",
+        "job_title": "Mobile Developer",
+        "start_date": "2019-03",
+        "end_date": "2022-08"
+      },
+      {
+        "company": "ResumeAI",
+        "job_title": "React Native Developer",
+        "start_date": "2017-06",
+        "end_date": "2019-03"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Kotlin",
+      "Dart",
+      "Objective-C",
+      "Expo",
+      "KMP",
+      "Android Studio",
+      "Xcode",
+      "App Center",
+      "Hive",
+      "SQLite",
+      "Realm",
+      "Firebase Firestore",
+      "Core Data",
+      "RevenueCat",
+      "Supabase",
+      "Firebase",
+      "Clean Architecture",
+      "Offline-First",
+      "CI/CD for Mobile"
+    ],
+    "projects": [
+      {
+        "name": "App Store Optimization",
+        "description": "Implemented App Analytics using TypeScript, achieving 99.9% uptime and handling 50k+ requests daily"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Basic Life Support (BLS)",
+        "issuer": "American Heart Association",
+        "date": "2021"
+      },
+      {
+        "name": "HubSpot Content Marketing Certification",
+        "issuer": "HubSpot",
+        "date": "2021"
+      },
+      {
+        "name": "Meta Certified Digital Marketing Associate",
+        "issuer": "Meta",
+        "date": "2024"
+      }
+    ]
+  },
+  "cv_00021": {
+    "name": "Paul Larsen",
+    "email": "paul.larsen@protonmail.com",
+    "phone": "387-434-7143x455",
+    "location": "East Patrick, UAE",
+    "education": [
+      {
+        "university": "KAIST",
+        "degree": "B.Eng.",
+        "field_of_study": "Information Technology",
+        "graduation_date": "2016",
+        "gpa": null
+      },
+      {
+        "university": "University of Washington",
+        "degree": "M.Eng.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2017",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Nvidia",
+        "job_title": "Test Automation Engineer",
+        "start_date": "2026-01",
+        "end_date": "Present"
+      },
+      {
+        "company": "Nvidia",
+        "job_title": "Software QA Engineer",
+        "start_date": "2022-04",
+        "end_date": "2025-10"
+      },
+      {
+        "company": "Apple",
+        "job_title": "Software QA Engineer",
+        "start_date": "2019-02",
+        "end_date": "2021-12"
+      }
+    ],
+    "skills": [
+      "Ruby",
+      "JavaScript",
+      "Python",
+      "Appium",
+      "JUnit",
+      "TestNG",
+      "Selenium",
+      "Docker",
+      "SoapUI",
+      "Postman",
+      "PostgreSQL",
+      "Redis",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Test Planning",
+      "BDD",
+      "CI/CD Testing",
+      "Agile Testing",
+      "TDD"
+    ],
+    "projects": [
+      {
+        "name": "Test Reporting",
+        "description": "Designed BDD Framework leveraging Ruby microservices architecture with Selenium for caching"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "CFA Charter",
+        "issuer": "CFA Institute",
+        "date": "2024"
+      },
+      {
+        "name": "Meta Certified Digital Marketing Associate",
+        "issuer": "Meta",
+        "date": "2026"
+      }
+    ]
+  },
+  "cv_00022": {
+    "name": "Gary Owens",
+    "email": "gary.owens@owens.dev",
+    "phone": "2367690967",
+    "location": "Karenchester, Netherlands",
+    "education": [
+      {
+        "university": "Purdue University",
+        "degree": "B.Tech.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2015",
+        "gpa": "3.83"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Cloudflare",
+        "job_title": "Data Scientist",
+        "start_date": "2023-09",
+        "end_date": "Present"
+      },
+      {
+        "company": "Figma",
+        "job_title": "Data Scientist",
+        "start_date": "2021-06",
+        "end_date": "2023-09"
+      },
+      {
+        "company": "CodeCraft Studios",
+        "job_title": "Data Analyst",
+        "start_date": "2020-06",
+        "end_date": "2021-05"
+      },
+      {
+        "company": "Snowflake",
+        "job_title": "Data Analyst",
+        "start_date": "2016-09",
+        "end_date": "2020-03"
+      }
+    ],
+    "skills": [
+      "SQL",
+      "Julia",
+      "Scala",
+      "LlamaIndex",
+      "Scikit-learn",
+      "Claude API",
+      "OpenAI API",
+      "Airflow",
+      "Dagster",
+      "Weights & Biases",
+      "PostgreSQL",
+      "Pinecone",
+      "Redshift",
+      "Qdrant",
+      "Weaviate",
+      "Bedrock",
+      "AWS SageMaker",
+      "Azure ML",
+      "LLM Evaluation",
+      "RAG",
+      "Vector Databases"
+    ],
+    "projects": [
+      {
+        "name": "NLP Text Analyzer",
+        "description": "Designed BI Dashboard leveraging SQL microservices architecture with Julia for caching"
+      },
+      {
+        "name": "Anomaly Detection System",
+        "description": "Developed Predictive Analytics Platform using SQL, reducing processing time by 60% through algorithmic improvements"
+      },
+      {
+        "name": "ML Model Training Pipeline",
+        "description": "Implemented Data Quality Monitor using SQL, achieving 99.9% uptime and handling 50k+ requests daily"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "CSPO",
+        "issuer": "Scrum Alliance",
+        "date": "2023"
+      },
+      {
+        "name": "Meta Certified Digital Marketing Associate",
+        "issuer": "Meta",
+        "date": "2026"
+      },
+      {
+        "name": "AWS Certified Developer – Associate",
+        "issuer": "Amazon Web Services",
+        "date": "2024"
+      }
+    ]
+  },
+  "cv_00023": {
+    "name": "Angela Patterson",
+    "email": "angela.patterson@patterson.dev",
+    "phone": "820.646.5375x564",
+    "location": "South Andrewside, UAE",
+    "education": [
+      {
+        "university": "University of Melbourne",
+        "degree": "B.Sc.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2018",
+        "gpa": "3.97"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "HashiCorp",
+        "job_title": "NLP Engineer",
+        "start_date": "2025-08",
+        "end_date": "Present"
+      },
+      {
+        "company": "Netflix",
+        "job_title": "AI Product Engineer",
+        "start_date": "2023-06",
+        "end_date": "2025-08"
+      },
+      {
+        "company": "OpenAI",
+        "job_title": "AI Product Engineer",
+        "start_date": "2019-07",
+        "end_date": "2023-04"
+      }
+    ],
+    "skills": [
+      "Julia",
+      "MATLAB",
+      "Python",
+      "Claude API",
+      "OpenAI API",
+      "XGBoost",
+      "Dagster",
+      "Polars",
+      "Pandas",
+      "DVC",
+      "PostgreSQL",
+      "Pinecone",
+      "GCP Vertex AI",
+      "Azure ML",
+      "AWS SageMaker",
+      "Bedrock",
+      "Computer Vision",
+      "Vector Databases"
+    ],
+    "projects": [
+      {
+        "name": "Predictive Analytics Platform",
+        "description": "Built Computer Vision System with Python and MATLAB, serving 10,000+ daily active users"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "CompTIA Security+",
+        "issuer": "CompTIA",
+        "date": "2021"
+      },
+      {
+        "name": "Certified Digital Marketing Professional (CDMP)",
+        "issuer": "Digital Marketing Institute",
+        "date": "2020"
+      },
+      {
+        "name": "TensorFlow Developer Certificate",
+        "issuer": "Google",
+        "date": "2022"
+      }
+    ]
+  },
+  "cv_00024": {
+    "name": "Kristy Robinson",
+    "email": "kristy.robinson@gmail.com",
+    "phone": "001-645-829-9124x190",
+    "location": "Davidborough, Canada",
+    "education": [
+      {
+        "university": "University of Chicago Booth School of Business",
+        "degree": "B.B.A.",
+        "field_of_study": "Accounting",
+        "graduation_date": "2015",
+        "gpa": "3.16"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Vercel",
+        "job_title": "FP&A Analyst",
+        "start_date": "2022-08",
+        "end_date": "Present"
+      },
+      {
+        "company": "Tesla",
+        "job_title": "Risk Analyst",
+        "start_date": "2020-02",
+        "end_date": "2022-08"
+      },
+      {
+        "company": "Tesla",
+        "job_title": "Investment Analyst",
+        "start_date": "2016-03",
+        "end_date": "2019-09"
+      }
+    ],
+    "skills": [
+      "Python",
+      "VBA",
+      "SAP FI/CO",
+      "Oracle NetSuite",
+      "Alteryx",
+      "SAP",
+      "Anaplan",
+      "QuickBooks",
+      "Power BI",
+      "SQL Server",
+      "BigQuery",
+      "Snowflake",
+      "PostgreSQL",
+      "Azure",
+      "GCP",
+      "Audit Preparation",
+      "Risk Management",
+      "Corporate Governance",
+      "Scenario Planning",
+      "Variance Analysis",
+      "M&A Analysis",
+      "Internal Controls"
+    ],
+    "projects": [
+      {
+        "name": "FP&A Scenario Planner",
+        "description": "Designed and implemented FP&A Scenario Planner with Alteryx, integrating with Risk Management for seamless data flow"
+      }
+    ],
+    "certifications": []
+  },
+  "cv_00025": {
+    "name": "Michael Turner",
+    "email": "michael.turner@protonmail.com",
+    "phone": "+1-991-390-5865x18506",
+    "location": "Yumouth, UK",
+    "education": [
+      {
+        "university": "Yale Law School",
+        "degree": "M.Sc.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2021",
+        "gpa": null
+      },
+      {
+        "university": "University of Washington",
+        "degree": "B.A.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2021",
+        "gpa": "3.81"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Notion",
+        "job_title": "Software Engineer",
+        "start_date": "2022-10",
+        "end_date": "Present"
+      },
+      {
+        "company": "DeployFast",
+        "job_title": "Platform Engineer",
+        "start_date": "2021-12",
+        "end_date": "2022-09"
+      }
+    ],
+    "skills": [
+      "Python",
+      "C#",
+      "Ruby",
+      "Flask",
+      "ASP.NET",
+      "FastAPI",
+      "LlamaIndex",
+      "Spring Boot",
+      "MySQL",
+      "MongoDB",
+      "PlanetScale",
+      "GitHub Actions",
+      "gRPC",
+      "Cloudflare",
+      "Heroku",
+      "Render",
+      "GCP",
+      "Azure OpenAI",
+      "OpenAI API",
+      "CI/CD",
+      "LLM Integration",
+      "Event-Driven Architecture",
+      "REST API Design",
+      "GraphQL"
+    ],
+    "projects": [
+      {
+        "name": "Database Proxy",
+        "description": "Developed User Management API using Spring Boot, reducing processing time by 60% through algorithmic improvements"
+      },
+      {
+        "name": "Cache Layer",
+        "description": "Developed User Management API using LlamaIndex, reducing processing time by 60% through algorithmic improvements"
+      }
+    ],
+    "certifications": []
+  },
+  "cv_00026": {
+    "name": "Lisa Gillespie",
+    "email": "lisa.gillespie@yahoo.com",
+    "phone": "001-877-769-4531x47379",
+    "location": "South Melissaburgh, Brazil",
+    "education": [
+      {
+        "university": "UC Berkeley",
+        "degree": "B.Eng.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2019",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Datadog",
+        "job_title": "Product Manager",
+        "start_date": "2023-09",
+        "end_date": "Present"
+      },
+      {
+        "company": "Salesforce",
+        "job_title": "Product Owner",
+        "start_date": "2022-06",
+        "end_date": "2023-03"
+      },
+      {
+        "company": "HashiCorp",
+        "job_title": "VP of Product",
+        "start_date": "2021-05",
+        "end_date": "2022-01"
+      }
+    ],
+    "skills": [
+      "R",
+      "JavaScript",
+      "SQL",
+      "Python",
+      "Confluence",
+      "Productboard",
+      "Aha!",
+      "Notion",
+      "Zoom",
+      "Miro",
+      "Mixpanel",
+      "Hotjar",
+      "Figma",
+      "MySQL",
+      "PostgreSQL",
+      "BigQuery",
+      "Snowflake",
+      "Azure",
+      "AWS",
+      "GCP",
+      "Roadmap Planning",
+      "Agile",
+      "Kanban",
+      "User Research",
+      "Scrum"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Azure Solutions Architect Expert",
+        "issuer": "Microsoft",
+        "date": "2024"
+      }
+    ]
+  },
+  "cv_00027": {
+    "name": "Mr. David Ramirez",
+    "email": "mr..david.ramirez@protonmail.com",
+    "phone": "+1-948-908-3136x783",
+    "location": "Mcguireland, Australia",
+    "education": [
+      {
+        "university": "King's College London",
+        "degree": "B.Eng.",
+        "field_of_study": "Cybersecurity",
+        "graduation_date": "2017",
+        "gpa": "3.76"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Spotify",
+        "job_title": "AI Product Engineer",
+        "start_date": "2022-11",
+        "end_date": "Present"
+      },
+      {
+        "company": "PromptStack",
+        "job_title": "Research Scientist",
+        "start_date": "2018-04",
+        "end_date": "2022-05"
+      }
+    ],
+    "skills": [
+      "Julia",
+      "SQL",
+      "Claude API",
+      "Hugging Face",
+      "LightGBM",
+      "Scikit-learn",
+      "LangChain",
+      "Airflow",
+      "Polars",
+      "Dagster",
+      "Kubeflow",
+      "Pinecone",
+      "BigQuery",
+      "Snowflake",
+      "Weaviate",
+      "ChromaDB",
+      "Databricks",
+      "Bedrock",
+      "GCP Vertex AI",
+      "Azure ML",
+      "Prompt Engineering",
+      "Feature Engineering",
+      "NLP",
+      "LLM Evaluation"
+    ],
+    "projects": [
+      {
+        "name": "Recommendation Engine",
+        "description": "Designed MLOps Platform leveraging BigQuery microservices architecture with Julia for caching"
+      },
+      {
+        "name": "MLOps Platform",
+        "description": "Designed and implemented BI Dashboard with Databricks, integrating with SQL for seamless data flow"
+      },
+      {
+        "name": "Computer Vision System",
+        "description": "Built NLP Text Analyzer using SQL and Azure ML, enabling automated processing and improving efficiency by 40%"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Teaching Certificate",
+        "issuer": "State Department of Education",
+        "date": "2026"
+      },
+      {
+        "name": "Bloomberg Market Concepts (BMC)",
+        "issuer": "Bloomberg",
+        "date": "2025"
+      },
+      {
+        "name": "Certified Information Privacy Professional (CIPP/US)",
+        "issuer": "IAPP",
+        "date": "2025"
+      }
+    ]
+  },
+  "cv_00028": {
+    "name": "Daniel Washington",
+    "email": "daniel.washington@yahoo.com",
+    "phone": "001-498-694-1343x5240",
+    "location": "North Angelaberg, Canada",
+    "education": [
+      {
+        "university": "Imperial College London",
+        "degree": "B.Sc.",
+        "field_of_study": "Finance",
+        "graduation_date": "2017",
+        "gpa": null
+      },
+      {
+        "university": "University of Chicago Booth School of Business",
+        "degree": "B.B.A.",
+        "field_of_study": "Accounting",
+        "graduation_date": "2015",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Figma",
+        "job_title": "Corporate Finance Associate",
+        "start_date": "2024-10",
+        "end_date": "Present"
+      },
+      {
+        "company": "Block",
+        "job_title": "FP&A Analyst",
+        "start_date": "2021-10",
+        "end_date": "2024-06"
+      },
+      {
+        "company": "Datadog",
+        "job_title": "Financial Controller",
+        "start_date": "2019-01",
+        "end_date": "2021-04"
+      }
+    ],
+    "skills": [
+      "R",
+      "Bloomberg Terminal",
+      "SAP FI/CO",
+      "Oracle NetSuite",
+      "SAP",
+      "QuickBooks",
+      "Anaplan",
+      "SQL Server",
+      "BigQuery",
+      "Snowflake",
+      "PostgreSQL",
+      "AWS",
+      "Azure",
+      "Scenario Planning",
+      "Variance Analysis",
+      "IFRS",
+      "Cost Accounting",
+      "Corporate Governance",
+      "Internal Controls",
+      "M&A Analysis",
+      "Regulatory Compliance"
+    ],
+    "projects": [
+      {
+        "name": "Annual Budget Model",
+        "description": "Built Cost Reduction Program with Variance Analysis and M&A Analysis, serving 10,000+ daily active users"
+      },
+      {
+        "name": "Financial Reporting Dashboard",
+        "description": "Created Cost Reduction Program leveraging Anaplan for core functionality and Corporate Governance for optimization"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "FP&A Certified Corporate Financial Planning & Analysis Professional",
+        "issuer": "AFP",
+        "date": "2025"
+      },
+      {
+        "name": "Bloomberg Market Concepts (BMC)",
+        "issuer": "Bloomberg",
+        "date": "2026"
+      },
+      {
+        "name": "CPA (Certified Public Accountant)",
+        "issuer": "AICPA",
+        "date": "2022"
+      }
+    ]
+  },
+  "cv_00029": {
+    "name": "Vincent King",
+    "email": "vincent.king@gmail.com",
+    "phone": "511.367.1902x2941",
+    "location": "Obrienbury, UK",
+    "education": [
+      {
+        "university": "Georgia Tech",
+        "degree": "B.Sc.",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2020",
+        "gpa": null
+      },
+      {
+        "university": "University of Southern California",
+        "degree": "Ph.D.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2017",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Airbnb",
+        "job_title": "UX Designer",
+        "start_date": "2025-02",
+        "end_date": "Present"
+      },
+      {
+        "company": "TechFlow AI",
+        "job_title": "Visual Designer",
+        "start_date": "2024-05",
+        "end_date": "2025-01"
+      },
+      {
+        "company": "CloudNova",
+        "job_title": "UI Designer",
+        "start_date": "2021-08",
+        "end_date": "2024-03"
+      }
+    ],
+    "skills": [
+      "CSS",
+      "JavaScript",
+      "Python",
+      "InVision",
+      "Sketch",
+      "Framer",
+      "Adobe XD",
+      "Figma",
+      "Maze",
+      "Storybook",
+      "Firebase",
+      "Cloudflare",
+      "Netlify",
+      "Vercel",
+      "Design Systems",
+      "User Research"
+    ],
+    "projects": [
+      {
+        "name": "Motion Design",
+        "description": "Built Brand Identity using InVision and Figma, enabling automated processing and improving efficiency by 40%"
+      },
+      {
+        "name": "Accessibility Guidelines",
+        "description": "Implemented Icon Library using Figma, achieving 99.9% uptime and handling 50k+ requests daily"
+      },
+      {
+        "name": "Design Tokens",
+        "description": "Built Design System with Sketch and Figma, serving 10,000+ daily active users"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Azure Solutions Architect Expert",
+        "issuer": "Microsoft",
+        "date": "2021"
+      }
+    ]
+  },
+  "cv_00030": {
+    "name": "Deborah Miller",
+    "email": "deborah.miller@outlook.com",
+    "phone": "928.612.0679",
+    "location": "East Keithport, UK",
+    "education": [
+      {
+        "university": "UC Berkeley",
+        "degree": "M.Sc.",
+        "field_of_study": "Mathematics",
+        "graduation_date": "2016",
+        "gpa": null
+      },
+      {
+        "university": "Johns Hopkins University",
+        "degree": "Ph.D.",
+        "field_of_study": "Data Science",
+        "graduation_date": "2016",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Nvidia",
+        "job_title": "Data Scientist",
+        "start_date": "2023-11",
+        "end_date": "Present"
+      },
+      {
+        "company": "Vercel",
+        "job_title": "Data Scientist",
+        "start_date": "2021-08",
+        "end_date": "2023-07"
+      },
+      {
+        "company": "Datadog",
+        "job_title": "NLP Engineer",
+        "start_date": "2018-12",
+        "end_date": "2021-05"
+      },
+      {
+        "company": "SkillBridge",
+        "job_title": "ML Engineer",
+        "start_date": "2017-11",
+        "end_date": "2018-09"
+      }
+    ],
+    "skills": [
+      "R",
+      "Go",
+      "Python",
+      "LlamaIndex",
+      "Keras",
+      "MLflow",
+      "Spark",
+      "Dagster",
+      "Databricks",
+      "Qdrant",
+      "BigQuery",
+      "Azure ML",
+      "GCP Vertex AI",
+      "Bedrock",
+      "LLM Evaluation",
+      "Deep Learning",
+      "A/B Testing"
+    ],
+    "projects": [
+      {
+        "name": "NLP Text Analyzer",
+        "description": "Implemented ML Model Training Pipeline using R, achieving 99.9% uptime and handling 50k+ requests daily"
+      },
+      {
+        "name": "Predictive Analytics Platform",
+        "description": "Implemented Data Warehouse using Go, achieving 99.9% uptime and handling 50k+ requests daily"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Scrum Master (CSM)",
+        "issuer": "Scrum Alliance",
+        "date": "2023"
+      },
+      {
+        "name": "Six Sigma Green Belt",
+        "issuer": "ASQ",
+        "date": "2021"
+      },
+      {
+        "name": "AWS Certified Developer – Associate",
+        "issuer": "Amazon Web Services",
+        "date": "2020"
+      }
+    ]
+  },
+  "cv_00031": {
+    "name": "Eric Curry",
+    "email": "eric.curry@yahoo.com",
+    "phone": "001-947-917-4648",
+    "location": "New Billchester, Japan",
+    "education": [
+      {
+        "university": "Harvard Law School",
+        "degree": "LL.M.",
+        "field_of_study": "Intellectual Property Law",
+        "graduation_date": "2020",
+        "gpa": null
+      },
+      {
+        "university": "NYU School of Law",
+        "degree": "J.D.",
+        "field_of_study": "Law",
+        "graduation_date": "2018",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Datadog",
+        "job_title": "Legal Counsel",
+        "start_date": "2022-12",
+        "end_date": "Present"
+      },
+      {
+        "company": "Vercel",
+        "job_title": "Corporate Lawyer",
+        "start_date": "2021-02",
+        "end_date": "2022-10"
+      }
+    ],
+    "skills": [
+      "Python",
+      "VBA",
+      "Contract Drafting",
+      "Regulatory Compliance",
+      "Case Management",
+      "Due Diligence",
+      "Westlaw",
+      "LexisNexis",
+      "DocuSign",
+      "PostgreSQL",
+      "SQL Server",
+      "Azure",
+      "Microsoft 365",
+      "Google Workspace",
+      "Litigation",
+      "GDPR Compliance",
+      "Negotiation",
+      "Legal Billing",
+      "Client Counseling",
+      "Legal Opinions"
+    ],
+    "projects": [
+      {
+        "name": "Compliance Program",
+        "description": "Designed and implemented Legal Intake Workflow with Contract Drafting, integrating with Litigation for seamless data flow"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Compliance & Ethics Professional (CCEP)",
+        "issuer": "SCCE",
+        "date": "2020"
+      },
+      {
+        "name": "Certified Information Privacy Professional (CIPP/US)",
+        "issuer": "IAPP",
+        "date": "2020"
+      }
+    ]
+  },
+  "cv_00032": {
+    "name": "Alicia Hubbard",
+    "email": "alicia.hubbard@gmail.com",
+    "phone": "390-927-8742x967",
+    "location": "Rickymouth, UK",
+    "education": [
+      {
+        "university": "McGill University",
+        "degree": "B.Eng.",
+        "field_of_study": "Information Technology",
+        "graduation_date": "2020",
+        "gpa": null
+      },
+      {
+        "university": "University of Southern California",
+        "degree": "Ph.D.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2020",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Tesla",
+        "job_title": "Platform Engineer",
+        "start_date": "2023-10",
+        "end_date": "Present"
+      },
+      {
+        "company": "AgentForge",
+        "job_title": "Release Engineer",
+        "start_date": "2023-03",
+        "end_date": "2023-09"
+      }
+    ],
+    "skills": [
+      "YAML",
+      "HCL",
+      "Go",
+      "Bash",
+      "Rust",
+      "Ansible",
+      "Pulumi",
+      "Linkerd",
+      "Podman",
+      "Skopeo",
+      "Kubernetes",
+      "Docker",
+      "Argo Workflows",
+      "Jenkins",
+      "VictoriaMetrics",
+      "Opsgenie",
+      "Azure",
+      "DigitalOcean",
+      "Kubeflow",
+      "Kale",
+      "TensorFlow Serving",
+      "MLflow",
+      "MLOps",
+      "Platform Engineering"
+    ],
+    "projects": [
+      {
+        "name": "Disaster Recovery System",
+        "description": "Designed Secrets Management leveraging Rust microservices architecture with Bash for caching"
+      },
+      {
+        "name": "CI/CD Pipeline",
+        "description": "Built Auto-scaling Solution using Rust and HCL, enabling automated processing and improving efficiency by 40%"
+      },
+      {
+        "name": "Observability Dashboard",
+        "description": "Implemented Auto-scaling Solution using Go, achieving 99.9% uptime and handling 50k+ requests daily"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Compliance & Ethics Professional (CCEP)",
+        "issuer": "SCCE",
+        "date": "2024"
+      },
+      {
+        "name": "Bar Admission",
+        "issuer": "State Bar Association",
+        "date": "2024"
+      }
+    ]
+  },
+  "cv_00033": {
+    "name": "Matthew Morales DDS",
+    "email": "matthew.morales.dds@protonmail.com",
+    "phone": "2719545168",
+    "location": "Brownhaven, India",
+    "education": [
+      {
+        "university": "Georgetown University Law Center",
+        "degree": "M.Tech.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2014",
+        "gpa": null
+      },
+      {
+        "university": "University of Toronto",
+        "degree": "M.Sc.",
+        "field_of_study": "Electrical Engineering",
+        "graduation_date": "2015",
+        "gpa": "3.52"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Shopify",
+        "job_title": "Test Automation Engineer",
+        "start_date": "2022-06",
+        "end_date": "Present"
+      },
+      {
+        "company": "Spotify",
+        "job_title": "QA Lead",
+        "start_date": "2020-12",
+        "end_date": "2022-04"
+      },
+      {
+        "company": "Confluent",
+        "job_title": "QA Lead",
+        "start_date": "2018-08",
+        "end_date": "2020-06"
+      },
+      {
+        "company": "NeuroLink Labs",
+        "job_title": "QA Lead",
+        "start_date": "2015-01",
+        "end_date": "2018-04"
+      }
+    ],
+    "skills": [
+      "C#",
+      "Python",
+      "Ruby",
+      "JavaScript",
+      "PyTest",
+      "TestNG",
+      "Playwright",
+      "Selenium",
+      "JUnit",
+      "BrowserStack",
+      "JMeter",
+      "Git",
+      "PostgreSQL",
+      "Redis",
+      "GCP",
+      "AWS",
+      "Azure",
+      "TDD",
+      "Security Testing",
+      "Agile Testing",
+      "Test Automation"
+    ],
+    "projects": [
+      {
+        "name": "Regression Suite",
+        "description": "Developed Load Testing using JavaScript, reducing processing time by 60% through algorithmic improvements"
+      },
+      {
+        "name": "Mobile Testing",
+        "description": "Built CI/CD Testing using JUnit and C#, enabling automated processing and improving efficiency by 40%"
+      },
+      {
+        "name": "Security Testing",
+        "description": "Built Load Testing with C# and Ruby, serving 10,000+ daily active users"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Information Privacy Professional (CIPP/US)",
+        "issuer": "IAPP",
+        "date": "2026"
+      }
+    ]
+  },
+  "cv_00034": {
+    "name": "Mr. Mark Lloyd",
+    "email": "mr..mark.lloyd@yahoo.com",
+    "phone": "001-424-980-8613x171",
+    "location": "Williamview, UK",
+    "education": [
+      {
+        "university": "UIUC",
+        "degree": "M.Sc.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2016",
+        "gpa": "3.85"
+      },
+      {
+        "university": "NYU Stern School of Business",
+        "degree": "M.Tech.",
+        "field_of_study": "Electrical Engineering",
+        "graduation_date": "2013",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Supabase",
+        "job_title": "UX Designer",
+        "start_date": "2024-06",
+        "end_date": "Present"
+      },
+      {
+        "company": "Spotify",
+        "job_title": "UX Designer",
+        "start_date": "2021-06",
+        "end_date": "2024-05"
+      },
+      {
+        "company": "Airbnb",
+        "job_title": "UX Designer",
+        "start_date": "2020-01",
+        "end_date": "2021-06"
+      },
+      {
+        "company": "Netflix",
+        "job_title": "UX Designer",
+        "start_date": "2016-06",
+        "end_date": "2019-08"
+      }
+    ],
+    "skills": [
+      "CSS",
+      "HTML",
+      "JavaScript",
+      "Principle",
+      "Figma",
+      "InVision",
+      "Adobe XD",
+      "Miro",
+      "Firebase",
+      "Netlify",
+      "Vercel",
+      "Cloudflare",
+      "Information Architecture",
+      "Accessibility (WCAG)",
+      "Design Systems",
+      "Usability Testing",
+      "Design Thinking"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "CPA (Certified Public Accountant)",
+        "issuer": "AICPA",
+        "date": "2024"
+      }
+    ]
+  },
+  "cv_00035": {
+    "name": "John Kennedy",
+    "email": "john.kennedy@gmail.com",
+    "phone": "682.263.9821x465",
+    "location": "Jessicashire, Canada",
+    "education": [
+      {
+        "university": "Johns Hopkins University",
+        "degree": "Ph.D.",
+        "field_of_study": "Mathematics",
+        "graduation_date": "2016",
+        "gpa": "3.14"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "OpenAI",
+        "job_title": "Software Engineer",
+        "start_date": "2023-05",
+        "end_date": "Present"
+      },
+      {
+        "company": "CodeReview.io",
+        "job_title": "Platform Engineer",
+        "start_date": "2020-11",
+        "end_date": "2023-03"
+      },
+      {
+        "company": "Snowflake",
+        "job_title": "Software Engineer",
+        "start_date": "2018-05",
+        "end_date": "2020-10"
+      }
+    ],
+    "skills": [
+      "Ruby",
+      "PHP",
+      "Rust",
+      "LangChain",
+      "NestJS",
+      "FastAPI",
+      "Rails",
+      "Express.js",
+      "MySQL",
+      "PostgreSQL",
+      "CockroachDB",
+      "Cassandra",
+      "ArgoCD",
+      "GitHub Actions",
+      "Kubernetes",
+      "Kafka",
+      "gRPC",
+      "Heroku",
+      "GCP",
+      "DigitalOcean",
+      "Railway",
+      "Anthropic",
+      "OpenAI API",
+      "Hugging Face",
+      "AWS Bedrock",
+      "TDD",
+      "Microservices",
+      "GraphQL",
+      "LLM Integration"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Certified Clinical Research Coordinator (CCRC)",
+        "issuer": "ACRP",
+        "date": "2024"
+      }
+    ]
+  },
+  "cv_00036": {
+    "name": "Mary Grimes",
+    "email": "mary.grimes@protonmail.com",
+    "phone": "887.555.8867x533",
+    "location": "Williamsfort, France",
+    "education": [
+      {
+        "university": "University of Southern California",
+        "degree": "B.A.",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2013",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "AgentForge",
+        "job_title": "SRE",
+        "start_date": "2023-04",
+        "end_date": "Present"
+      },
+      {
+        "company": "SkillBridge",
+        "job_title": "Infrastructure Engineer",
+        "start_date": "2021-02",
+        "end_date": "2023-02"
+      },
+      {
+        "company": "Datadog",
+        "job_title": "Platform Engineer",
+        "start_date": "2017-04",
+        "end_date": "2020-10"
+      },
+      {
+        "company": "Twilio",
+        "job_title": "DevOps Engineer",
+        "start_date": "2014-01",
+        "end_date": "2017-01"
+      }
+    ],
+    "skills": [
+      "Python",
+      "PowerShell",
+      "CDK",
+      "ArgoCD",
+      "Crossplane",
+      "Istio",
+      "Kubernetes",
+      "Envoy",
+      "Skopeo",
+      "Docker",
+      "Azure DevOps",
+      "Argo Workflows",
+      "Grafana",
+      "ELK Stack",
+      "Datadog",
+      "PagerDuty",
+      "Thanos",
+      "Azure",
+      "Oracle Cloud",
+      "Hetzner",
+      "AWS",
+      "Linode",
+      "Kale",
+      "Kubeflow",
+      "Seldon",
+      "MLflow",
+      "TensorFlow Serving",
+      "GitOps",
+      "Zero Trust"
+    ],
+    "projects": [
+      {
+        "name": "Container Registry",
+        "description": "Designed and implemented Log Aggregation Platform with Kale, integrating with Python for seamless data flow"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Basic Life Support (BLS)",
+        "issuer": "American Heart Association",
+        "date": "2022"
+      }
+    ]
+  },
+  "cv_00037": {
+    "name": "Roberta Hughes",
+    "email": "roberta.hughes@protonmail.com",
+    "phone": "+1-427-802-8951x71870",
+    "location": "North Terrance, France",
+    "education": [
+      {
+        "university": "NYU Stern School of Business",
+        "degree": "B.Eng.",
+        "field_of_study": "Data Science",
+        "graduation_date": "2014",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "CodeCraft Studios",
+        "job_title": "Server-Side Developer",
+        "start_date": "2026-02",
+        "end_date": "Present"
+      },
+      {
+        "company": "Vercel",
+        "job_title": "Backend Developer",
+        "start_date": "2021-02",
+        "end_date": "2025-08"
+      },
+      {
+        "company": "Spotify",
+        "job_title": "API Developer",
+        "start_date": "2018-11",
+        "end_date": "2020-11"
+      },
+      {
+        "company": "Apple",
+        "job_title": "Backend Developer",
+        "start_date": "2016-12",
+        "end_date": "2018-10"
+      }
+    ],
+    "skills": [
+      "PHP",
+      "Kotlin",
+      "TypeScript",
+      "Java",
+      "LangChain",
+      "NestJS",
+      "Gin",
+      "ASP.NET",
+      "Elasticsearch",
+      "DynamoDB",
+      "Neon",
+      "SQLite",
+      "PostgreSQL",
+      "Jenkins",
+      "GitHub Actions",
+      "RabbitMQ",
+      "Fly.io",
+      "Heroku",
+      "DigitalOcean",
+      "Hugging Face",
+      "AWS Bedrock",
+      "Claude API",
+      "Anthropic",
+      "Replicate",
+      "CI/CD",
+      "Scrum"
+    ],
+    "projects": [
+      {
+        "name": "Search Engine",
+        "description": "Developed File Processing Service using PHP, reducing processing time by 60% through algorithmic improvements"
+      },
+      {
+        "name": "Database Proxy",
+        "description": "Designed and implemented API Gateway with NestJS, integrating with LangChain for seamless data flow"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Information Security Manager (CISM)",
+        "issuer": "ISACA",
+        "date": "2026"
+      }
+    ]
+  },
+  "cv_00038": {
+    "name": "Nathan Malone",
+    "email": "nathan.malone@outlook.com",
+    "phone": "+1-309-313-4316",
+    "location": "Jacksonport, Singapore",
+    "education": [
+      {
+        "university": "Columbia University",
+        "degree": "B.Eng.",
+        "field_of_study": "Data Science",
+        "graduation_date": "2016",
+        "gpa": "3.42"
+      },
+      {
+        "university": "Tsinghua University",
+        "degree": "M.Eng.",
+        "field_of_study": "Information Technology",
+        "graduation_date": "2013",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "DeployFast",
+        "job_title": "AppSec Engineer",
+        "start_date": "2025-06",
+        "end_date": "Present"
+      },
+      {
+        "company": "Netflix",
+        "job_title": "AppSec Engineer",
+        "start_date": "2021-11",
+        "end_date": "2025-05"
+      },
+      {
+        "company": "Vercel",
+        "job_title": "Penetration Tester",
+        "start_date": "2019-08",
+        "end_date": "2021-07"
+      },
+      {
+        "company": "ScaleGrid",
+        "job_title": "Security Architect",
+        "start_date": "2017-06",
+        "end_date": "2019-08"
+      }
+    ],
+    "skills": [
+      "Bash",
+      "Rust",
+      "OWASP ZAP",
+      "Sigma",
+      "Wireshark",
+      "Splunk",
+      "Hashicorp Vault",
+      "PostgreSQL",
+      "Elasticsearch",
+      "MongoDB",
+      "Redis",
+      "AWS Security Hub",
+      "Azure Sentinel",
+      "GCP Security Command Center",
+      "OWASP Top 10",
+      "Zero Trust Architecture"
+    ],
+    "projects": [
+      {
+        "name": "Security Audit System",
+        "description": "Built Security Awareness Training using Bash and Splunk, enabling automated processing and improving efficiency by 40%"
+      },
+      {
+        "name": "Encryption Utility",
+        "description": "Designed Incident Response Platform leveraging Sigma microservices architecture with Splunk for caching"
+      },
+      {
+        "name": "Incident Response Platform",
+        "description": "Built Security Audit System with Wireshark and Bash, serving 10,000+ daily active users"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Scrum Master (CSM)",
+        "issuer": "Scrum Alliance",
+        "date": "2025"
+      },
+      {
+        "name": "Six Sigma Green Belt",
+        "issuer": "ASQ",
+        "date": "2021"
+      },
+      {
+        "name": "OSCP",
+        "issuer": "Offensive Security",
+        "date": "2020"
+      }
+    ]
+  },
+  "cv_00039": {
+    "name": "Joseph Knight",
+    "email": "joseph.knight@outlook.com",
+    "phone": "(422)519-6937",
+    "location": "Littlemouth, Netherlands",
+    "education": [
+      {
+        "university": "Georgia Tech",
+        "degree": "Ph.D.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2011",
+        "gpa": "2.88"
+      },
+      {
+        "university": "Georgetown University Law Center",
+        "degree": "M.Tech.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2013",
+        "gpa": "3.70"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "PipelineIO",
+        "job_title": "Full-Stack Developer",
+        "start_date": "2023-04",
+        "end_date": "Present"
+      },
+      {
+        "company": "ParseLab",
+        "job_title": "Full-Stack Developer",
+        "start_date": "2020-09",
+        "end_date": "2023-04"
+      },
+      {
+        "company": "Uber",
+        "job_title": "React Developer",
+        "start_date": "2015-09",
+        "end_date": "2020-03"
+      },
+      {
+        "company": "Block",
+        "job_title": "React Developer",
+        "start_date": "2014-06",
+        "end_date": "2015-09"
+      }
+    ],
+    "skills": [
+      "Dart",
+      "Python",
+      "Next.js",
+      "Angular",
+      "Playwright",
+      "ESLint",
+      "PostgreSQL",
+      "IndexedDB",
+      "Supabase",
+      "MongoDB",
+      "AWS Amplify",
+      "Render",
+      "Netlify",
+      "Vercel",
+      "Component-Driven Development",
+      "Progressive Web Apps",
+      "Agile",
+      "Responsive Design"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "CPA (Certified Public Accountant)",
+        "issuer": "AICPA",
+        "date": "2025"
+      }
+    ]
+  },
+  "cv_00040": {
+    "name": "Adam Ballard",
+    "email": "adam.ballard@outlook.com",
+    "phone": "882-917-5946x4743",
+    "location": "East Patrickstad, Singapore",
+    "education": [
+      {
+        "university": "Wharton School, University of Pennsylvania",
+        "degree": "M.Acc.",
+        "field_of_study": "Accounting",
+        "graduation_date": "2014",
+        "gpa": "3.98"
+      },
+      {
+        "university": "Columbia Business School",
+        "degree": "B.Sc.",
+        "field_of_study": "Finance",
+        "graduation_date": "2014",
+        "gpa": "3.37"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "TechFlow AI",
+        "job_title": "Investment Analyst",
+        "start_date": "2023-02",
+        "end_date": "Present"
+      },
+      {
+        "company": "Cloudflare",
+        "job_title": "FP&A Analyst",
+        "start_date": "2018-09",
+        "end_date": "2022-09"
+      },
+      {
+        "company": "CodeReview.io",
+        "job_title": "FP&A Analyst",
+        "start_date": "2014-05",
+        "end_date": "2018-03"
+      }
+    ],
+    "skills": [
+      "SAP FI/CO",
+      "Budgeting & Forecasting",
+      "Alteryx",
+      "Anaplan",
+      "FactSet",
+      "SAP",
+      "Tableau",
+      "SQL Server",
+      "PostgreSQL",
+      "Azure",
+      "GCP",
+      "AWS",
+      "Risk Management",
+      "Scenario Planning",
+      "Audit Preparation",
+      "Cost Accounting",
+      "IFRS",
+      "M&A Analysis",
+      "Internal Controls",
+      "KPI Reporting",
+      "Financial Statements Analysis"
+    ],
+    "projects": [
+      {
+        "name": "Risk Register",
+        "description": "Created Close Process Automation leveraging Audit Preparation for core functionality and SAP FI/CO for optimization"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "FP&A Certified Corporate Financial Planning & Analysis Professional",
+        "issuer": "AFP",
+        "date": "2023"
+      }
+    ]
+  },
+  "cv_00041": {
+    "name": "Wendy Phillips",
+    "email": "wendy.phillips@gmail.com",
+    "phone": "+1-664-409-0974x39533",
+    "location": "Lake Debbieport, Australia",
+    "education": [
+      {
+        "university": "Yale Law School",
+        "degree": "B.Sc.",
+        "field_of_study": "Cybersecurity",
+        "graduation_date": "2019",
+        "gpa": null
+      },
+      {
+        "university": "King's College London",
+        "degree": "M.Eng.",
+        "field_of_study": "Data Science",
+        "graduation_date": "2019",
+        "gpa": "2.96"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Cloudflare",
+        "job_title": "Software QA Engineer",
+        "start_date": "2022-06",
+        "end_date": "Present"
+      },
+      {
+        "company": "PipelineIO",
+        "job_title": "Software QA Engineer",
+        "start_date": "2021-05",
+        "end_date": "2022-01"
+      },
+      {
+        "company": "Google",
+        "job_title": "Test Automation Engineer",
+        "start_date": "2019-09",
+        "end_date": "2021-01"
+      }
+    ],
+    "skills": [
+      "Python",
+      "C#",
+      "Java",
+      "JavaScript",
+      "Cypress",
+      "Selenium",
+      "PyTest",
+      "Postman",
+      "JMeter",
+      "Docker",
+      "MongoDB",
+      "MySQL",
+      "PostgreSQL",
+      "Redis",
+      "AWS",
+      "Azure",
+      "GCP",
+      "TDD",
+      "Test Planning",
+      "Performance Testing",
+      "BDD",
+      "Security Testing"
+    ],
+    "projects": [
+      {
+        "name": "Test Automation Framework",
+        "description": "Developed Regression Suite using Selenium, reducing processing time by 60% through algorithmic improvements"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Financial Risk Manager (FRM)",
+        "issuer": "GARP",
+        "date": "2020"
+      }
+    ]
+  },
+  "cv_00042": {
+    "name": "Dawn Summers",
+    "email": "dawn.summers@protonmail.com",
+    "phone": "245.617.1236x8516",
+    "location": "South Miguelview, Australia",
+    "education": [
+      {
+        "university": "EPFL",
+        "degree": "Ph.D.",
+        "field_of_study": "Information Technology",
+        "graduation_date": "2014",
+        "gpa": "3.08"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "ResumeAI",
+        "job_title": "Research Scientist",
+        "start_date": "2025-08",
+        "end_date": "Present"
+      },
+      {
+        "company": "CloudNova",
+        "job_title": "NLP Engineer",
+        "start_date": "2021-01",
+        "end_date": "2025-02"
+      },
+      {
+        "company": "ScaleGrid",
+        "job_title": "Data Scientist",
+        "start_date": "2018-02",
+        "end_date": "2020-11"
+      },
+      {
+        "company": "Figma",
+        "job_title": "ML Engineer",
+        "start_date": "2016-10",
+        "end_date": "2017-09"
+      },
+      {
+        "company": "Amazon",
+        "job_title": "AI Engineer",
+        "start_date": "2015-10",
+        "end_date": "2016-06"
+      }
+    ],
+    "skills": [
+      "R",
+      "Julia",
+      "Python",
+      "MATLAB",
+      "Claude API",
+      "Scikit-learn",
+      "LightGBM",
+      "Kubeflow",
+      "MLflow",
+      "Polars",
+      "BigQuery",
+      "PostgreSQL",
+      "Redshift",
+      "Qdrant",
+      "Hugging Face Endpoints",
+      "Lambda Labs",
+      "GCP Vertex AI",
+      "AWS SageMaker",
+      "Databricks",
+      "RAG",
+      "Computer Vision"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Certified Medical Assistant (CMA)",
+        "issuer": "AAMA",
+        "date": "2025"
+      }
+    ]
+  },
+  "cv_00043": {
+    "name": "Samantha Bentley",
+    "email": "samantha.bentley@gmail.com",
+    "phone": "337-909-8593",
+    "location": "Debraville, Canada",
+    "education": [
+      {
+        "university": "Duke University School of Medicine",
+        "degree": "M.S.N.",
+        "field_of_study": "Nursing Leadership",
+        "graduation_date": "2017",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Google",
+        "job_title": "Physical Therapist",
+        "start_date": "2025-12",
+        "end_date": "Present"
+      },
+      {
+        "company": "SkillBridge",
+        "job_title": "Clinical Research Coordinator",
+        "start_date": "2022-02",
+        "end_date": "2025-11"
+      },
+      {
+        "company": "Palantir",
+        "job_title": "Registered Nurse",
+        "start_date": "2019-04",
+        "end_date": "2021-10"
+      }
+    ],
+    "skills": [
+      "R",
+      "Meditech",
+      "Epic EHR",
+      "Patient Charting",
+      "Doximity",
+      "HIPAA Compliance Tools",
+      "SQL Server",
+      "PostgreSQL",
+      "AWS HealthLake",
+      "Azure Health Data Services",
+      "Infection Control",
+      "Quality Improvement",
+      "Clinical Documentation",
+      "Triage",
+      "Clinical Assessment",
+      "Medical Terminology"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Basic Life Support (BLS)",
+        "issuer": "American Heart Association",
+        "date": "2023"
+      }
+    ]
+  },
+  "cv_00044": {
+    "name": "Trevor Foley",
+    "email": "trevor.foley@gmail.com",
+    "phone": "958-350-6431",
+    "location": "Lake Danielle, Singapore",
+    "education": [
+      {
+        "university": "EPFL",
+        "degree": "B.A.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2020",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Twilio",
+        "job_title": "Server-Side Developer",
+        "start_date": "2025-05",
+        "end_date": "Present"
+      },
+      {
+        "company": "CloudNova",
+        "job_title": "Software Engineer",
+        "start_date": "2023-01",
+        "end_date": "2025-01"
+      }
+    ],
+    "skills": [
+      "Rust",
+      "Kotlin",
+      "Spring Boot",
+      "FastAPI",
+      "SQLite",
+      "MongoDB",
+      "Neon",
+      "Supabase",
+      "Jenkins",
+      "Nginx",
+      "GCP",
+      "Vercel",
+      "Railway",
+      "Heroku",
+      "Render",
+      "Claude API",
+      "OpenAI API",
+      "Replicate",
+      "Hugging Face",
+      "Google Gemini",
+      "TDD",
+      "GraphQL",
+      "REST API Design",
+      "Agile",
+      "CI/CD"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Registered Nurse (RN)",
+        "issuer": "State Board of Nursing",
+        "date": "2023"
+      },
+      {
+        "name": "Scrum Master (CSM)",
+        "issuer": "Scrum Alliance",
+        "date": "2021"
+      },
+      {
+        "name": "Professional Scrum Master (PSM)",
+        "issuer": "Scrum.org",
+        "date": "2021"
+      }
+    ]
+  },
+  "cv_00045": {
+    "name": "Charles Lester",
+    "email": "charles.lester@gmail.com",
+    "phone": "4422284210",
+    "location": "Kristybury, Japan",
+    "education": [
+      {
+        "university": "Columbia University",
+        "degree": "Ph.D.",
+        "field_of_study": "Electrical Engineering",
+        "graduation_date": "2018",
+        "gpa": "3.88"
+      },
+      {
+        "university": "NUS",
+        "degree": "B.Sc.",
+        "field_of_study": "Artificial Intelligence",
+        "graduation_date": "2019",
+        "gpa": "2.98"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Twilio",
+        "job_title": "Full-Stack Developer",
+        "start_date": "2024-11",
+        "end_date": "Present"
+      },
+      {
+        "company": "Snowflake",
+        "job_title": "Web Developer",
+        "start_date": "2020-09",
+        "end_date": "2024-10"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Dart",
+      "HTML",
+      "TypeScript",
+      "Astro",
+      "Bootstrap",
+      "Angular",
+      "Storybook",
+      "Playwright",
+      "Webpack",
+      "ESLint",
+      "Jest",
+      "Supabase",
+      "PostgreSQL",
+      "MongoDB",
+      "Firebase",
+      "IndexedDB",
+      "Render",
+      "Netlify",
+      "Cloudflare Pages",
+      "Vercel",
+      "Accessibility (WCAG)",
+      "Responsive Design"
+    ],
+    "projects": [
+      {
+        "name": "Progressive Web App",
+        "description": "Built Admin Panel using Astro and HTML, enabling automated processing and improving efficiency by 40%"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "TensorFlow Developer Certificate",
+        "issuer": "Google",
+        "date": "2022"
+      }
+    ]
+  },
+  "cv_00046": {
+    "name": "Lauren Joseph",
+    "email": "lauren.joseph@yahoo.com",
+    "phone": "(998)547-8961x1836",
+    "location": "Morganmouth, India",
+    "education": [
+      {
+        "university": "McGill University",
+        "degree": "B.Sc.",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2019",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Cloudflare",
+        "job_title": "Help Desk Analyst",
+        "start_date": "2025-11",
+        "end_date": "Present"
+      },
+      {
+        "company": "Shopify",
+        "job_title": "Network Administrator",
+        "start_date": "2024-03",
+        "end_date": "2025-07"
+      },
+      {
+        "company": "Netflix",
+        "job_title": "System Administrator",
+        "start_date": "2021-06",
+        "end_date": "2024-03"
+      }
+    ],
+    "skills": [
+      "Python",
+      "VBA",
+      "Bash",
+      "SQL",
+      "PowerShell",
+      "SharePoint",
+      "Exchange",
+      "Zabbix",
+      "SolarWinds",
+      "MySQL",
+      "SQL Server",
+      "PostgreSQL",
+      "Azure",
+      "Google Workspace",
+      "ITIL",
+      "Incident Management"
+    ],
+    "projects": [],
+    "certifications": []
+  },
+  "cv_00047": {
+    "name": "Nicholas Edwards",
+    "email": "nicholas.edwards@gmail.com",
+    "phone": "245-727-1111x61528",
+    "location": "South Michaelchester, India",
+    "education": [
+      {
+        "university": "Duke University School of Medicine",
+        "degree": "M.S.N.",
+        "field_of_study": "Nursing Leadership",
+        "graduation_date": "2019",
+        "gpa": "2.92"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Figma",
+        "job_title": "Pharmacy Technician",
+        "start_date": "2025-01",
+        "end_date": "Present"
+      },
+      {
+        "company": "PipelineIO",
+        "job_title": "Healthcare Administrator",
+        "start_date": "2022-08",
+        "end_date": "2025-01"
+      }
+    ],
+    "skills": [
+      "SQL",
+      "R",
+      "Cerner",
+      "HL7 FHIR",
+      "Meditech",
+      "Doximity",
+      "STATISTICA",
+      "REDCap",
+      "Tableau",
+      "SQL Server",
+      "PostgreSQL",
+      "AWS HealthLake",
+      "Azure Health Data Services",
+      "HIPAA Compliance",
+      "Quality Improvement",
+      "Patient Care",
+      "Vital Signs Monitoring",
+      "Medication Administration",
+      "Medical Terminology"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Registered Nurse (RN)",
+        "issuer": "State Board of Nursing",
+        "date": "2025"
+      }
+    ]
+  },
+  "cv_00048": {
+    "name": "Courtney Rodriguez",
+    "email": "courtney.rodriguez@gmail.com",
+    "phone": "+1-251-649-3689",
+    "location": "East Joshuaport, USA",
+    "education": [
+      {
+        "university": "University of Southern California",
+        "degree": "B.Eng.",
+        "field_of_study": "Software Engineering",
+        "graduation_date": "2019",
+        "gpa": "3.37"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Apple",
+        "job_title": "Backend Developer",
+        "start_date": "2025-12",
+        "end_date": "Present"
+      },
+      {
+        "company": "Block",
+        "job_title": "Backend Developer",
+        "start_date": "2023-06",
+        "end_date": "2025-06"
+      },
+      {
+        "company": "ResumeAI",
+        "job_title": "Software Engineer",
+        "start_date": "2019-10",
+        "end_date": "2023-02"
+      }
+    ],
+    "skills": [
+      "Ruby",
+      "Python",
+      "Java",
+      "Go",
+      "Rust",
+      "Spring Boot",
+      "Express.js",
+      "Gin",
+      "Flask",
+      "ASP.NET",
+      "SQLite",
+      "MongoDB",
+      "Kubernetes",
+      "GitHub Actions",
+      "Azure",
+      "Render",
+      "Heroku",
+      "Replicate",
+      "Anthropic",
+      "Hugging Face",
+      "OpenAI API",
+      "Google Gemini",
+      "Microservices",
+      "GraphQL",
+      "LLM Integration",
+      "REST API Design"
+    ],
+    "projects": [
+      {
+        "name": "Payment Processing System",
+        "description": "Built Auth Service using Gin and Rust, enabling automated processing and improving efficiency by 40%"
+      },
+      {
+        "name": "REST API Framework",
+        "description": "Created REST API Framework leveraging Java for core functionality and Spring Boot for optimization"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Machine Learning",
+        "issuer": "Amazon Web Services",
+        "date": "2023"
+      },
+      {
+        "name": "Meta Certified Digital Marketing Associate",
+        "issuer": "Meta",
+        "date": "2021"
+      },
+      {
+        "name": "Certified Medical Assistant (CMA)",
+        "issuer": "AAMA",
+        "date": "2022"
+      }
+    ]
+  },
+  "cv_00049": {
+    "name": "Patrick Bonilla",
+    "email": "patrick.bonilla@outlook.com",
+    "phone": "683-766-7525",
+    "location": "North Ericton, Brazil",
+    "education": [
+      {
+        "university": "UIUC",
+        "degree": "Ph.D.",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2019",
+        "gpa": "3.59"
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Datadog",
+        "job_title": "Research Scientist",
+        "start_date": "2026-05",
+        "end_date": "Present"
+      },
+      {
+        "company": "PromptStack",
+        "job_title": "AI Engineer",
+        "start_date": "2023-03",
+        "end_date": "2026-04"
+      },
+      {
+        "company": "HashiCorp",
+        "job_title": "Data Scientist",
+        "start_date": "2020-12",
+        "end_date": "2022-11"
+      }
+    ],
+    "skills": [
+      "Scala",
+      "Julia",
+      "MATLAB",
+      "XGBoost",
+      "TensorFlow",
+      "Spark",
+      "DVC",
+      "Pinecone",
+      "MongoDB",
+      "Databricks",
+      "Hugging Face Endpoints",
+      "Azure ML",
+      "Bedrock",
+      "Lambda Labs",
+      "LLM Evaluation",
+      "Deep Learning",
+      "MLOps"
+    ],
+    "projects": [
+      {
+        "name": "ML Model Training Pipeline",
+        "description": "Designed and implemented Predictive Analytics Platform with Julia, integrating with Scala for seamless data flow"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Compliance & Ethics Professional (CCEP)",
+        "issuer": "SCCE",
+        "date": "2022"
+      },
+      {
+        "name": "AWS Certified Machine Learning",
+        "issuer": "Amazon Web Services",
+        "date": "2026"
+      },
+      {
+        "name": "Scrum Master (CSM)",
+        "issuer": "Scrum Alliance",
+        "date": "2021"
+      }
+    ]
+  },
+  "cv_00050": {
+    "name": "Brian Gregory",
+    "email": "brian.gregory@gregory.dev",
+    "phone": "001-278-540-3690",
+    "location": "Sierraberg, Australia",
+    "education": [
+      {
+        "university": "NYU School of Law",
+        "degree": "LL.M.",
+        "field_of_study": "Corporate Law",
+        "graduation_date": "2020",
+        "gpa": null
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Confluent",
+        "job_title": "Paralegal",
+        "start_date": "2022-12",
+        "end_date": "Present"
+      }
+    ],
+    "skills": [
+      "SQL",
+      "Contract Drafting",
+      "Due Diligence",
+      "Deposition Prep",
+      "Legal Research",
+      "Regulatory Compliance",
+      "DocuSign",
+      "Westlaw",
+      "PostgreSQL",
+      "SQL Server",
+      "Microsoft 365",
+      "Azure",
+      "Google Workspace",
+      "Mediation & Arbitration",
+      "Negotiation",
+      "Risk Assessment",
+      "Intellectual Property",
+      "Legal Billing",
+      "Legal Opinions",
+      "Case Management"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Certified Legal Manager (CLM)",
+        "issuer": "ACLA",
+        "date": "2024"
+      },
+      {
+        "name": "Certified Information Privacy Professional (CIPP/US)",
+        "issuer": "IAPP",
+        "date": "2020"
+      },
+      {
+        "name": "Bar Admission",
+        "issuer": "State Bar Association",
+        "date": "2022"
+      }
+    ]
+  }
+}
