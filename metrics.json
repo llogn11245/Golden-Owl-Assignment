@@ -1,0 +1,3219 @@
+{
+  "schema_version": 1,
+  "labels": "labels/ie_gold.json",
+  "extracted": "/home/llogn/GO_Assignment/out/extracted",
+  "resumes": {
+    "in_labels": 25,
+    "scored": 25,
+    "missing_output": [],
+    "failed_extraction": []
+  },
+  "run": {
+    "model": "qwen3:1.7b",
+    "prompt_version": "v6",
+    "ocr": {
+      "engine": "rapidocr/PP-OCRv6-small",
+      "dpi": 300
+    },
+    "tokens_in": 32666,
+    "tokens_out": 11727,
+    "cost_usd": 0.0,
+    "wall_seconds": 377.92
+  },
+  "settings": {
+    "normalization": "accents folded, casefolded, punctuation removed; dates by year when year-only; phones by digits",
+    "fuzzy_threshold": 0.9,
+    "object_threshold": 0.5,
+    "matching": "Hungarian assignment for skills and object lists",
+    "degree_rule": "prediction counts as correct when it is the ground-truth credential plus extra text (templates print degree and field of study on one line); `ie.strict` disables this rule",
+    "null_gt": "ground-truth null/[] is never scored as a positive"
+  },
+  "ie": {
+    "overall": {
+      "micro": {
+        "tp": 1065,
+        "fp": 102,
+        "fn": 141,
+        "precision": 0.9126,
+        "recall": 0.8831,
+        "f1": 0.8976,
+        "support": 1206
+      },
+      "macro": {
+        "precision": 0.8408,
+        "recall": 0.8633,
+        "f1": 0.8505,
+        "fields": 19
+      },
+      "per_field": {
+        "certifications.date": {
+          "tp": 30,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.9091,
+          "recall": 0.9677,
+          "f1": 0.9375,
+          "support": 31
+        },
+        "certifications.issuer": {
+          "tp": 29,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.8788,
+          "recall": 0.9355,
+          "f1": 0.9062,
+          "support": 31
+        },
+        "certifications.name": {
+          "tp": 27,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.8182,
+          "recall": 0.871,
+          "f1": 0.8438,
+          "support": 31
+        },
+        "education.degree": {
+          "tp": 37,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.9487,
+          "recall": 1.0,
+          "f1": 0.9737,
+          "support": 37
+        },
+        "education.field_of_study": {
+          "tp": 37,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.9487,
+          "recall": 1.0,
+          "f1": 0.9737,
+          "support": 37
+        },
+        "education.gpa": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.8333,
+          "recall": 0.8333,
+          "f1": 0.8333,
+          "support": 12
+        },
+        "education.graduation_date": {
+          "tp": 32,
+          "fp": 6,
+          "fn": 5,
+          "precision": 0.8421,
+          "recall": 0.8649,
+          "f1": 0.8533,
+          "support": 37
+        },
+        "education.university": {
+          "tp": 36,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.9231,
+          "recall": 0.973,
+          "f1": 0.9474,
+          "support": 37
+        },
+        "email": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 25
+        },
+        "experience.company": {
+          "tp": 53,
+          "fp": 13,
+          "fn": 14,
+          "precision": 0.803,
+          "recall": 0.791,
+          "f1": 0.797,
+          "support": 67
+        },
+        "experience.end_date": {
+          "tp": 61,
+          "fp": 5,
+          "fn": 6,
+          "precision": 0.9242,
+          "recall": 0.9104,
+          "f1": 0.9173,
+          "support": 67
+        },
+        "experience.job_title": {
+          "tp": 62,
+          "fp": 4,
+          "fn": 5,
+          "precision": 0.9394,
+          "recall": 0.9254,
+          "f1": 0.9323,
+          "support": 67
+        },
+        "experience.start_date": {
+          "tp": 63,
+          "fp": 3,
+          "fn": 4,
+          "precision": 0.9545,
+          "recall": 0.9403,
+          "f1": 0.9474,
+          "support": 67
+        },
+        "location": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 25
+        },
+        "name": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 25
+        },
+        "phone": {
+          "tp": 24,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.96,
+          "recall": 0.96,
+          "f1": 0.96,
+          "support": 25
+        },
+        "projects.description": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 26,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 26
+        },
+        "projects.name": {
+          "tp": 14,
+          "fp": 28,
+          "fn": 12,
+          "precision": 0.3333,
+          "recall": 0.5385,
+          "f1": 0.4118,
+          "support": 26
+        },
+        "skills": {
+          "tp": 475,
+          "fp": 20,
+          "fn": 58,
+          "precision": 0.9596,
+          "recall": 0.8912,
+          "f1": 0.9241,
+          "support": 533
+        }
+      }
+    },
+    "by_input_type": {
+      "image_jpg": {
+        "micro": {
+          "tp": 325,
+          "fp": 61,
+          "fn": 77,
+          "precision": 0.842,
+          "recall": 0.8085,
+          "f1": 0.8249,
+          "support": 402
+        },
+        "macro": {
+          "precision": 0.7834,
+          "recall": 0.8085,
+          "f1": 0.7924,
+          "fields": 19
+        },
+        "per_field": {
+          "certifications.date": {
+            "tp": 12,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.8571,
+            "recall": 0.9231,
+            "f1": 0.8889,
+            "support": 13
+          },
+          "certifications.issuer": {
+            "tp": 11,
+            "fp": 3,
+            "fn": 2,
+            "precision": 0.7857,
+            "recall": 0.8462,
+            "f1": 0.8148,
+            "support": 13
+          },
+          "certifications.name": {
+            "tp": 9,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.6429,
+            "recall": 0.6923,
+            "f1": 0.6667,
+            "support": 13
+          },
+          "education.degree": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9167,
+            "recall": 1.0,
+            "f1": 0.9565,
+            "support": 11
+          },
+          "education.field_of_study": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9167,
+            "recall": 1.0,
+            "f1": 0.9565,
+            "support": 11
+          },
+          "education.gpa": {
+            "tp": 7,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "support": 8
+          },
+          "education.graduation_date": {
+            "tp": 8,
+            "fp": 4,
+            "fn": 3,
+            "precision": 0.6667,
+            "recall": 0.7273,
+            "f1": 0.6957,
+            "support": 11
+          },
+          "education.university": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9167,
+            "recall": 1.0,
+            "f1": 0.9565,
+            "support": 11
+          },
+          "email": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "experience.company": {
+            "tp": 16,
+            "fp": 7,
+            "fn": 8,
+            "precision": 0.6957,
+            "recall": 0.6667,
+            "f1": 0.6809,
+            "support": 24
+          },
+          "experience.end_date": {
+            "tp": 19,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0.8261,
+            "recall": 0.7917,
+            "f1": 0.8085,
+            "support": 24
+          },
+          "experience.job_title": {
+            "tp": 20,
+            "fp": 3,
+            "fn": 4,
+            "precision": 0.8696,
+            "recall": 0.8333,
+            "f1": 0.8511,
+            "support": 24
+          },
+          "experience.start_date": {
+            "tp": 21,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.913,
+            "recall": 0.875,
+            "f1": 0.8936,
+            "support": 24
+          },
+          "location": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "name": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "phone": {
+            "tp": 7,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "support": 8
+          },
+          "projects.description": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 9
+          },
+          "projects.name": {
+            "tp": 4,
+            "fp": 17,
+            "fn": 5,
+            "precision": 0.1905,
+            "recall": 0.4444,
+            "f1": 0.2667,
+            "support": 9
+          },
+          "skills": {
+            "tp": 134,
+            "fp": 9,
+            "fn": 31,
+            "precision": 0.9371,
+            "recall": 0.8121,
+            "f1": 0.8701,
+            "support": 165
+          }
+        }
+      },
+      "scanned_pdf": {
+        "micro": {
+          "tp": 335,
+          "fp": 27,
+          "fn": 43,
+          "precision": 0.9254,
+          "recall": 0.8862,
+          "f1": 0.9054,
+          "support": 378
+        },
+        "macro": {
+          "precision": 0.8478,
+          "recall": 0.8676,
+          "f1": 0.8567,
+          "fields": 18
+        },
+        "per_field": {
+          "certifications.date": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8889,
+            "recall": 1.0,
+            "f1": 0.9412,
+            "support": 8
+          },
+          "certifications.issuer": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8889,
+            "recall": 1.0,
+            "f1": 0.9412,
+            "support": 8
+          },
+          "certifications.name": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8889,
+            "recall": 1.0,
+            "f1": 0.9412,
+            "support": 8
+          },
+          "education.degree": {
+            "tp": 12,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9231,
+            "recall": 1.0,
+            "f1": 0.96,
+            "support": 12
+          },
+          "education.field_of_study": {
+            "tp": 12,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9231,
+            "recall": 1.0,
+            "f1": 0.96,
+            "support": 12
+          },
+          "education.graduation_date": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9167,
+            "recall": 0.9167,
+            "f1": 0.9167,
+            "support": 12
+          },
+          "education.university": {
+            "tp": 11,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.8462,
+            "recall": 0.9167,
+            "f1": 0.88,
+            "support": 12
+          },
+          "email": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "experience.company": {
+            "tp": 15,
+            "fp": 5,
+            "fn": 6,
+            "precision": 0.75,
+            "recall": 0.7143,
+            "f1": 0.7317,
+            "support": 21
+          },
+          "experience.end_date": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9524,
+            "f1": 0.9756,
+            "support": 21
+          },
+          "experience.job_title": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9524,
+            "f1": 0.9756,
+            "support": 21
+          },
+          "experience.start_date": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9524,
+            "f1": 0.9756,
+            "support": 21
+          },
+          "location": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "name": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "phone": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "projects.description": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 10
+          },
+          "projects.name": {
+            "tp": 3,
+            "fp": 8,
+            "fn": 7,
+            "precision": 0.2727,
+            "recall": 0.3,
+            "f1": 0.2857,
+            "support": 10
+          },
+          "skills": {
+            "tp": 155,
+            "fp": 6,
+            "fn": 15,
+            "precision": 0.9627,
+            "recall": 0.9118,
+            "f1": 0.9366,
+            "support": 170
+          }
+        }
+      },
+      "text_pdf": {
+        "micro": {
+          "tp": 405,
+          "fp": 14,
+          "fn": 21,
+          "precision": 0.9666,
+          "recall": 0.9507,
+          "f1": 0.9586,
+          "support": 426
+        },
+        "macro": {
+          "precision": 0.9041,
+          "recall": 0.9273,
+          "f1": 0.9142,
+          "fields": 19
+        },
+        "per_field": {
+          "certifications.date": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "certifications.issuer": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "certifications.name": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "education.degree": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 14
+          },
+          "education.field_of_study": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 14
+          },
+          "education.gpa": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "support": 4
+          },
+          "education.graduation_date": {
+            "tp": 13,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9286,
+            "recall": 0.9286,
+            "f1": 0.9286,
+            "support": 14
+          },
+          "education.university": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 14
+          },
+          "email": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 9
+          },
+          "experience.company": {
+            "tp": 22,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9565,
+            "recall": 1.0,
+            "f1": 0.9778,
+            "support": 22
+          },
+          "experience.end_date": {
+            "tp": 22,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9565,
+            "recall": 1.0,
+            "f1": 0.9778,
+            "support": 22
+          },
+          "experience.job_title": {
+            "tp": 22,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9565,
+            "recall": 1.0,
+            "f1": 0.9778,
+            "support": 22
+          },
+          "experience.start_date": {
+            "tp": 22,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9565,
+            "recall": 1.0,
+            "f1": 0.9778,
+            "support": 22
+          },
+          "location": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 9
+          },
+          "name": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 9
+          },
+          "phone": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 9
+          },
+          "projects.description": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 7,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 7
+          },
+          "projects.name": {
+            "tp": 7,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.7,
+            "recall": 1.0,
+            "f1": 0.8235,
+            "support": 7
+          },
+          "skills": {
+            "tp": 186,
+            "fp": 5,
+            "fn": 12,
+            "precision": 0.9738,
+            "recall": 0.9394,
+            "f1": 0.9563,
+            "support": 198
+          }
+        }
+      }
+    },
+    "by_tier": {
+      "T1": {
+        "micro": {
+          "tp": 205,
+          "fp": 9,
+          "fn": 14,
+          "precision": 0.9579,
+          "recall": 0.9361,
+          "f1": 0.9469,
+          "support": 219
+        },
+        "macro": {
+          "precision": 0.9129,
+          "recall": 0.9177,
+          "f1": 0.9152,
+          "fields": 19
+        },
+        "per_field": {
+          "certifications.date": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 6
+          },
+          "certifications.issuer": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 6
+          },
+          "certifications.name": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8333,
+            "recall": 0.8333,
+            "f1": 0.8333,
+            "support": 6
+          },
+          "education.degree": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 7
+          },
+          "education.field_of_study": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 7
+          },
+          "education.gpa": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "education.graduation_date": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 7
+          },
+          "education.university": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 7
+          },
+          "email": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "experience.company": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11
+          },
+          "experience.end_date": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11
+          },
+          "experience.job_title": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11
+          },
+          "experience.start_date": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11
+          },
+          "location": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "name": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "phone": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "projects.description": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8
+          },
+          "projects.name": {
+            "tp": 5,
+            "fp": 4,
+            "fn": 3,
+            "precision": 0.5556,
+            "recall": 0.625,
+            "f1": 0.5882,
+            "support": 8
+          },
+          "skills": {
+            "tp": 88,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.9565,
+            "recall": 0.9778,
+            "f1": 0.967,
+            "support": 90
+          }
+        }
+      },
+      "T2": {
+        "micro": {
+          "tp": 199,
+          "fp": 54,
+          "fn": 67,
+          "precision": 0.7866,
+          "recall": 0.7481,
+          "f1": 0.7669,
+          "support": 266
+        },
+        "macro": {
+          "precision": 0.7203,
+          "recall": 0.782,
+          "f1": 0.735,
+          "fields": 19
+        },
+        "per_field": {
+          "certifications.date": {
+            "tp": 7,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.7778,
+            "recall": 0.875,
+            "f1": 0.8235,
+            "support": 8
+          },
+          "certifications.issuer": {
+            "tp": 6,
+            "fp": 3,
+            "fn": 2,
+            "precision": 0.6667,
+            "recall": 0.75,
+            "f1": 0.7059,
+            "support": 8
+          },
+          "certifications.name": {
+            "tp": 6,
+            "fp": 3,
+            "fn": 2,
+            "precision": 0.6667,
+            "recall": 0.75,
+            "f1": 0.7059,
+            "support": 8
+          },
+          "education.degree": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8571,
+            "recall": 1.0,
+            "f1": 0.9231,
+            "support": 6
+          },
+          "education.field_of_study": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8571,
+            "recall": 1.0,
+            "f1": 0.9231,
+            "support": 6
+          },
+          "education.gpa": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "support": 4
+          },
+          "education.graduation_date": {
+            "tp": 2,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.2857,
+            "recall": 0.3333,
+            "f1": 0.3077,
+            "support": 6
+          },
+          "education.university": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8571,
+            "recall": 1.0,
+            "f1": 0.9231,
+            "support": 6
+          },
+          "email": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "experience.company": {
+            "tp": 10,
+            "fp": 6,
+            "fn": 7,
+            "precision": 0.625,
+            "recall": 0.5882,
+            "f1": 0.6061,
+            "support": 17
+          },
+          "experience.end_date": {
+            "tp": 12,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0.75,
+            "recall": 0.7059,
+            "f1": 0.7273,
+            "support": 17
+          },
+          "experience.job_title": {
+            "tp": 13,
+            "fp": 3,
+            "fn": 4,
+            "precision": 0.8125,
+            "recall": 0.7647,
+            "f1": 0.7879,
+            "support": 17
+          },
+          "experience.start_date": {
+            "tp": 14,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.875,
+            "recall": 0.8235,
+            "f1": 0.8485,
+            "support": 17
+          },
+          "location": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "name": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "phone": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "support": 5
+          },
+          "projects.description": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3
+          },
+          "projects.name": {
+            "tp": 3,
+            "fp": 12,
+            "fn": 0,
+            "precision": 0.2,
+            "recall": 1.0,
+            "f1": 0.3333,
+            "support": 3
+          },
+          "skills": {
+            "tp": 86,
+            "fp": 9,
+            "fn": 34,
+            "precision": 0.9053,
+            "recall": 0.7167,
+            "f1": 0.8,
+            "support": 120
+          }
+        }
+      },
+      "T3": {
+        "micro": {
+          "tp": 225,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9698,
+          "recall": 0.9494,
+          "f1": 0.9595,
+          "support": 237
+        },
+        "macro": {
+          "precision": 0.8874,
+          "recall": 0.89,
+          "f1": 0.8886,
+          "fields": 19
+        },
+        "per_field": {
+          "certifications.date": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 6
+          },
+          "certifications.issuer": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 6
+          },
+          "certifications.name": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 6
+          },
+          "education.degree": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "education.field_of_study": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "education.gpa": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "support": 3
+          },
+          "education.graduation_date": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "education.university": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "email": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "experience.company": {
+            "tp": 10,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9091,
+            "recall": 0.9091,
+            "f1": 0.9091,
+            "support": 11
+          },
+          "experience.end_date": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11
+          },
+          "experience.job_title": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11
+          },
+          "experience.start_date": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11
+          },
+          "location": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "name": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "phone": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "projects.description": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 6,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 6
+          },
+          "projects.name": {
+            "tp": 2,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.2857,
+            "recall": 0.3333,
+            "f1": 0.3077,
+            "support": 6
+          },
+          "skills": {
+            "tp": 108,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 108
+          }
+        }
+      },
+      "T4": {
+        "micro": {
+          "tp": 199,
+          "fp": 24,
+          "fn": 36,
+          "precision": 0.8924,
+          "recall": 0.8468,
+          "f1": 0.869,
+          "support": 235
+        },
+        "macro": {
+          "precision": 0.8112,
+          "recall": 0.8444,
+          "f1": 0.825,
+          "fields": 18
+        },
+        "per_field": {
+          "certifications.date": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8889,
+            "support": 4
+          },
+          "certifications.issuer": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8889,
+            "support": 4
+          },
+          "certifications.name": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8889,
+            "support": 4
+          },
+          "education.degree": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8889,
+            "recall": 1.0,
+            "f1": 0.9412,
+            "support": 8
+          },
+          "education.field_of_study": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8889,
+            "recall": 1.0,
+            "f1": 0.9412,
+            "support": 8
+          },
+          "education.graduation_date": {
+            "tp": 7,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "support": 8
+          },
+          "education.university": {
+            "tp": 7,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.7778,
+            "recall": 0.875,
+            "f1": 0.8235,
+            "support": 8
+          },
+          "email": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "experience.company": {
+            "tp": 9,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0.6923,
+            "recall": 0.6429,
+            "f1": 0.6667,
+            "support": 14
+          },
+          "experience.end_date": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963,
+            "support": 14
+          },
+          "experience.job_title": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963,
+            "support": 14
+          },
+          "experience.start_date": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963,
+            "support": 14
+          },
+          "location": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "name": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "phone": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "projects.description": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 6,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 6
+          },
+          "projects.name": {
+            "tp": 1,
+            "fp": 6,
+            "fn": 5,
+            "precision": 0.1429,
+            "recall": 0.1667,
+            "f1": 0.1538,
+            "support": 6
+          },
+          "skills": {
+            "tp": 88,
+            "fp": 6,
+            "fn": 15,
+            "precision": 0.9362,
+            "recall": 0.8544,
+            "f1": 0.8934,
+            "support": 103
+          }
+        }
+      },
+      "T5": {
+        "micro": {
+          "tp": 237,
+          "fp": 8,
+          "fn": 12,
+          "precision": 0.9673,
+          "recall": 0.9518,
+          "f1": 0.9595,
+          "support": 249
+        },
+        "macro": {
+          "precision": 0.9086,
+          "recall": 0.9328,
+          "f1": 0.9195,
+          "fields": 19
+        },
+        "per_field": {
+          "certifications.date": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 7
+          },
+          "certifications.issuer": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 7
+          },
+          "certifications.name": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8571,
+            "recall": 0.8571,
+            "f1": 0.8571,
+            "support": 7
+          },
+          "education.degree": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "education.field_of_study": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "education.gpa": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "education.graduation_date": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "education.university": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 8
+          },
+          "email": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "experience.company": {
+            "tp": 13,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.8667,
+            "recall": 0.9286,
+            "f1": 0.8966,
+            "support": 14
+          },
+          "experience.end_date": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9333,
+            "recall": 1.0,
+            "f1": 0.9655,
+            "support": 14
+          },
+          "experience.job_title": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9333,
+            "recall": 1.0,
+            "f1": 0.9655,
+            "support": 14
+          },
+          "experience.start_date": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9333,
+            "recall": 1.0,
+            "f1": 0.9655,
+            "support": 14
+          },
+          "location": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "name": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "phone": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "projects.description": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3
+          },
+          "projects.name": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571,
+            "support": 3
+          },
+          "skills": {
+            "tp": 105,
+            "fp": 1,
+            "fn": 7,
+            "precision": 0.9906,
+            "recall": 0.9375,
+            "f1": 0.9633,
+            "support": 112
+          }
+        }
+      }
+    },
+    "strict": {
+      "micro": {
+        "tp": 1026,
+        "fp": 141,
+        "fn": 180,
+        "precision": 0.8792,
+        "recall": 0.8507,
+        "f1": 0.8647,
+        "support": 1206
+      },
+      "macro": {
+        "precision": 0.7882,
+        "recall": 0.8078,
+        "f1": 0.7964,
+        "fields": 19
+      },
+      "per_field": {
+        "certifications.date": {
+          "tp": 30,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.9091,
+          "recall": 0.9677,
+          "f1": 0.9375,
+          "support": 31
+        },
+        "certifications.issuer": {
+          "tp": 29,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.8788,
+          "recall": 0.9355,
+          "f1": 0.9062,
+          "support": 31
+        },
+        "certifications.name": {
+          "tp": 27,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.8182,
+          "recall": 0.871,
+          "f1": 0.8438,
+          "support": 31
+        },
+        "education.degree": {
+          "tp": 0,
+          "fp": 39,
+          "fn": 37,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 37
+        },
+        "education.field_of_study": {
+          "tp": 36,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.9231,
+          "recall": 0.973,
+          "f1": 0.9474,
+          "support": 37
+        },
+        "education.gpa": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.8333,
+          "recall": 0.8333,
+          "f1": 0.8333,
+          "support": 12
+        },
+        "education.graduation_date": {
+          "tp": 32,
+          "fp": 6,
+          "fn": 5,
+          "precision": 0.8421,
+          "recall": 0.8649,
+          "f1": 0.8533,
+          "support": 37
+        },
+        "education.university": {
+          "tp": 35,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.8974,
+          "recall": 0.9459,
+          "f1": 0.9211,
+          "support": 37
+        },
+        "email": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 25
+        },
+        "experience.company": {
+          "tp": 53,
+          "fp": 13,
+          "fn": 14,
+          "precision": 0.803,
+          "recall": 0.791,
+          "f1": 0.797,
+          "support": 67
+        },
+        "experience.end_date": {
+          "tp": 61,
+          "fp": 5,
+          "fn": 6,
+          "precision": 0.9242,
+          "recall": 0.9104,
+          "f1": 0.9173,
+          "support": 67
+        },
+        "experience.job_title": {
+          "tp": 62,
+          "fp": 4,
+          "fn": 5,
+          "precision": 0.9394,
+          "recall": 0.9254,
+          "f1": 0.9323,
+          "support": 67
+        },
+        "experience.start_date": {
+          "tp": 63,
+          "fp": 3,
+          "fn": 4,
+          "precision": 0.9545,
+          "recall": 0.9403,
+          "f1": 0.9474,
+          "support": 67
+        },
+        "location": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 25
+        },
+        "name": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 25
+        },
+        "phone": {
+          "tp": 24,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.96,
+          "recall": 0.96,
+          "f1": 0.96,
+          "support": 25
+        },
+        "projects.description": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 26,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 26
+        },
+        "projects.name": {
+          "tp": 14,
+          "fp": 28,
+          "fn": 12,
+          "precision": 0.3333,
+          "recall": 0.5385,
+          "f1": 0.4118,
+          "support": 26
+        },
+        "skills": {
+          "tp": 475,
+          "fp": 20,
+          "fn": 58,
+          "precision": 0.9596,
+          "recall": 0.8912,
+          "f1": 0.9241,
+          "support": 533
+        }
+      }
+    }
+  },
+  "details": {
+    "cv_00001": {
+      "input_type": "image_jpg",
+      "tier": "T1",
+      "status": "ok",
+      "tp": 31,
+      "fp": 0,
+      "fn": 0,
+      "mismatches": []
+    },
+    "cv_00002": {
+      "input_type": "text_pdf",
+      "tier": "T1",
+      "status": "ok",
+      "tp": 37,
+      "fp": 3,
+      "fn": 2,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "Care Coordination",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Care",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Coordination",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Implemented Clinical Trial Management using REDCap, achieving 99.9% uptime and handling 50k+ requests daily",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00003": {
+      "input_type": "image_jpg",
+      "tier": "T1",
+      "status": "ok",
+      "tp": 49,
+      "fp": 4,
+      "fn": 7,
+      "mismatches": [
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "certifications.name",
+          "gt": "Teaching Certificate",
+          "pred": "Teaching Certificate —State Department of Education",
+          "kind": "wrong"
+        }
+      ]
+    },
+    "cv_00004": {
+      "input_type": "text_pdf",
+      "tier": "T1",
+      "status": "ok",
+      "tp": 36,
+      "fp": 2,
+      "fn": 3,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "Accreditation Reporting",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Accreditation",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Reporting",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Implemented Curriculum Redesign using Turnitin, achieving 99.9% uptime and handling 50k+ requests daily",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Developed Competency-Based Program using Google Classroom, reducing processing time by 60% through algorithmic improvements",
+          "pred": null,
+          "kind": "missed"
+        }
+      ]
+    },
+    "cv_00005": {
+      "input_type": "scanned_pdf",
+      "tier": "T1",
+      "status": "ok",
+      "tp": 52,
+      "fp": 0,
+      "fn": 2,
+      "mismatches": [
+        {
+          "field": "projects.description",
+          "gt": "Implemented Data Quality Monitor using SQL, achieving 99.9% uptime and handling 50k+ requests daily",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Implemented Data Quality Monitor using MATLAB, achieving 99.9% uptime and handling 50k+ requests daily",
+          "pred": null,
+          "kind": "missed"
+        }
+      ]
+    },
+    "cv_00006": {
+      "input_type": "image_jpg",
+      "tier": "T2",
+      "status": "ok",
+      "tp": 29,
+      "fp": 24,
+      "fn": 15,
+      "mismatches": [
+        {
+          "field": "phone",
+          "gt": "(570)448-2814",
+          "pred": "2024-04 — Present",
+          "kind": "wrong"
+        },
+        {
+          "field": "skills",
+          "gt": "PlanetScale",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Git",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Cloudflare",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Railway",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Anthropic",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Replicate",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Hugging Face",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "CI/CD",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Optimized database queries using Docker, improving query performance",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Docker",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Cl/CD",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Kotlin",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Innovation Award — Google DevFest",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "experience.company",
+          "gt": "HashiCorp",
+          "pred": "AlEngineer",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.job_title",
+          "gt": "AI Engineer",
+          "pred": "Backend Developer",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "experience",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "certifications",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00007": {
+      "input_type": "image_jpg",
+      "tier": "T2",
+      "status": "ok",
+      "tp": 40,
+      "fp": 9,
+      "fn": 12,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "LlamaIndex",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Azure OpenAI",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Event-Driven Architecture",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Agile",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "GraphQL",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "education.graduation_date",
+          "gt": "2018",
+          "pred": "2023",
+          "kind": "wrong"
+        },
+        {
+          "field": "education.gpa",
+          "gt": null,
+          "pred": "3.17",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "education.graduation_date",
+          "gt": "2017",
+          "pred": "2018",
+          "kind": "wrong"
+        },
+        {
+          "field": "education.gpa",
+          "gt": "3.17",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "experience.company",
+          "gt": "InfraCore",
+          "pred": "Azure OpenAl",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.end_date",
+          "gt": "Present",
+          "pred": "2024-05",
+          "kind": "wrong"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "certifications.issuer",
+          "gt": "Cambridge Assessment English",
+          "pred": "Cambridge Assessment",
+          "kind": "wrong"
+        },
+        {
+          "field": "certifications.name",
+          "gt": "Certified Information Security Manager (CISM)",
+          "pred": "Certified Information Security",
+          "kind": "wrong"
+        }
+      ]
+    },
+    "cv_00008": {
+      "input_type": "image_jpg",
+      "tier": "T2",
+      "status": "ok",
+      "tp": 43,
+      "fp": 14,
+      "fn": 13,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "Gradescope",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "PowerPoint",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Lesson Planning",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Education",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Standardizing Grading",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Instructional Designer",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "French (Conversational)",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "education.graduation_date",
+          "gt": "2016",
+          "pred": "2023-09",
+          "kind": "wrong"
+        },
+        {
+          "field": "education",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "experience.start_date",
+          "gt": "2015-11",
+          "pred": "2019-07",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.end_date",
+          "gt": "2019-07",
+          "pred": "Present",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "certifications",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "certifications",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00009": {
+      "input_type": "text_pdf",
+      "tier": "T2",
+      "status": "ok",
+      "tp": 47,
+      "fp": 2,
+      "fn": 6,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "Microservices",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Event-Driven Architecture",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "TDD",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Scrum",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "education.graduation_date",
+          "gt": "2017",
+          "pred": "2018",
+          "kind": "wrong"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Built File Processing Service with Django and Nginx, serving 10,000+ daily active users",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00010": {
+      "input_type": "image_jpg",
+      "tier": "T2",
+      "status": "ok",
+      "tp": 40,
+      "fp": 5,
+      "fn": 21,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "DynamoDB",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Supabase",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "PostgreSQL",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "CockroachDB",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "MongoDB",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Kafka",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "RabbitMQ",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Fly.io",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "AWS Bedrock",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Google Gemini",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Claude API",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Microservices",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "CI/CD",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Event-Driven Architecture",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "experience.end_date",
+          "gt": "Present",
+          "pred": "2023-07",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.company",
+          "gt": "Figma",
+          "pred": "Smithfurt, Brazil",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.company",
+          "gt": "ResumeAI",
+          "pred": "Figma",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.job_title",
+          "gt": "AI Engineer",
+          "pred": "Backend Developer",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.company",
+          "gt": "Figma",
+          "pred": "DynamoDB",
+          "kind": "wrong"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Developed User Management API using Go, reducing processing time by 60% through algorithmic improvements",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Designed Microservices Platform leveraging TypeScript microservices architecture with Express.js for caching",
+          "pred": null,
+          "kind": "missed"
+        }
+      ]
+    },
+    "cv_00011": {
+      "input_type": "image_jpg",
+      "tier": "T3",
+      "status": "ok",
+      "tp": 48,
+      "fp": 3,
+      "fn": 5,
+      "mismatches": [
+        {
+          "field": "projects.description",
+          "gt": "Built Landing Page Optimization using Campaign Budgeting and SEM, enabling automated processing and improving efficiency by 40%",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00012": {
+      "input_type": "scanned_pdf",
+      "tier": "T3",
+      "status": "ok",
+      "tp": 40,
+      "fp": 2,
+      "fn": 4,
+      "mismatches": [
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00013": {
+      "input_type": "text_pdf",
+      "tier": "T3",
+      "status": "ok",
+      "tp": 50,
+      "fp": 1,
+      "fn": 1,
+      "mismatches": [
+        {
+          "field": "education.gpa",
+          "gt": null,
+          "pred": "3.70",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "education.gpa",
+          "gt": "3.70",
+          "pred": null,
+          "kind": "missed"
+        }
+      ]
+    },
+    "cv_00014": {
+      "input_type": "scanned_pdf",
+      "tier": "T3",
+      "status": "ok",
+      "tp": 44,
+      "fp": 1,
+      "fn": 1,
+      "mismatches": [
+        {
+          "field": "experience.company",
+          "gt": "ResumeAI",
+          "pred": "ResumeAl",
+          "kind": "wrong"
+        }
+      ]
+    },
+    "cv_00015": {
+      "input_type": "text_pdf",
+      "tier": "T3",
+      "status": "ok",
+      "tp": 43,
+      "fp": 0,
+      "fn": 1,
+      "mismatches": [
+        {
+          "field": "projects.description",
+          "gt": "Designed and implemented Annual Budget Model with FactSet, integrating with Three-Statement Modeling for seamless data flow",
+          "pred": null,
+          "kind": "missed"
+        }
+      ]
+    },
+    "cv_00016": {
+      "input_type": "scanned_pdf",
+      "tier": "T4",
+      "status": "ok",
+      "tp": 45,
+      "fp": 0,
+      "fn": 1,
+      "mismatches": [
+        {
+          "field": "education.graduation_date",
+          "gt": "2018",
+          "pred": null,
+          "kind": "missed"
+        }
+      ]
+    },
+    "cv_00017": {
+      "input_type": "scanned_pdf",
+      "tier": "T4",
+      "status": "ok",
+      "tp": 27,
+      "fp": 10,
+      "fn": 14,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "Azure Health Data Services",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Care Coordination",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Triage",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "HIPAA Compliance",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Patient Education",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Medical Terminology",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Pharmacy Technician",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "AgentForge",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Streamlined clinical trial data collection in Clinical Trials",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Owned infection-control protocol compliance across 147 units",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Built clinical documentation in Epic MyChart",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "experience",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "certifications",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00018": {
+      "input_type": "scanned_pdf",
+      "tier": "T4",
+      "status": "ok",
+      "tp": 56,
+      "fp": 1,
+      "fn": 1,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "MLOps",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "ML0ps",
+          "kind": "hallucinated"
+        }
+      ]
+    },
+    "cv_00019": {
+      "input_type": "scanned_pdf",
+      "tier": "T4",
+      "status": "ok",
+      "tp": 39,
+      "fp": 7,
+      "fn": 11,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "OpenAI API",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Airflow",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Hugging Face Endpoints",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Lambda Labs",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Azure ML",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Computer Vision",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Feature Engineering",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Prompt Engineering",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "education.university",
+          "gt": "Harvard Law School",
+          "pred": "Hugging Face Endpoints",
+          "kind": "wrong"
+        },
+        {
+          "field": "education",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "experience.company",
+          "gt": "DataPulse",
+          "pred": "Airflow",
+          "kind": "wrong"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Built Anomaly Detection System with Python and Scala, serving 10,000+ daily active users",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00020": {
+      "input_type": "scanned_pdf",
+      "tier": "T4",
+      "status": "ok",
+      "tp": 32,
+      "fp": 6,
+      "fn": 9,
+      "mismatches": [
+        {
+          "field": "experience.company",
+          "gt": "Google",
+          "pred": "Google (contract)",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.company",
+          "gt": "Uber",
+          "pred": "Uber (full-time)",
+          "kind": "wrong"
+        },
+        {
+          "field": "experience.company",
+          "gt": "ParseLab",
+          "pred": "ParseLab (full-time)",
+          "kind": "wrong"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": "record",
+          "pred": null,
+          "kind": "record missed"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00021": {
+      "input_type": "image_jpg",
+      "tier": "T5",
+      "status": "ok",
+      "tp": 45,
+      "fp": 2,
+      "fn": 4,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "C",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "experience.company",
+          "gt": "Uber",
+          "pred": "sOC Analyst @ Uber",
+          "kind": "wrong"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Designed Penetration Testing Framework leveraging Splunk microservices architecture with PowerShell for caching",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "certifications.name",
+          "gt": "Bar Admission",
+          "pred": "Bar Admission — State Bar Association",
+          "kind": "wrong"
+        }
+      ]
+    },
+    "cv_00022": {
+      "input_type": "text_pdf",
+      "tier": "T5",
+      "status": "ok",
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "mismatches": []
+    },
+    "cv_00023": {
+      "input_type": "text_pdf",
+      "tier": "T5",
+      "status": "ok",
+      "tp": 41,
+      "fp": 0,
+      "fn": 3,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "MVVM",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Offline-First",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "Clean Architecture",
+          "pred": null,
+          "kind": "missed"
+        }
+      ]
+    },
+    "cv_00024": {
+      "input_type": "text_pdf",
+      "tier": "T5",
+      "status": "ok",
+      "tp": 37,
+      "fp": 6,
+      "fn": 2,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "Offline-First",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": "CI/CD for Mobile",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "skills",
+          "gt": null,
+          "pred": "Offline-First CI/CD for Mobile",
+          "kind": "hallucinated"
+        },
+        {
+          "field": "experience",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        },
+        {
+          "field": "projects",
+          "gt": null,
+          "pred": "record",
+          "kind": "record invented"
+        }
+      ]
+    },
+    "cv_00025": {
+      "input_type": "text_pdf",
+      "tier": "T5",
+      "status": "ok",
+      "tp": 54,
+      "fp": 0,
+      "fn": 3,
+      "mismatches": [
+        {
+          "field": "skills",
+          "gt": "Hugging Face Endpoints",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Implemented NLP Text Analyzer using Scala, achieving 99.9% uptime and handling 50k+ requests daily",
+          "pred": null,
+          "kind": "missed"
+        },
+        {
+          "field": "projects.description",
+          "gt": "Developed Computer Vision System using Go, reducing processing time by 60% through algorithmic improvements",
+          "pred": null,
+          "kind": "missed"
+        }
+      ]
+    }
+  }
+}

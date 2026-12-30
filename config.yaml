@@ -1,0 +1,55 @@
+# Resume Intelligence System — runtime configuration.
+#
+# Precedence: CLI flag > environment variable (RIS_* / OLLAMA_*) > this file.
+# Secrets never live here; put them in .env (see .env.example).
+
+extractor_version: 1.0.0
+
+llm:
+  provider: ollama
+  base_url: http://127.0.0.1:11434
+  model: qwen3:1.7b
+  # qwen3 is a hybrid thinking model; thinking only burns tokens for a
+  # schema-constrained extraction task, so it is off by default.
+  think: false
+  temperature: 0.0
+  seed: 42
+  num_ctx: 8192
+  num_predict: 1536
+  timeout_s: 600
+  max_retries: 1
+  # "schema" => Ollama grammar-constrained decoding against OUTPUT_SCHEMA in
+  # resume_intel/prompt.py; "json" => free-form JSON mode (prompt only).
+  format_mode: schema
+
+ocr:
+  engine: rapidocr
+  dpi: 300
+  # PP-OCR models ship inside the rapidocr package (PP-OCRv6 det/rec small).
+
+input:
+  min_text_chars: 40          # below this a PDF counts as scanned (no text layer)
+  image_exts: [".jpg", ".jpeg", ".png"]
+
+paths:
+  extracted: out/extracted
+  text: out/text
+  cache: out/cache
+
+postprocess:
+  # Values that are not grounded in the source text are nulled out.
+  # Dates are excluded because we rewrite them to YYYY-MM / YYYY.
+  ground_fields:
+    - name
+    - email
+    - phone
+    - location
+    - education
+    - experience
+    - projects
+    - certifications
+  ground_skills: false        # skills are matched fuzzily at eval time instead
+
+eval:
+  fuzzy_threshold: 0.90       # string similarity accepted as a match
+  object_threshold: 0.50      # min similarity for an education/experience/... pair
