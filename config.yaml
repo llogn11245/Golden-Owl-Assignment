@@ -1,0 +1,69 @@
+# Resume Intelligence System — runtime configuration.
+#
+# Precedence: CLI flag > environment variable > this file.
+# Secrets never live here: keys come from `.env` (see .env.example).
+
+paths:
+  # Everything generated at runtime goes under out/ and is gitignored.
+  out: out
+  extracted: out/extracted        # <resume_id>.json, valid vs resume.schema.json
+  intermediate: out/intermediate  # per-resume page text + layout blocks
+  cache: out/cache                # page text cache + model-answer cache
+  metrics: out/metrics            # metrics.json
+  logs: logs
+  schema: resume.schema.json
+  prompt: prompts/information_extraction.md
+  ocr_models: models/rapidocr     # optional local RapidOCR .onnx files
+
+llm:
+  provider: deepseek
+  model: deepseek-flash
+  api_key_env: DEEPSEEK_API_KEY
+  base_url: https://api.deepseek.com
+  temperature: 0.0
+  seed: 42
+  max_output_tokens: 4096
+  thinking: disabled
+  timeout_s: 180
+  max_retries: 4
+  min_interval_s: 1.0
+
+  response_format: json
+
+  # Used to turn the recorded token counts into a USD figure. Values are the
+  # published per-1M-token prices for deepseek-flash (cache-miss input, output)
+  # and its cache-hit input rate; off-peak hours are billed at a multiplier.
+  # Source + date are printed in the manifest so the number can be re-checked.
+  pricing:
+    currency: USD
+    as_of: "2026-12-31"
+    source: https://api-docs.deepseek.com/quick_start/pricing
+    input_per_mtok: 0.30        # cache miss, peak
+    cached_input_per_mtok: 0.006
+    output_per_mtok: 1.20
+    off_peak_multiplier: 0.5
+
+ocr:
+  engine: rapidocr
+  dpi: 300                  # rasterisation of scanned PDF pages
+  min_text_chars: 40        # below this a PDF counts as scanned (no text layer)
+  max_image_side: 2400      # downscale very large photos before OCR
+  min_image_side: 1400      # upscale small scans before OCR
+  max_side_len: 4000        # RapidOCR's internal downscale limit; below this it
+                            # shrinks the page and drops small glyphs ("CI/CD" -> "Cl/CD")
+  autocontrast: true        # low-contrast photos
+  text_score: 0.30          # drop OCR boxes below this confidence
+
+layout:
+  # Column detection is deterministic geometry, not semantics: it only decides
+  # reading order and column labels handed to the model.
+  gutter_ratio: 0.03        # min gutter width as a fraction of page width
+  column_share: 0.25        # min share of lines on each side of a gutter
+  max_crossing: 0.20        # share of lines allowed to cross a gutter (header/contact)
+
+evaluation:
+  fuzzy_threshold: 0.90     # string similarity accepted as a match
+  object_threshold: 0.50    # min similarity to pair two records
+
+logging:
+  level: INFO

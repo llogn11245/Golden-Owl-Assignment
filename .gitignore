@@ -1,1 +1,28 @@
-venv
+# --- secrets ---------------------------------------------------------------- #
+# Real keys never enter the repository; .env.example documents the variables.
+.env
+
+# --- local environment ------------------------------------------------------ #
+venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# --- generated artefacts ---------------------------------------------------- #
+# Only the empty directories are tracked; everything a run produces is not.
+out/extracted/*.json
+out/intermediate/*
+out/cache/*
+out/metrics/*
+logs/*.log
+!out/extracted/.gitkeep
+!out/intermediate/.gitkeep
+!out/cache/.gitkeep
+!out/metrics/.gitkeep
+!logs/.gitkeep
+
+# OCR weights, when the optional local models are dropped in.
+models/rapidocr/*.onnx
+models/rapidocr/*.onnx.*

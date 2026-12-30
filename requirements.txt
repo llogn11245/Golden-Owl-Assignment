@@ -1,22 +1,30 @@
 # Runtime dependencies for the Resume Intelligence System.
 #
-# Pinned to what was actually installed and tested in ./venv (Python 3.10.12).
+# Pinned to the versions that were installed and tested in ./venv (Python 3.10.12).
 # Install with:  python -m pip install -r requirements.txt
 #
-# NOTE: this file covers the *existing* dataset + data tooling. The extraction /
-# OCR / retrieval stack (run.py) will add its own packages here as it is built —
-# see HANDOFF.md, section "Open Decisions".
+# The dataset itself (dataset/resumes/) is already in the repository, so the
+# notebook-era generators (faker, weasyprint, jinja2) are not needed to run it.
 
-# --- core (used by the dataset tooling today) --------------------------------
-pypdfium2==5.16.1            # PDF → page images; page count; text-layer probe
-pdfminer.six==20260107       # text layer extraction from digital PDFs
-pillow==12.3.0               # image handling for scans / JPG page sets
-jsonschema==4.26.0           # validate ground truth & future extract output
+# --- ingestion: PDF text + raster ------------------------------------------- #
+pypdfium2==5.16.1            # only PDF backend: text lines + page rendering
+pillow==12.3.0               # page images, preprocessing for OCR
 
-# --- also required to re-run the generator notebook --------------------------
-faker==40.83.0               # synthetic identities
-jinja2==3.1.6                # CV templates
-weasyprint==70.0             # HTML → PDF rendering
-tqdm==4.70.2                 # progress bars in the generation loop
-python-dateutil==3.0.0       # relative date math (relativedelta)
-pydantic==2.14.4             # CVSchema models inside the notebook
+# --- OCR for scans / photos ------------------------------------------------- #
+rapidocr==3.10.1             # PP-OCRv6-small, line boxes + confidence
+onnxruntime==1.23.2          # inference backend (CPU)
+numpy==2.2.6                 # boxes / crops handed between OCR stages
+opencv-python-headless==5.1.0.95  # required by rapidocr at import time
+
+# --- extraction ------------------------------------------------------------- #
+langchain-core==1.7.7        # message types + chat model interface
+langchain-deepseek==1.1.1    # active provider (config.yaml: provider: deepseek)
+langchain-openai==1.7.4      # pulled in by langchain-deepseek
+openai==3.76.1               # transport + HTTP status codes for retries
+langchain-google-genai==4.4.4  # kept for provider: gemini
+google-genai==2.33.0
+requests==2.34.2             # GET /models to verify the pinned model tag
+
+# --- contracts / config ----------------------------------------------------- #
+jsonschema==4.26.0           # every answer is validated before it is written
+PyYAML==6.0.5                # config.yaml
