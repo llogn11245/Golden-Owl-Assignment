@@ -5,87 +5,62 @@
   "location": "Lake Jamesmouth, Canada",
   "education": [
     {
-      "university": "London School of Economics",
-      "degree": "M.Sc.",
-      "field_of_study": "Data Science",
+      "university": "King's College London",
+      "degree": "M.P.H.",
+      "field_of_study": "Health Administration",
       "graduation_date": "2017",
       "gpa": null
     },
     {
-      "university": "Georgia Tech",
-      "degree": "B.Tech.",
-      "field_of_study": "Information Technology",
-      "graduation_date": "2016",
+      "university": "UCSF School of Medicine",
+      "degree": "D.P.T.",
+      "field_of_study": "Physical Therapy",
+      "graduation_date": "2018",
       "gpa": null
     }
   ],
   "experience": [
     {
       "company": "Twilio",
-      "job_title": "AI Engineer",
+      "job_title": "Pharmacy Technician",
       "start_date": "2022-09",
       "end_date": "Present"
     },
     {
-      "company": "ModelShip",
-      "job_title": "Server-Side Developer",
-      "start_date": "2018-06",
-      "end_date": "2022-08"
+      "company": "AgentForge",
+      "job_title": "Pharmacy Technician",
+      "start_date": "2020-08",
+      "end_date": "2022-06"
     }
   ],
   "skills": [
-    "C#",
-    "Java",
-    "Kotlin",
-    "Rust",
-    "Gin",
-    "NestJS",
-    "Flask",
-    "LlamaIndex",
-    "ASP.NET",
-    "Supabase",
-    "Neon",
-    "Git",
-    "Nginx",
-    "Kubernetes",
-    "Helm",
-    "GitHub Actions",
-    "Cloudflare",
-    "GCP",
-    "Azure OpenAI",
-    "Google Gemini",
-    "Anthropic",
-    "Hugging Face",
-    "RAG Architecture",
-    "Event-Driven Architecture",
-    "Agile",
-    "Scrum",
-    "CI/CD"
+    "HL7 FHIR",
+    "Epic EHR",
+    "Cerner",
+    "eClinicalWorks",
+    "Allscripts",
+    "HIPAA Compliance Tools",
+    "Doximity",
+    "STATISTICA",
+    "SQL Server",
+    "PostgreSQL",
+    "AWS HealthLake",
+    "Azure Health Data Services",
+    "Care Coordination",
+    "Triage",
+    "HIPAA Compliance",
+    "Patient Education",
+    "Medical Terminology"
   ],
   "projects": [
     {
-      "name": "GraphQL Server",
-      "description": "Created Search Engine leveraging C# for core functionality and Flask for optimization"
+      "name": "Care Coordination Initiative",
+      "description": "Built Clinical Data Registry using HL7 FHIR and STATISTICA, enabling automated processing and improving efficiency by 40%"
     },
     {
-      "name": "File Processing Service",
-      "description": "Designed Message Queue System leveraging Helm microservices architecture with Gin for caching"
-    },
-    {
-      "name": "Search Engine",
-      "description": "Implemented REST API Framework using Gin, achieving 99.9% uptime and handling 50k+ requests daily"
+      "name": "Patient Portal",
+      "description": "Designed Clinical Documentation Improvement leveraging Epic EHR microservices architecture with Triage for caching"
     }
   ],
-  "certifications": [
-    {
-      "name": "AWS Certified Machine Learning",
-      "issuer": "Amazon Web Services",
-      "date": "2025"
-    },
-    {
-      "name": "Financial Risk Manager (FRM)",
-      "issuer": "GARP",
-      "date": "2024"
-    }
-  ]
+  "certifications": []
 }

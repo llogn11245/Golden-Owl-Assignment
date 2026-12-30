@@ -1,65 +1,78 @@
 {
-  "name": "John Atkinson",
-  "email": "john.atkinson@atkinson.dev",
-  "phone": "476-293-6763",
-  "location": "Port Ronaldburgh, Germany",
+  "name": "Rebecca Moyer",
+  "email": "rebecca.moyer@gmail.com",
+  "phone": "001-221-248-9513x4332",
+  "location": "South Cheryl, India",
   "education": [
     {
-      "university": "Stanford University",
-      "degree": "M.Tech.",
+      "university": "Imperial College London",
+      "degree": "M.Sc.",
       "field_of_study": "Data Science",
-      "graduation_date": "2021",
-      "gpa": "3.27"
+      "graduation_date": "2018",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Figma",
-      "job_title": "NLP Engineer",
-      "start_date": "2026-01",
+      "company": "ParseLab",
+      "job_title": "Penetration Tester",
+      "start_date": "2025-10",
       "end_date": "Present"
     },
     {
-      "company": "ModelShip",
-      "job_title": "ML Engineer",
-      "start_date": "2021-10",
-      "end_date": "2025-09"
+      "company": "ParseLab",
+      "job_title": "Penetration Tester",
+      "start_date": "2022-10",
+      "end_date": "2025-05"
+    },
+    {
+      "company": "Uber",
+      "job_title": "SOC Analyst",
+      "start_date": "2017-12",
+      "end_date": "2022-05"
     }
   ],
   "skills": [
-    "MATLAB",
-    "R",
-    "SQL",
-    "Scala",
-    "JAX",
-    "OpenCV",
-    "NumPy",
-    "Pandas",
-    "Weights & Biases",
-    "Qdrant",
-    "Weaviate",
-    "Snowflake",
+    "Bash",
+    "PowerShell",
+    "Go",
+    "C",
+    "Sigma",
+    "OWASP ZAP",
+    "Splunk",
+    "SonarQube",
+    "MongoDB",
     "PostgreSQL",
-    "ChromaDB",
-    "GCP Vertex AI",
-    "Databricks",
-    "Lambda Labs",
-    "Bedrock",
-    "NLP",
-    "Computer Vision",
-    "Prompt Engineering"
+    "Redis",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "SOC2 Compliance",
+    "Incident Response",
+    "Threat Modeling"
   ],
   "projects": [
     {
-      "name": "Data Quality Monitor",
-      "description": "Created Data Quality Monitor leveraging R for core functionality and MATLAB for optimization"
+      "name": "Threat Intelligence Feed",
+      "description": "Designed Penetration Testing Framework leveraging Splunk microservices architecture with PowerShell for caching"
     }
   ],
   "certifications": [
     {
-      "name": "CKAD",
-      "issuer": "CNCF",
-      "date": "2025"
+      "name": "Google Certified Educator Level 2",
+      "issuer": "Google",
+      "date": "2024"
+    },
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2020"
+    },
+    {
+      "name": "Bar Admission",
+      "issuer": "State Bar Association",
+      "date": "2021"
     }
   ]
 }

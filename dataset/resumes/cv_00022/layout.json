@@ -3,23 +3,23 @@
   "page_height": 842,
   "sections": [
     {
-      "type": "header",
+      "type": "header_centered",
       "label": "name",
       "y_range": [
         50,
-        80
+        90
       ],
       "x_range": [
-        50,
-        545
+        100,
+        495
       ]
     },
     {
       "type": "contact_block",
       "label": "contact_info",
       "y_range": [
-        80,
-        100
+        90,
+        110
       ],
       "x_range": [
         50,
@@ -28,10 +28,10 @@
     },
     {
       "type": "section_header",
-      "label": "summary",
+      "label": "about",
       "y_range": [
-        100,
-        120
+        110,
+        130
       ],
       "x_range": [
         50,
@@ -42,8 +42,8 @@
       "type": "summary_block",
       "label": "summary_text",
       "y_range": [
-        120,
-        150
+        130,
+        160
       ],
       "x_range": [
         50,
@@ -54,8 +54,8 @@
       "type": "section_header",
       "label": "experience",
       "y_range": [
-        150,
-        170
+        160,
+        180
       ],
       "x_range": [
         50,
@@ -66,20 +66,8 @@
       "type": "experience_entry",
       "label": "job_1",
       "y_range": [
-        170,
-        220
-      ],
-      "x_range": [
-        50,
-        545
-      ]
-    },
-    {
-      "type": "experience_entry",
-      "label": "job_2",
-      "y_range": [
-        220,
-        270
+        180,
+        230
       ],
       "x_range": [
         50,
@@ -90,20 +78,8 @@
       "type": "section_header",
       "label": "education",
       "y_range": [
-        270,
-        290
-      ],
-      "x_range": [
-        50,
-        545
-      ]
-    },
-    {
-      "type": "education_entry",
-      "label": "edu_1",
-      "y_range": [
-        290,
-        320
+        230,
+        250
       ],
       "x_range": [
         50,
@@ -114,20 +90,8 @@
       "type": "section_header",
       "label": "skills",
       "y_range": [
-        320,
-        340
-      ],
-      "x_range": [
-        50,
-        545
-      ]
-    },
-    {
-      "type": "skill_list",
-      "label": "skills_text",
-      "y_range": [
-        340,
-        370
+        250,
+        270
       ],
       "x_range": [
         50,
@@ -135,6 +99,6 @@
       ]
     }
   ],
-  "template": "T3_header_footer",
-  "tier": "T3"
+  "template": "T5_minimal",
+  "tier": "T5"
 }

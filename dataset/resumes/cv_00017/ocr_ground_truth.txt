@@ -1,0 +1,106 @@
+Jennifer
+Santiago
+
+Healthcare / Clinical
+
+CONTACT
+
+jennifer.santiago@yahoo.com
+001-534-521-6073x3754
+Lake Jamesmouth, Canada
+https://linkedin.com/in/jennifer-santiago
+https://github.com/jennifersantiago
+
+SKILLS
+
+HL7 FHIR
+
+Epic EHR
+
+Cerner
+
+eClinicalWorks
+
+Allscripts
+
+HIPAA Compliance Tools
+
+Doximity
+
+STATISTICA
+
+SQL Server
+
+PostgreSQL
+
+AWS HealthLake
+
+Azure Health Data Services
+
+Care Coordination
+
+Triage
+
+HIPAA Compliance
+
+Patient Education
+
+Medical Terminology
+
+ADDITIONAL
+
+Volunteer coding instructor at Lin-
+Rasmussen Youth Program, 2023-Present
+Outstanding Contributor — Google
+DevFest 2019
+
+Profile
+
+Senior-level healthcare and clinical care professional with 6 years of
+experience across HL7 FHIR, Epic EHR, Cerner. Known for delivering
+measurable results in patient care.
+
+Experience
+
+Pharmacy Technician
+Twilio
+Improved clinical documentation in Vital Signs Monitoring, reducing
+charting time by 35%
+Managed patient education sessions in STATISTICA, improving adherence
+by 11%
+
+2022-09 — Present
+
+Pharmacy Technician
+AgentForge
+Streamlined clinical trial data collection in Clinical Trials, ensuring
+protocol compliance
+Owned infection-control protocol compliance across 147 units
+Built clinical documentation in Epic MyChart, reducing charting time by
+27%
+
+2020-08 — 2022-06
+
+Education
+
+M.P.H. in Health Administration
+King's College London
+
+D.P.T. in Physical Therapy
+UCSF School of Medicine
+
+Projects
+
+2017
+
+2018
+
+Care Coordination Initiative
+Built Clinical Data Registry using HL7 FHIR and STATISTICA, enabling
+automated processing and improving efficiency by 40%
+
+Patient Portal
+Designed Clinical Documentation Improvement leveraging Epic EHR
+microservices architecture with Triage for caching
+
+

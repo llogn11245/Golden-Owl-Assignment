@@ -3,78 +3,90 @@
   "page_height": 842,
   "sections": [
     {
+      "type": "hero_header",
+      "label": "hero",
+      "y_range": [
+        0,
+        120
+      ],
+      "x_range": [
+        0,
+        595
+      ]
+    },
+    {
       "type": "header",
       "label": "name",
       "y_range": [
-        30,
-        60
+        10,
+        50
       ],
       "x_range": [
-        50,
-        545
+        20,
+        575
       ]
     },
     {
       "type": "contact_block",
       "label": "contact_info",
       "y_range": [
-        60,
-        90
+        50,
+        80
       ],
       "x_range": [
-        50,
-        545
+        20,
+        575
       ]
     },
     {
       "type": "section_header",
-      "label": "summary",
+      "label": "experience",
       "y_range": [
-        90,
-        110
+        120,
+        150
       ],
       "x_range": [
-        50,
-        545
+        20,
+        575
       ]
     },
     {
-      "type": "table",
-      "label": "experience_table",
+      "type": "experience_entry",
+      "label": "job_1",
       "y_range": [
-        110,
-        300
+        150,
+        200
       ],
       "x_range": [
-        50,
-        545
+        20,
+        575
       ]
     },
     {
-      "type": "table",
-      "label": "education_table",
+      "type": "section_header",
+      "label": "education",
       "y_range": [
-        300,
-        400
+        200,
+        230
       ],
       "x_range": [
-        50,
-        545
+        20,
+        575
       ]
     },
     {
-      "type": "table",
-      "label": "skills_table",
+      "type": "section_header",
+      "label": "skills",
       "y_range": [
-        400,
-        500
+        230,
+        260
       ],
       "x_range": [
-        50,
-        545
+        20,
+        575
       ]
     }
   ],
-  "template": "T3_table",
-  "tier": "T3"
+  "template": "T5_creative",
+  "tier": "T5"
 }

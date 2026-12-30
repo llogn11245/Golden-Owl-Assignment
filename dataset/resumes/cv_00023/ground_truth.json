@@ -1,99 +1,68 @@
 {
-  "name": "Joshua Taylor",
-  "email": "joshua.taylor@gmail.com",
-  "phone": "962.831.6658",
-  "location": "East Marissafurt, Canada",
+  "name": "Mary Travis",
+  "email": "mary.travis@yahoo.com",
+  "phone": "+1-557-698-6872x774",
+  "location": "Simsview, Brazil",
   "education": [
     {
-      "university": "University of Manchester",
-      "degree": "M.Eng.",
+      "university": "Carnegie Mellon University",
+      "degree": "B.A.",
       "field_of_study": "Software Engineering",
-      "graduation_date": "2017",
-      "gpa": null
+      "graduation_date": "2018",
+      "gpa": "3.73"
     },
     {
-      "university": "University of Melbourne",
+      "university": "UT Austin",
       "degree": "M.Eng.",
-      "field_of_study": "Data Science",
-      "graduation_date": "2017",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Uber",
-      "job_title": "Infrastructure Engineer",
-      "start_date": "2022-11",
+      "company": "CodeCraft Studios",
+      "job_title": "Android Developer",
+      "start_date": "2023-02",
       "end_date": "Present"
     },
     {
-      "company": "Block",
-      "job_title": "MLOps Engineer",
-      "start_date": "2020-07",
-      "end_date": "2022-11"
+      "company": "Airbnb",
+      "job_title": "Flutter Developer",
+      "start_date": "2020-06",
+      "end_date": "2022-10"
     },
     {
-      "company": "ParseLab",
-      "job_title": "MLOps Engineer",
-      "start_date": "2019-03",
-      "end_date": "2020-06"
+      "company": "Tesla",
+      "job_title": "React Native Developer",
+      "start_date": "2018-07",
+      "end_date": "2020-04"
     }
   ],
   "skills": [
-    "Bash",
-    "YAML",
-    "Pulumi",
-    "CDK",
-    "Crossplane",
-    "ArgoCD",
-    "CloudFormation",
-    "Buildah",
-    "Envoy",
-    "Linkerd",
-    "Istio",
-    "Docker",
-    "Jenkins",
-    "Argo Workflows",
-    "GitHub Actions",
-    "Azure DevOps",
-    "CircleCI",
-    "VictoriaMetrics",
-    "Thanos",
-    "Opsgenie",
-    "Prometheus",
-    "Hetzner",
-    "Azure",
-    "Oracle Cloud",
-    "Alibaba Cloud",
-    "Linode",
-    "MLflow",
-    "Seldon",
-    " Triton Inference Server",
-    "Kale",
-    "Incident Management",
-    "Platform Engineering",
-    "MLOps"
+    "C++",
+    "TypeScript",
+    "React Native",
+    "KMP",
+    "Jetpack Compose",
+    "Fastlane",
+    "TestFlight",
+    "Hive",
+    "Realm",
+    "RevenueCat",
+    "Supabase",
+    "AWS Amplify",
+    "Firebase",
+    "MVVM",
+    "Offline-First",
+    "Clean Architecture"
   ],
-  "projects": [
-    {
-      "name": "Disaster Recovery System",
-      "description": "Developed CI/CD Pipeline using YAML, reducing processing time by 60% through algorithmic improvements"
-    },
-    {
-      "name": "Kubernetes Cluster",
-      "description": "Designed Auto-scaling Solution leveraging Oracle Cloud microservices architecture with YAML for caching"
-    }
-  ],
+  "projects": [],
   "certifications": [
     {
-      "name": "Certified Information Security Manager (CISM)",
-      "issuer": "ISACA",
-      "date": "2024"
-    },
-    {
-      "name": "Professional Scrum Master (PSM)",
-      "issuer": "Scrum.org",
-      "date": "2022"
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2020"
     }
   ]
 }

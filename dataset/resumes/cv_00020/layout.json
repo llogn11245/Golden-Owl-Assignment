@@ -135,6 +135,6 @@
       ]
     }
   ],
-  "template": "T2_sidebar_icons",
-  "tier": "T2"
+  "template": "T1_classic",
+  "tier": "T4"
 }

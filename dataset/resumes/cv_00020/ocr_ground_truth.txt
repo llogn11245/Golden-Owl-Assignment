@@ -1,0 +1,75 @@
+Cheryl Ortega
+
+cheryl.ortega@gmail.com | (729)994-6804x4369 | Ramosborough, Germany
+https://linkedin.com/in/cheryl-ortega | https://github.com/cherylortega
+
+SUMMARY
+
+Engineering leader with deep technical background in HTML, JavaScript, and Adobe XD. 8 years of
+experience delivering enterprise-scale solutions.
+
+WORK EXPERIENCE
+
+Product Designer
+Google (contract)
+
+Designed data visualizations using Maze, improving comprehension by 62%
+Designed responsive layouts using Figma, serving 500+ screen sizes
+
+UX Designer
+Uber (full-time)
+
+Designed data visualizations using HTML, improving comprehension by 64%
+Designed accessible interfaces using Figma, achieving WCAG AA compliance
+Created design system using Storybook, used across 500+ products
+
+Design Lead
+ParseLab (full-time)
+
+Conducted user research using Adobe XD, gathering insights from 100+ users
+Conducted usability testing using Figma, identifying 100+ UX issues
+
+EDUCATION
+
+B.Sc. in Artificial Intelligence
+EPFL
+
+SKILLS
+
+2022-10 — Present
+
+2021-08 — 2022-10
+
+2018-02 — 2021-04
+
+2018
+
+HTML, JavaScript, Adobe XD, Framer, Storybook, Hotjar, Firebase, Vercel, Netlify,
+Cloudflare, Usability Testing, Design Thinking
+
+PROJECTS
+
+Design Tokens (Storybook, Adobe XD, JavaScript)
+
+Built Brand Identity using JavaScript and Adobe XD, enabling automated processing and improving
+efficiency by 40%
+
+User Research (HTML, Hotjar, Storybook)
+
+Built Data Visualization with Storybook and Hotjar, serving 10,000+ daily active users
+
+Brand Identity (JavaScript, Adobe XD, Hotjar)
+
+Designed and implemented Design Tokens with Hotjar, integrating with JavaScript for seamless
+data flow
+
+CERTIFICATIONS
+
+Databricks Certified Data Engineer — Databricks (2022)
+
+ADDITIONAL
+
+Personal_statement: Passionate about mentoring junior engineers and building technology that
+makes a difference.
+
+

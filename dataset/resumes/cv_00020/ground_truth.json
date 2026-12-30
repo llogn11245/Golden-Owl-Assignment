@@ -1,76 +1,70 @@
 {
-  "name": "Daniel Floyd",
-  "email": "daniel.floyd@outlook.com",
-  "phone": "+1-757-377-3872x148",
-  "location": "Lake Lance, Singapore",
+  "name": "Cheryl Ortega",
+  "email": "cheryl.ortega@gmail.com",
+  "phone": "(729)994-6804x4369",
+  "location": "Ramosborough, Germany",
   "education": [
     {
       "university": "EPFL",
       "degree": "B.Sc.",
-      "field_of_study": "Computer Science",
-      "graduation_date": "2015",
-      "gpa": "3.84"
-    },
-    {
-      "university": "Columbia Business School",
-      "degree": "M.Eng.",
-      "field_of_study": "Mathematics",
-      "graduation_date": "2015",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Netflix",
-      "job_title": "UI Designer",
-      "start_date": "2025-07",
+      "company": "Google",
+      "job_title": "Product Designer",
+      "start_date": "2022-10",
       "end_date": "Present"
     },
     {
-      "company": "DataPulse",
-      "job_title": "Visual Designer",
-      "start_date": "2022-05",
-      "end_date": "2025-04"
+      "company": "Uber",
+      "job_title": "UX Designer",
+      "start_date": "2021-08",
+      "end_date": "2022-10"
     },
     {
-      "company": "PromptStack",
-      "job_title": "Visual Designer",
-      "start_date": "2020-12",
-      "end_date": "2022-02"
-    },
-    {
-      "company": "Notion",
+      "company": "ParseLab",
       "job_title": "Design Lead",
-      "start_date": "2016-07",
-      "end_date": "2020-08"
+      "start_date": "2018-02",
+      "end_date": "2021-04"
     }
   ],
   "skills": [
-    "JavaScript",
-    "CSS",
     "HTML",
-    "Sketch",
-    "Principle",
+    "JavaScript",
+    "Adobe XD",
+    "Framer",
+    "Storybook",
     "Hotjar",
-    "Figma",
     "Firebase",
-    "Cloudflare",
-    "Netlify",
     "Vercel",
-    "Prototyping",
-    "Usability Testing"
+    "Netlify",
+    "Cloudflare",
+    "Usability Testing",
+    "Design Thinking"
   ],
-  "projects": [],
-  "certifications": [
+  "projects": [
     {
-      "name": "Google Certified Educator Level 2",
-      "issuer": "Google",
-      "date": "2026"
+      "name": "Design Tokens",
+      "description": "Built Brand Identity using JavaScript and Adobe XD, enabling automated processing and improving efficiency by 40%"
     },
     {
-      "name": "Certified Kubernetes Administrator (CKA)",
-      "issuer": "CNCF",
-      "date": "2024"
+      "name": "User Research",
+      "description": "Built Data Visualization with Storybook and Hotjar, serving 10,000+ daily active users"
+    },
+    {
+      "name": "Brand Identity",
+      "description": "Designed and implemented Design Tokens with Hotjar, integrating with JavaScript for seamless data flow"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Databricks Certified Data Engineer",
+      "issuer": "Databricks",
+      "date": "2022"
     }
   ]
 }

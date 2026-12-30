@@ -1,0 +1,57 @@
+Stephanie Clark
+
+stephanie.clark@protonmail.com | 415.886.9232 | East Jillmouth, UAE
+https://linkedin.com/in/stephanie-clark
+
+SUMMARY
+
+Technical leader in data science / ml / ai with extensive experience designing microservices,
+optimizing performance, and building high-performing teams. Proficiency in Scala, Python, SQL.
+
+WORK EXPERIENCE
+
+AI Product Engineer
+Notion (full-time)
+
+2023-07 — Present
+
+Established MLOps practices using Spark, reducing model deployment time by 30%
+Designed data warehousing solution using MATLAB, enabling analytics on 1000+ records
+
+Data Scientist
+Palantir (full-time)
+
+2021-08 — 2023-07
+
+Created recommendation system using Deep Learning, increasing user engagement by 52%
+Implemented A/B testing framework using PostgreSQL, running 100+ experiments
+
+EDUCATION
+
+B.Sc. in Computer Science
+EPFL
+
+B.A. in Software Engineering
+ETH Zurich
+
+SKILLS
+
+2020
+
+2018
+
+Scala, Python, SQL, Go, R, Scikit-learn, LightGBM, OpenAI API, Weights & Biases, Dagster,
+Polars, DVC, Neptune, Weaviate, ChromaDB, Redshift, Azure ML, Hugging Face Endpoints,
+Bedrock, GCP Vertex AI, AWS SageMaker, Feature Engineering, Prompt Engineering
+
+CERTIFICATIONS
+
+Databricks Certified Data Engineer — Databricks (2022)
+
+ADDITIONAL
+
+Personal_statement: Passionate about mentoring junior engineers and building technology that
+makes a difference.
+Spoken_language: Russian (Basic)
+
+

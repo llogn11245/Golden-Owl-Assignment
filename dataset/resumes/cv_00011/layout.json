@@ -3,26 +3,14 @@
   "page_height": 842,
   "sections": [
     {
-      "type": "sidebar",
-      "label": "sidebar",
-      "y_range": [
-        0,
-        842
-      ],
-      "x_range": [
-        0,
-        208
-      ]
-    },
-    {
       "type": "header",
       "label": "name",
       "y_range": [
-        20,
-        50
+        30,
+        60
       ],
       "x_range": [
-        220,
+        50,
         545
       ]
     },
@@ -30,75 +18,63 @@
       "type": "contact_block",
       "label": "contact_info",
       "y_range": [
+        60,
+        90
+      ],
+      "x_range": [
         50,
-        80
-      ],
-      "x_range": [
-        220,
         545
       ]
     },
     {
       "type": "section_header",
-      "label": "experience",
+      "label": "summary",
       "y_range": [
-        80,
-        100
+        90,
+        110
       ],
       "x_range": [
-        220,
+        50,
         545
       ]
     },
     {
-      "type": "experience_entry",
-      "label": "job_1",
+      "type": "table",
+      "label": "experience_table",
       "y_range": [
-        100,
-        150
+        110,
+        300
       ],
       "x_range": [
-        220,
+        50,
         545
       ]
     },
     {
-      "type": "section_header",
-      "label": "education",
+      "type": "table",
+      "label": "education_table",
       "y_range": [
-        150,
-        170
+        300,
+        400
       ],
       "x_range": [
-        220,
+        50,
         545
       ]
     },
     {
-      "type": "education_entry",
-      "label": "edu_1",
+      "type": "table",
+      "label": "skills_table",
       "y_range": [
-        170,
-        200
+        400,
+        500
       ],
       "x_range": [
-        220,
+        50,
         545
-      ]
-    },
-    {
-      "type": "skill_list",
-      "label": "skills_in_sidebar",
-      "y_range": [
-        200,
-        350
-      ],
-      "x_range": [
-        20,
-        188
       ]
     }
   ],
-  "template": "T2_sidebar_left",
-  "tier": "T2"
+  "template": "T3_table",
+  "tier": "T3"
 }
