@@ -1,0 +1,153 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/resume.schema.json",
+  "title": "Resume",
+  "description": "Structured information extracted from a resume.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "email",
+    "phone",
+    "location",
+    "education",
+    "experience",
+    "skills",
+    "projects",
+    "certifications"
+  ],
+  "properties": {
+    "name": {
+      "type": ["string", "null"],
+      "description": "Full name of the candidate."
+    },
+    "email": {
+      "type": ["string", "null"],
+      "description": "Email address of the candidate."
+    },
+    "phone": {
+      "type": ["string", "null"],
+      "description": "Phone number of the candidate."
+    },
+    "location": {
+      "type": ["string", "null"],
+      "description": "Candidate's current location."
+    },
+    "education": {
+      "type": "array",
+      "description": "Educational background.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "university",
+          "degree",
+          "field_of_study",
+          "graduation_date",
+          "gpa"
+        ],
+        "properties": {
+          "university": {
+            "type": ["string", "null"]
+          },
+          "degree": {
+            "type": ["string", "null"]
+          },
+          "field_of_study": {
+            "type": ["string", "null"]
+          },
+          "graduation_date": {
+            "type": ["string", "null"],
+            "description": "Graduation date or year as stated in the resume."
+          },
+          "gpa": {
+            "type": ["string", "null"],
+            "description": "GPA or academic score."
+          }
+        }
+      }
+    },
+    "experience": {
+      "type": "array",
+      "description": "Professional work experience.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "company",
+          "job_title",
+          "start_date",
+          "end_date"
+        ],
+        "properties": {
+          "company": {
+            "type": ["string", "null"]
+          },
+          "job_title": {
+            "type": ["string", "null"]
+          },
+          "start_date": {
+            "type": ["string", "null"],
+            "description": "Employment start date."
+          },
+          "end_date": {
+            "type": ["string", "null"],
+            "description": "Employment end date. Use Present if currently employed."
+          }
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "description": "Technical and soft skills.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "projects": {
+      "type": "array",
+      "description": "Personal, academic, and professional projects.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": ["string", "null"]
+          },
+          "description": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "description": "Professional certifications and credentials.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "issuer",
+          "date"
+        ],
+        "properties": {
+          "name": {
+            "type": ["string", "null"]
+          },
+          "issuer": {
+            "type": ["string", "null"]
+          },
+          "date": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    }
+  }
+}

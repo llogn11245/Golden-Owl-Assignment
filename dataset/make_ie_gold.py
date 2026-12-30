@@ -31,7 +31,7 @@ OUTPUT_PATH = DATASET / "labels"
 OUT = OUTPUT_PATH / "ie_gold.json"
 
 TOP_KEYS = {"name", "email", "phone", "location", "education",
-            "work_experience", "skills", "projects", "certifications"}
+            "experience", "skills", "projects", "certifications"}
 
 
 def all_ids() -> list[str]:
