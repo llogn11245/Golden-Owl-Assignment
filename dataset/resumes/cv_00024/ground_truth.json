@@ -1,85 +1,56 @@
 {
-  "name": "Daniel Graham",
-  "email": "daniel.graham@gmail.com",
-  "phone": "2658627298",
-  "location": "North Dawnberg, Canada",
+  "name": "Chris Reyes",
+  "email": "chris.reyes@reyes.dev",
+  "phone": "(231)566-5876",
+  "location": "Priceshire, Canada",
   "education": [
     {
       "university": "University of Melbourne",
-      "degree": "M.Sc.",
-      "field_of_study": "Computer Science",
-      "graduation_date": "2015",
-      "gpa": null
-    },
-    {
-      "university": "Johns Hopkins University",
-      "degree": "B.Tech.",
-      "field_of_study": "Information Technology",
-      "graduation_date": "2013",
-      "gpa": null
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2026",
+      "gpa": "3.53"
     }
   ],
   "experience": [
     {
-      "company": "Apple",
-      "job_title": "Frontend Developer",
-      "start_date": "2024-05",
+      "company": "Datadog",
+      "job_title": "Android Developer",
+      "start_date": "2026-03",
       "end_date": "Present"
-    },
-    {
-      "company": "HashiCorp",
-      "job_title": "React Developer",
-      "start_date": "2022-01",
-      "end_date": "2024-05"
-    },
-    {
-      "company": "Vercel",
-      "job_title": "Frontend Developer",
-      "start_date": "2017-07",
-      "end_date": "2021-11"
-    },
-    {
-      "company": "Spotify",
-      "job_title": "UI Engineer",
-      "start_date": "2016-12",
-      "end_date": "2017-06"
     }
   ],
   "skills": [
-    "Python",
-    "HTML",
-    "Dart",
-    "Tailwind CSS",
-    "Next.js",
-    "Remix",
-    "Svelte",
-    "Astro",
-    "Webpack",
-    "Figma",
-    "Firebase",
-    "Supabase",
-    "IndexedDB",
-    "Netlify",
-    "Vercel",
-    "Cloudflare Pages",
-    "Render",
+    "C++",
+    "Swift",
+    "Java",
+    "TypeScript",
+    "Kotlin",
+    "KMP",
+    "Flutter",
+    "SwiftUI",
+    "UIKit",
+    "React Native",
+    "Android Studio",
+    "App Center",
+    "SQLite",
+    "Realm",
+    "Core Data",
+    "Hive",
     "AWS Amplify",
-    "Responsive Design",
-    "Agile",
-    "Progressive Web Apps",
-    "Component-Driven Development"
+    "Supabase",
+    "Clean Architecture",
+    "Offline-First",
+    "CI/CD for Mobile",
+    "MVVM",
+    "App Store Optimization"
   ],
   "projects": [],
   "certifications": [
     {
-      "name": "TensorFlow Developer Certificate",
-      "issuer": "Google",
-      "date": "2026"
-    },
-    {
-      "name": "PHR - Professional in Human Resources",
-      "issuer": "HRCI",
-      "date": "2022"
+      "name": "Certified Instructional Designer",
+      "issuer": "ATD",
+      "date": "2024"
     }
   ]
 }

@@ -1,0 +1,142 @@
+Martin Ross
+
+Email:
+
+Location:
+
+martin.ross@outlook.com Phone:
+
+Jessicamouth, France
+
+LinkedIn:
+
++1-350-814-2940
+
+https://
+linkedin.com/in/
+martin-ross
+
+PROFESSIONAL SUMMARY
+
+Technical leader in devops / sre / mlops with extensive experience designing
+microservices, optimizing performance, and building high-performing teams. Proficiency
+in Python, Go, Rust.
+
+EMPLOYMENT HISTORY
+
+2026-03 – Present
+
+2024-01 – 2025-10
+
+2021-08 – 2023-09
+
+2018-04 – 2021-07
+
+Release Engineer at Palantir
+Established GitOps workflows using Chaos Engineering, improving
+deployment frequency by 68% Optimized cloud infrastructure using
+K3s, reducing costs by 67% Created self-service provisioning
+portal using Bash, serving 500+ engineers
+
+Cloud Engineer at TechFlow AI
+Implemented container orchestration using ArgoCD, managing
+100000+ containers Established GitOps workflows using Thanos,
+improving deployment frequency by 41% Built disaster recovery
+solution using SRE Practices, achieving RTO of 316ms
+
+Release Engineer at Airbnb
+Implemented security scanning using HCL, identifying 50000+
+vulnerabilities Established chaos engineering practices using
+HCL, improving system resilience Created self-service
+provisioning portal using HCL, serving 500+ engineers
+Implemented security scanning using Azure DevOps, identifying
+100000+ vulnerabilities
+
+Cloud Engineer at Figma
+Optimized cloud infrastructure using SRE Practices, reducing
+costs by 35% Implemented log aggregation using SRE Practices,
+processing 100000+ logs/day Designed and implemented
+infrastructure as code using Infrastructure as Code, managing
+100000+ servers Implemented container orchestration using YAML,
+managing 100+ containers
+
+EDUCATION
+
+2018
+
+M.Eng. in Data Science, Columbia University
+
+TECHNICAL SKILLS
+
+Python
+
+CDK
+
+Kubernetes
+
+VictoriaMetrics
+
+ELK Stack
+
+AWS
+
+Go
+
+Rust
+
+CloudFormation
+
+Crossplane
+
+Docker
+
+Datadog
+
+Azure
+
+Argo Workflows
+
+Prometheus
+
+GCP
+
+Alibaba Cloud
+
+TorchServe
+
+ArgoCD
+
+Terraform
+
+Jenkins
+
+PagerDuty
+
+Hetzner
+
+MLflow
+
+TensorFlow Serving
+
+Kale
+
+Seldon
+
+Platform Engineering
+
+MLOps
+
+Infrastructure as Code
+
+CERTIFICATIONS
+
+2023
+
+PMP — PMI
+
+ADDITIONAL
+
+PERSONAL_STATEMENT: Passionate about AI ethics and building technology that makes a
+difference.
+
+

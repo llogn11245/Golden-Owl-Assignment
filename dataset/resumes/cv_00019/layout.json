@@ -6,8 +6,8 @@
       "type": "header",
       "label": "name",
       "y_range": [
-        30,
-        60
+        50,
+        80
       ],
       "x_range": [
         50,
@@ -18,8 +18,8 @@
       "type": "contact_block",
       "label": "contact_info",
       "y_range": [
-        60,
-        80
+        80,
+        100
       ],
       "x_range": [
         50,
@@ -27,30 +27,114 @@
       ]
     },
     {
-      "type": "column_left",
-      "label": "experience_col",
+      "type": "section_header",
+      "label": "summary",
       "y_range": [
-        80,
-        400
+        100,
+        120
       ],
       "x_range": [
         50,
-        290
+        545
       ]
     },
     {
-      "type": "column_right",
-      "label": "education_skills_col",
+      "type": "summary_block",
+      "label": "summary_text",
       "y_range": [
-        80,
-        400
+        120,
+        150
       ],
       "x_range": [
-        305,
+        50,
+        545
+      ]
+    },
+    {
+      "type": "section_header",
+      "label": "experience",
+      "y_range": [
+        150,
+        170
+      ],
+      "x_range": [
+        50,
+        545
+      ]
+    },
+    {
+      "type": "experience_entry",
+      "label": "job_1",
+      "y_range": [
+        170,
+        220
+      ],
+      "x_range": [
+        50,
+        545
+      ]
+    },
+    {
+      "type": "experience_entry",
+      "label": "job_2",
+      "y_range": [
+        220,
+        270
+      ],
+      "x_range": [
+        50,
+        545
+      ]
+    },
+    {
+      "type": "section_header",
+      "label": "education",
+      "y_range": [
+        270,
+        290
+      ],
+      "x_range": [
+        50,
+        545
+      ]
+    },
+    {
+      "type": "education_entry",
+      "label": "edu_1",
+      "y_range": [
+        290,
+        320
+      ],
+      "x_range": [
+        50,
+        545
+      ]
+    },
+    {
+      "type": "section_header",
+      "label": "skills",
+      "y_range": [
+        320,
+        340
+      ],
+      "x_range": [
+        50,
+        545
+      ]
+    },
+    {
+      "type": "skill_list",
+      "label": "skills_text",
+      "y_range": [
+        340,
+        370
+      ],
+      "x_range": [
+        50,
         545
       ]
     }
   ],
-  "template": "T2_two_col",
-  "tier": "T2"
+  "template": "T2_sidebar_icons",
+  "tier": "T4"
 }

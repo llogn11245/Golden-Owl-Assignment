@@ -1,71 +1,81 @@
 {
-  "name": "Benjamin Ayala",
-  "email": "benjamin.ayala@yahoo.com",
-  "phone": "(386)885-0142x940",
-  "location": "Jessicamouth, Canada",
+  "name": "Martin Ross",
+  "email": "martin.ross@outlook.com",
+  "phone": "+1-350-814-2940",
+  "location": "Jessicamouth, France",
   "education": [
     {
-      "university": "Carnegie Mellon University",
+      "university": "Columbia University",
       "degree": "M.Eng.",
-      "field_of_study": "Mathematics",
-      "graduation_date": "2022",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Quantum Edge",
-      "job_title": "iOS Developer",
+      "company": "Palantir",
+      "job_title": "Release Engineer",
       "start_date": "2026-03",
       "end_date": "Present"
     },
     {
-      "company": "ParseLab",
-      "job_title": "Android Developer",
-      "start_date": "2023-01",
-      "end_date": "2025-12"
+      "company": "TechFlow AI",
+      "job_title": "Cloud Engineer",
+      "start_date": "2024-01",
+      "end_date": "2025-10"
+    },
+    {
+      "company": "Airbnb",
+      "job_title": "Release Engineer",
+      "start_date": "2021-08",
+      "end_date": "2023-09"
+    },
+    {
+      "company": "Figma",
+      "job_title": "Cloud Engineer",
+      "start_date": "2018-04",
+      "end_date": "2021-07"
     }
   ],
   "skills": [
-    "TypeScript",
-    "Dart",
-    "Objective-C",
-    "C++",
-    "Swift",
-    "Flutter",
-    "SwiftUI",
-    "React Native",
-    "CocoaPods",
-    "Gradle",
-    "TestFlight",
-    "Core Data",
-    "SQLite",
-    "Firebase Firestore",
-    "AWS Amplify",
-    "Supabase",
-    "RevenueCat",
-    "Firebase",
-    "CI/CD for Mobile",
-    "Offline-First",
-    "App Store Optimization",
-    "Clean Architecture"
+    "Python",
+    "Go",
+    "Rust",
+    "ArgoCD",
+    "CDK",
+    "CloudFormation",
+    "Crossplane",
+    "Terraform",
+    "Kubernetes",
+    "Docker",
+    "Argo Workflows",
+    "Jenkins",
+    "VictoriaMetrics",
+    "Datadog",
+    "Prometheus",
+    "PagerDuty",
+    "ELK Stack",
+    "Azure",
+    "GCP",
+    "Hetzner",
+    "AWS",
+    "Alibaba Cloud",
+    "TorchServe",
+    "MLflow",
+    "TensorFlow Serving",
+    "Kale",
+    "Seldon",
+    "Platform Engineering",
+    "MLOps",
+    "Infrastructure as Code"
   ],
   "projects": [],
   "certifications": [
     {
-      "name": "Teaching Certificate",
-      "issuer": "State Department of Education",
+      "name": "PMP",
+      "issuer": "PMI",
       "date": "2023"
-    },
-    {
-      "name": "Cambridge CELTA",
-      "issuer": "Cambridge Assessment English",
-      "date": "2024"
-    },
-    {
-      "name": "Azure Solutions Architect Expert",
-      "issuer": "Microsoft",
-      "date": "2025"
     }
   ]
 }
