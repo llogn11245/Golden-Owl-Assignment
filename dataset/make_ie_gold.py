@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-make_ie_gold.py — build `dataset/labels/ie_gold.json`: the ground-truth fields
+make_ie_gold.py — build `labels/ie_gold.json`: the ground-truth fields
 used for information-extraction (IE) evaluation, for EVERY resume in the
 dataset (no sampling / limit).
 
 Output
 ------
-    dataset/labels/ie_gold.json
+    labels/ie_gold.json
     {
         "cv_00001": { ...ground_truth.json... },
         "cv_00002": { ...ground_truth.json... },
@@ -15,7 +15,7 @@ Output
 
 Usage
 -----
-    python make_ie_gold.py                 # all resumes -> dataset/labels/ie_gold.json
+    python make_ie_gold.py                 # all resumes -> labels/ie_gold.json
     python make_ie_gold.py --check         # validate the existing file
 """
 from __future__ import annotations
@@ -27,7 +27,7 @@ from pathlib import Path
 
 DATASET = Path(__file__).resolve().parent        # this file lives in dataset/
 RESUMES = DATASET / "resumes"
-OUTPUT_PATH = DATASET / "labels"
+OUTPUT_PATH = DATASET.parent / "labels"   # labels/ lives at the repo root
 OUT = OUTPUT_PATH / "ie_gold.json"
 
 TOP_KEYS = {"name", "email", "phone", "location", "education",
