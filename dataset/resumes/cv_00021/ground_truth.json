@@ -1,82 +1,65 @@
 {
-  "name": "Paul Larsen",
-  "email": "paul.larsen@protonmail.com",
-  "phone": "387-434-7143x455",
-  "location": "East Patrick, UAE",
+  "name": "John Atkinson",
+  "email": "john.atkinson@atkinson.dev",
+  "phone": "476-293-6763",
+  "location": "Port Ronaldburgh, Germany",
   "education": [
     {
-      "university": "KAIST",
-      "degree": "B.Eng.",
-      "field_of_study": "Information Technology",
-      "graduation_date": "2016",
-      "gpa": null
-    },
-    {
-      "university": "University of Washington",
-      "degree": "M.Eng.",
-      "field_of_study": "Artificial Intelligence",
-      "graduation_date": "2017",
-      "gpa": null
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": "3.27"
     }
   ],
   "experience": [
     {
-      "company": "Nvidia",
-      "job_title": "Test Automation Engineer",
+      "company": "Figma",
+      "job_title": "NLP Engineer",
       "start_date": "2026-01",
       "end_date": "Present"
     },
     {
-      "company": "Nvidia",
-      "job_title": "Software QA Engineer",
-      "start_date": "2022-04",
-      "end_date": "2025-10"
-    },
-    {
-      "company": "Apple",
-      "job_title": "Software QA Engineer",
-      "start_date": "2019-02",
-      "end_date": "2021-12"
+      "company": "ModelShip",
+      "job_title": "ML Engineer",
+      "start_date": "2021-10",
+      "end_date": "2025-09"
     }
   ],
   "skills": [
-    "Ruby",
-    "JavaScript",
-    "Python",
-    "Appium",
-    "JUnit",
-    "TestNG",
-    "Selenium",
-    "Docker",
-    "SoapUI",
-    "Postman",
+    "MATLAB",
+    "R",
+    "SQL",
+    "Scala",
+    "JAX",
+    "OpenCV",
+    "NumPy",
+    "Pandas",
+    "Weights & Biases",
+    "Qdrant",
+    "Weaviate",
+    "Snowflake",
     "PostgreSQL",
-    "Redis",
-    "AWS",
-    "GCP",
-    "Azure",
-    "Test Planning",
-    "BDD",
-    "CI/CD Testing",
-    "Agile Testing",
-    "TDD"
+    "ChromaDB",
+    "GCP Vertex AI",
+    "Databricks",
+    "Lambda Labs",
+    "Bedrock",
+    "NLP",
+    "Computer Vision",
+    "Prompt Engineering"
   ],
   "projects": [
     {
-      "name": "Test Reporting",
-      "description": "Designed BDD Framework leveraging Ruby microservices architecture with Selenium for caching"
+      "name": "Data Quality Monitor",
+      "description": "Created Data Quality Monitor leveraging R for core functionality and MATLAB for optimization"
     }
   ],
   "certifications": [
     {
-      "name": "CFA Charter",
-      "issuer": "CFA Institute",
-      "date": "2024"
-    },
-    {
-      "name": "Meta Certified Digital Marketing Associate",
-      "issuer": "Meta",
-      "date": "2026"
+      "name": "CKAD",
+      "issuer": "CNCF",
+      "date": "2025"
     }
   ]
 }

@@ -1,0 +1,74 @@
+{
+  "name": "Angela Wright",
+  "email": "angela.wright@gmail.com",
+  "phone": "+1-969-699-3867",
+  "location": "Torreston, India",
+  "education": [
+    {
+      "university": "Northwestern University",
+      "degree": "B.A.",
+      "field_of_study": "Marketing",
+      "graduation_date": "2017",
+      "gpa": "3.07"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Spotify",
+      "job_title": "Content Marketing Manager",
+      "start_date": "2024-04",
+      "end_date": "Present"
+    },
+    {
+      "company": "Google",
+      "job_title": "SEO Specialist",
+      "start_date": "2021-07",
+      "end_date": "2024-02"
+    },
+    {
+      "company": "Airbnb",
+      "job_title": "Growth Marketer",
+      "start_date": "2018-12",
+      "end_date": "2021-04"
+    },
+    {
+      "company": "Palantir",
+      "job_title": "Marketing Manager",
+      "start_date": "2018-04",
+      "end_date": "2018-11"
+    }
+  ],
+  "skills": [
+    "R",
+    "SQL",
+    "HubSpot",
+    "Google Ads",
+    "Klaviyo",
+    "Meta Ads Manager",
+    "Mailchimp",
+    "Hootsuite",
+    "Moz",
+    "Mixpanel",
+    "Google Search Console",
+    "Ahrefs",
+    "BigQuery",
+    "Snowflake",
+    "PostgreSQL",
+    "AWS",
+    "Adobe Experience Cloud",
+    "Email Marketing",
+    "A/B Testing",
+    "SEM",
+    "Copywriting",
+    "Campaign Budgeting",
+    "Market Research"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Meta Certified Digital Marketing Associate",
+      "issuer": "Meta",
+      "date": "2026"
+    }
+  ]
+}

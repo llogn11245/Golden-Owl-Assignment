@@ -1,0 +1,99 @@
+{
+  "name": "Joshua Taylor",
+  "email": "joshua.taylor@gmail.com",
+  "phone": "962.831.6658",
+  "location": "East Marissafurt, Canada",
+  "education": [
+    {
+      "university": "University of Manchester",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null
+    },
+    {
+      "university": "University of Melbourne",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Uber",
+      "job_title": "Infrastructure Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present"
+    },
+    {
+      "company": "Block",
+      "job_title": "MLOps Engineer",
+      "start_date": "2020-07",
+      "end_date": "2022-11"
+    },
+    {
+      "company": "ParseLab",
+      "job_title": "MLOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2020-06"
+    }
+  ],
+  "skills": [
+    "Bash",
+    "YAML",
+    "Pulumi",
+    "CDK",
+    "Crossplane",
+    "ArgoCD",
+    "CloudFormation",
+    "Buildah",
+    "Envoy",
+    "Linkerd",
+    "Istio",
+    "Docker",
+    "Jenkins",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Azure DevOps",
+    "CircleCI",
+    "VictoriaMetrics",
+    "Thanos",
+    "Opsgenie",
+    "Prometheus",
+    "Hetzner",
+    "Azure",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Linode",
+    "MLflow",
+    "Seldon",
+    " Triton Inference Server",
+    "Kale",
+    "Incident Management",
+    "Platform Engineering",
+    "MLOps"
+  ],
+  "projects": [
+    {
+      "name": "Disaster Recovery System",
+      "description": "Developed CI/CD Pipeline using YAML, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "Kubernetes Cluster",
+      "description": "Designed Auto-scaling Solution leveraging Oracle Cloud microservices architecture with YAML for caching"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Information Security Manager (CISM)",
+      "issuer": "ISACA",
+      "date": "2024"
+    },
+    {
+      "name": "Professional Scrum Master (PSM)",
+      "issuer": "Scrum.org",
+      "date": "2022"
+    }
+  ]
+}

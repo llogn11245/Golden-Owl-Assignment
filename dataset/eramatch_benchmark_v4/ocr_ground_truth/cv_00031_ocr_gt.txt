@@ -1,0 +1,74 @@
+John Hardy
+
+john.hardy@protonmail.com | 001-689-241-3435x24082 | New Kellyberg, Netherlands
+https://linkedin.com/in/john-hardy | https://github.com/johnhardy | https://johnhardy.dev
+
+SUMMARY
+
+Engineering leader with deep technical background in HTML, JavaScript, and CSS. 9 years of
+experience delivering enterprise-scale solutions.
+
+WORK EXPERIENCE
+
+UI Designer
+Supabase (full-time)
+
+2023-03 — Present
+
+Created design system using InVision, used across 100000+ products
+Conducted user research using Miro, gathering insights from 100+ users
+Conducted user research using Adobe Creative Suite, gathering insights from 10000+ users
+Created information architecture using Miro, improving navigation by 21%
+
+UX Designer
+HashiCorp (part-time)
+
+2020-03 — 2023-02
+
+Built interactive prototypes using Adobe XD, reducing development cycles by 22%
+Created design system using Figma, used across 10000+ products
+
+UI Designer
+TechFlow AI (full-time)
+
+2017-03 — 2019-11
+
+Created brand identity using Design Thinking, applied across 100000+ touchpoints
+Designed responsive layouts using Vue, serving 100+ screen sizes
+Created information architecture using Prototyping, improving navigation by 44%
+
+EDUCATION
+
+B.A. in Computer Science
+UC Berkeley — GPA: 3.36
+
+B.Eng. in Information Technology
+UT Austin
+
+SKILLS
+
+2017
+
+2015
+
+HTML, JavaScript, CSS, Principle, Sketch, Adobe XD, Storybook, Maze, Zeplin, Miro,
+Firebase, Vercel, Netlify, Usability Testing, Design Systems, Accessibility (WCAG), User
+Research, Design Thinking
+
+PROJECTS
+
+Brand Identity (Maze, Adobe XD, JavaScript)
+
+Built Prototyping Tool using Adobe XD and Maze, enabling automated processing and improving
+efficiency by 40%
+
+CERTIFICATIONS
+
+Certified Medical Assistant (CMA) — AAMA (2025)
+
+ADDITIONAL
+
+Publication: "Continue anything wait local state husband available picture" — ArXiv 2021
+Volunteering: Volunteer coding instructor at Hernandez PLC Youth Program, 2022-Present
+
+

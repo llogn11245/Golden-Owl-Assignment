@@ -1,86 +1,75 @@
 {
-  "name": "Mark Lee",
-  "email": "mark.lee@lee.dev",
-  "phone": "001-967-263-2016x328",
-  "location": "Port David, Brazil",
+  "name": "Daniel Floyd",
+  "email": "daniel.floyd@outlook.com",
+  "phone": "+1-757-377-3872x148",
+  "location": "Lake Lance, Singapore",
   "education": [
     {
-      "university": "Technion",
-      "degree": "B.Eng.",
-      "field_of_study": "Electrical Engineering",
-      "graduation_date": "2014",
-      "gpa": "3.79"
+      "university": "EPFL",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": "3.84"
     },
     {
-      "university": "Johns Hopkins University",
+      "university": "Columbia Business School",
       "degree": "M.Eng.",
-      "field_of_study": "Data Science",
-      "graduation_date": "2013",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2015",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Notion",
-      "job_title": "React Native Developer",
-      "start_date": "2022-11",
+      "company": "Netflix",
+      "job_title": "UI Designer",
+      "start_date": "2025-07",
       "end_date": "Present"
     },
     {
-      "company": "InfraCore",
-      "job_title": "Mobile Developer",
-      "start_date": "2019-03",
-      "end_date": "2022-08"
+      "company": "DataPulse",
+      "job_title": "Visual Designer",
+      "start_date": "2022-05",
+      "end_date": "2025-04"
     },
     {
-      "company": "ResumeAI",
-      "job_title": "React Native Developer",
-      "start_date": "2017-06",
-      "end_date": "2019-03"
+      "company": "PromptStack",
+      "job_title": "Visual Designer",
+      "start_date": "2020-12",
+      "end_date": "2022-02"
+    },
+    {
+      "company": "Notion",
+      "job_title": "Design Lead",
+      "start_date": "2016-07",
+      "end_date": "2020-08"
     }
   ],
   "skills": [
-    "TypeScript",
-    "Kotlin",
-    "Dart",
-    "Objective-C",
-    "Expo",
-    "KMP",
-    "Android Studio",
-    "Xcode",
-    "App Center",
-    "Hive",
-    "SQLite",
-    "Realm",
-    "Firebase Firestore",
-    "Core Data",
-    "RevenueCat",
-    "Supabase",
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Sketch",
+    "Principle",
+    "Hotjar",
+    "Figma",
     "Firebase",
-    "Clean Architecture",
-    "Offline-First",
-    "CI/CD for Mobile"
+    "Cloudflare",
+    "Netlify",
+    "Vercel",
+    "Prototyping",
+    "Usability Testing"
   ],
-  "projects": [
-    {
-      "name": "App Store Optimization",
-      "description": "Implemented App Analytics using TypeScript, achieving 99.9% uptime and handling 50k+ requests daily"
-    }
-  ],
+  "projects": [],
   "certifications": [
     {
-      "name": "Basic Life Support (BLS)",
-      "issuer": "American Heart Association",
-      "date": "2021"
+      "name": "Google Certified Educator Level 2",
+      "issuer": "Google",
+      "date": "2026"
     },
     {
-      "name": "HubSpot Content Marketing Certification",
-      "issuer": "HubSpot",
-      "date": "2021"
-    },
-    {
-      "name": "Meta Certified Digital Marketing Associate",
-      "issuer": "Meta",
+      "name": "Certified Kubernetes Administrator (CKA)",
+      "issuer": "CNCF",
       "date": "2024"
     }
   ]

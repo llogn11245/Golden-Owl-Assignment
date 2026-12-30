@@ -1,77 +1,81 @@
 {
-  "name": "Patrick Bonilla",
-  "email": "patrick.bonilla@outlook.com",
-  "phone": "683-766-7525",
-  "location": "North Ericton, Brazil",
+  "name": "Brandon Simmons",
+  "email": "brandon.simmons@simmons.dev",
+  "phone": "+1-245-727-1111x61528",
+  "location": "South Michaelchester, Australia",
   "education": [
     {
-      "university": "UIUC",
-      "degree": "Ph.D.",
-      "field_of_study": "Computer Science",
+      "university": "Wharton School, University of Pennsylvania",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
       "graduation_date": "2019",
-      "gpa": "3.59"
+      "gpa": "2.86"
+    },
+    {
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Datadog",
-      "job_title": "Research Scientist",
-      "start_date": "2026-05",
+      "company": "Quantum Edge",
+      "job_title": "Backend Developer",
+      "start_date": "2026-01",
       "end_date": "Present"
     },
     {
-      "company": "PromptStack",
-      "job_title": "AI Engineer",
-      "start_date": "2023-03",
-      "end_date": "2026-04"
+      "company": "Shopify",
+      "job_title": "Server-Side Developer",
+      "start_date": "2024-05",
+      "end_date": "2025-09"
     },
     {
-      "company": "HashiCorp",
-      "job_title": "Data Scientist",
-      "start_date": "2020-12",
-      "end_date": "2022-11"
+      "company": "Supabase",
+      "job_title": "Platform Engineer",
+      "start_date": "2021-02",
+      "end_date": "2023-11"
     }
   ],
   "skills": [
-    "Scala",
-    "Julia",
-    "MATLAB",
-    "XGBoost",
-    "TensorFlow",
-    "Spark",
-    "DVC",
-    "Pinecone",
-    "MongoDB",
-    "Databricks",
-    "Hugging Face Endpoints",
-    "Azure ML",
-    "Bedrock",
-    "Lambda Labs",
-    "LLM Evaluation",
-    "Deep Learning",
-    "MLOps"
+    "TypeScript",
+    "Ruby",
+    "Rust",
+    "Node.js",
+    "Flask",
+    "Django",
+    "Elasticsearch",
+    "DynamoDB",
+    "Nginx",
+    "Docker",
+    "Kafka",
+    "Vercel",
+    "AWS",
+    "Replicate",
+    "OpenAI API",
+    "Microservices",
+    "RAG Architecture",
+    "REST API Design",
+    "GraphQL",
+    "CI/CD"
   ],
   "projects": [
     {
-      "name": "ML Model Training Pipeline",
-      "description": "Designed and implemented Predictive Analytics Platform with Julia, integrating with Scala for seamless data flow"
+      "name": "Database Proxy",
+      "description": "Designed REST API Framework leveraging Nginx microservices architecture with TypeScript for caching"
+    },
+    {
+      "name": "Auth Service",
+      "description": "Created API Gateway leveraging TypeScript for core functionality and Kafka for optimization"
     }
   ],
   "certifications": [
     {
-      "name": "Certified Compliance & Ethics Professional (CCEP)",
-      "issuer": "SCCE",
-      "date": "2022"
-    },
-    {
-      "name": "AWS Certified Machine Learning",
-      "issuer": "Amazon Web Services",
-      "date": "2026"
-    },
-    {
-      "name": "Scrum Master (CSM)",
-      "issuer": "Scrum Alliance",
-      "date": "2021"
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2025"
     }
   ]
 }

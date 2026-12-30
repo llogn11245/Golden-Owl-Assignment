@@ -1,0 +1,74 @@
+{
+  "name": "Cameron Weber",
+  "email": "cameron.weber@gmail.com",
+  "phone": "001-885-369-8478",
+  "location": "Port Dianaside, India",
+  "education": [
+    {
+      "university": "University of Southern California",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "3.59"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Datadog",
+      "job_title": "Flutter Developer",
+      "start_date": "2023-04",
+      "end_date": "Present"
+    },
+    {
+      "company": "VectorDB Inc",
+      "job_title": "React Native Developer",
+      "start_date": "2022-08",
+      "end_date": "2023-02"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "Objective-C",
+    "Swift",
+    "C++",
+    "SwiftUI",
+    "UIKit",
+    "App Center",
+    "Xcode",
+    "Hive",
+    "SQLite",
+    "Core Data",
+    "Realm",
+    "Firebase Firestore",
+    "RevenueCat",
+    "Firebase",
+    "Supabase",
+    "AWS Amplify",
+    "MVVM",
+    "Clean Architecture",
+    "App Store Optimization",
+    "Offline-First",
+    "CI/CD for Mobile"
+  ],
+  "projects": [
+    {
+      "name": "Cross-platform SDK",
+      "description": "Created React Native App leveraging Swift for core functionality and TypeScript for optimization"
+    },
+    {
+      "name": "Mobile Backend API",
+      "description": "Built iOS Application using UIKit and App Center, enabling automated processing and improving efficiency by 40%"
+    },
+    {
+      "name": "App Analytics",
+      "description": "Built Mobile CI/CD with Swift and UIKit, serving 10,000+ daily active users"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator (CKA)",
+      "issuer": "CNCF",
+      "date": "2022"
+    }
+  ]
+}

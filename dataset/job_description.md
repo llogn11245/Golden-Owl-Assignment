@@ -1,43 +1,63 @@
-# Senior Backend Engineer (Python + Cloud) — FinTech
+# AI Engineer (LLM / Agent Platform) — B2B Marketplace
 
-**Company:** (fictional) Northwind Pay — a mid-size payments platform
-**Location:** Remote (EU-friendly time zone) or hybrid in Dublin
-**Level:** Senior (5+ years)
+**Company:** Freshdi — AI Agent platform for a global B2B sourcing marketplace
+**Location:** Vietnam (full-time, on-site/hybrid)
+**Level:** Junior–Mid (1–2 years; college degree minimum)
+**Category:** E-commerce
 
 ## About the role
 
-We are building the next generation of our payment orchestration service. You will
-own backend services end-to-end: API design, data modelling, reliability, and
-observability. You will work with product and data teams to ship secure, auditable
-money-movement flows.
+Freshdi is building an AI-Agent platform inside a global B2B marketplace. You will help
+build and operate the agent runtime — orchestration, LLM integration, tools, data access,
+memory, and action permissions — and the business agents that serve Suppliers and Buyers:
+finding matching RFQs, drafting quotations, publishing products, answering questions and
+advising on market information.
 
 ## What you will do
 
-- Design and build Python backend services (FastAPI / Django) and their REST APIs.
-- Model data in PostgreSQL and own schema migrations; cache with Redis where needed.
-- Run services on AWS (ECS/EKS, S3, Lambda) with CI/CD on GitHub Actions.
-- Build messaging pipelines with Kafka / RabbitMQ and idempotent processors.
-- Instrument services with metrics, logs and traces (Prometheus, Grafana, OpenTelemetry).
-- Lead code reviews and mentor mid-level engineers.
+- **Agent platform development:** build and maintain the system that runs agents —
+  agent orchestration, LLM connections, tools, data, memory and action authorisation.
+- **Agent development:** build agents for Suppliers and Buyers (RFQ search, quote
+  drafting, product publishing, Q&A, market advice).
+- **System integration:** connect agents to REST APIs, databases and Freshdi's internal
+  services.
+- **Testing and quality:** build an evaluation suite per agent, track answer accuracy and
+  quality, and add human-in-the-loop (HITL) review for actions that need approval.
+- **Performance and cost:** monitor logs, latency and model usage; propose model
+  selection and optimisation per task to control operating cost.
+- **Product collaboration:** work with Backend, Frontend, Data and BA to ship AI features
+  on a weekly release cycle.
 
 ## Must-have
 
-- 5+ years professional backend experience, including at least 2 years with Python.
-- Strong SQL and relational data modelling experience.
-- Experience running production services in the cloud (AWS preferred).
-- Comfortable with Docker and container orchestration (Kubernetes).
-- Solid understanding of testing, CI/CD and clean, maintainable code.
+- College/Bachelor's degree in IT, Computer Science or a related field.
+- At least 1 year of professional **Python** programming.
+- Hands-on experience building applications with an LLM — OpenAI, Claude, or open-source
+  models.
+- Working knowledge of **RAG**, **function calling / tool use** and **prompt engineering**.
+- Experience with at least one agent framework (Agno, LangGraph, CrewAI, or equivalent).
+- Experience with REST APIs, SQL and MySQL; familiarity with Elasticsearch, Redis and
+  vector search.
+- A measurement mindset: able to build evaluation sets and track quality, cost and latency
+  of an AI system.
 
 ## Nice-to-have
 
-- FinTech / payments / banking domain experience.
-- Event-driven architectures (Kafka), Terraform / IaC.
-- Some DevOps/SRE exposure (on-call, incident response, performance tuning).
-- Security awareness (OWASP, secret management) and basic data-engineering skills.
+- Shipped an AI agent to production with real users.
+- Experience with MCP, or self-hosting models with vLLM / Ollama.
+- Has built search, recommendation or ranking systems.
+- Fluent with AI coding tools (Claude Code, Cursor, or similar).
+- Strong English technical reading; proactive, self-directed, good in a team.
 
 ## How we evaluate relevancy
 
 For the "most relevant candidate" questions we rank candidates on:
-1. Domain match — backend / devops / data engineering over other domains.
-2. Skills overlap — Python, PostgreSQL, AWS, Docker/Kubernetes, Kafka.
-3. Years of professional experience (5+ years preferred).
+
+1. **LLM / agent experience** — direct evidence of building with LLMs, agents, RAG,
+   prompt engineering or LLM evaluation outranks generic software experience.
+2. **Language and backend fundamentals** — Python first; REST API / SQL / Redis /
+   Elasticsearch / vector search next.
+3. **Domain match** — data science / ML / AI and backend engineering over unrelated fields;
+   all other domains (design, finance, healthcare, legal, education, marketing, mobile,
+   QA, cybersecurity, product management, general IT) count only as partial credit.
+4. **Level** — 1–2 years preferred; much more experience is acceptable, much less is not.

@@ -1,72 +1,80 @@
-Joseph Knight
+Reginald Williams
 
-joseph.knight@outlook.com | (422)519-6937 | Littlemouth, Netherlands | https://github.com/
-josephknight
+reginald.williams@williams.dev | 001-376-962-7028x9517 | Lake Douglasberg, UK
+https://linkedin.com/in/reginald-williams | https://github.com/reginaldwilliams | https://
+reginaldwilliams.dev
 
 SUMMARY
 
-Distinguished technologist with 12 years shaping frontend engineering practice. Deep expertise in
-Dart, Python, Next.js and proven ability to influence C-level decisions.
+Results-driven devops / sre / mlops professional with 4 years of experience designing and
+implementing scalable solutions using Go, PowerShell, Bash. Track record of delivering high-impact
+projects.
 
 WORK EXPERIENCE
 
-Full-Stack Developer
-PipelineIO (internship)
+DevOps Engineer
+DataPulse (full-time)
 
-2023-04 — Present
+2025-10 — Present
 
-Created accessible UI components using Tailwind CSS, achieving WCAG AA compliance
-Built interactive data visualizations using JavaScript, serving 500+ daily users
+Created self-service provisioning portal using YAML, serving 100000+ engineers
+Implemented log aggregation using CircleCI, processing 1000+ logs/day
 
-Full-Stack Developer
-ParseLab (full-time)
+Infrastructure Engineer
+Block (full-time)
 
-2020-09 — 2023-04
+2022-09 — 2025-05
 
-Implemented state management solution using Netlify, reducing API calls by 16%
-Developed design system using Supabase, standardizing UI across 10000+ applications
-Developed design system using Netlify, standardizing UI across 5000+ applications
-
-React Developer
-Uber (full-time)
-
-2015-09 — 2020-03
-
-Built real-time collaboration features using Astro, serving 50000+ concurrent users
-Implemented automated testing framework using Astro, achieving 52% code coverage
-
-React Developer
-Block (contract)
-
-2014-06 — 2015-09
-
-Built reusable component library using Prettier, used by 50000+ developers
-Implemented state management solution using Prettier, reducing API calls by 43%
+Built disaster recovery solution using Go, achieving RTO of 208ms
+Designed and implemented infrastructure as code using Docker, managing 100000+ servers
+Implemented log aggregation using YAML, processing 100000+ logs/day
+Designed and implemented infrastructure as code using YAML, managing 50000+ servers
 
 EDUCATION
 
-Ph.D. in Software Engineering
-Georgia Tech — GPA: 2.88
+B.A. in Computer Science
+MIT — GPA: 3.47
 
-M.Tech. in Software Engineering
-Georgetown University Law Center — GPA: 3.70
+B.A. in Computer Science
+Purdue University — GPA: 3.14
 
 SKILLS
 
-2011
+2023
 
-2013
+2022
 
-Dart, Python, Next.js, Angular, Playwright, ESLint, PostgreSQL, IndexedDB, Supabase,
-MongoDB, AWS Amplify, Render, Netlify, Vercel, Component-Driven Development,
-Progressive Web Apps, Agile, Responsive Design
+Go, PowerShell, Bash, Helm, Ansible, CDK, Terraform, Buildah, Kubernetes, Docker,
+CircleCI, Argo Workflows, Jenkins, Datadog, ELK Stack, VictoriaMetrics, Grafana, Hetzner,
+Alibaba Cloud, GCP, Linode, TorchServe, MLflow, Triton Inference Server, Kubeflow,
+TensorFlow Serving, Chaos Engineering, GitOps, MLOps
 
-CERTIFICATIONS
+PROJECTS
 
-CPA (Certified Public Accountant) — AICPA (2025)
+Auto-scaling Solution (Bash, Go, PowerShell)
+
+Designed Container Registry leveraging PowerShell microservices architecture with Bash for
+caching
+
+Secrets Management (Go, Bash, PowerShell)
+
+Designed and implemented Kubernetes Cluster with PowerShell, integrating with Bash for
+seamless data flow
+
+Observability Dashboard (Bash, Go, PowerShell)
+
+Developed GitOps Workflow using Go, reducing processing time by 60% through algorithmic
+improvements
+
+CERTIFICATIONS
+
+Certified Medical Assistant (CMA) — AAMA (2025)
+
+Registered Nurse (RN) — State Board of Nursing (2023)
 
 ADDITIONAL
 
-Award: Best Paper Award — MLH 2021
+Publication: "System system teacher here first" — CVPR 2024
+Publication: "Their along attention piece TV young section its better" — IEEE 2021
 
 

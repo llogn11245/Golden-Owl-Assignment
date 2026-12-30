@@ -1,73 +1,76 @@
 {
-  "name": "Michael Turner",
-  "email": "michael.turner@protonmail.com",
-  "phone": "+1-991-390-5865x18506",
-  "location": "Yumouth, UK",
+  "name": "Catherine Green",
+  "email": "catherine.green@green.dev",
+  "phone": "737-555-6464x17080",
+  "location": "Port Susanton, USA",
   "education": [
     {
-      "university": "Yale Law School",
-      "degree": "M.Sc.",
+      "university": "TU Munich",
+      "degree": "B.Sc.",
       "field_of_study": "Artificial Intelligence",
-      "graduation_date": "2021",
+      "graduation_date": "2017",
       "gpa": null
     },
     {
-      "university": "University of Washington",
-      "degree": "B.A.",
-      "field_of_study": "Software Engineering",
-      "graduation_date": "2021",
-      "gpa": "3.81"
+      "university": "Georgia Tech",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Notion",
-      "job_title": "Software Engineer",
-      "start_date": "2022-10",
+      "company": "Cloudflare",
+      "job_title": "AI Engineer",
+      "start_date": "2022-08",
       "end_date": "Present"
     },
     {
-      "company": "DeployFast",
-      "job_title": "Platform Engineer",
-      "start_date": "2021-12",
-      "end_date": "2022-09"
+      "company": "Uber",
+      "job_title": "AI Product Engineer",
+      "start_date": "2019-09",
+      "end_date": "2022-02"
     }
   ],
   "skills": [
+    "R",
+    "SQL",
     "Python",
-    "C#",
-    "Ruby",
-    "Flask",
-    "ASP.NET",
-    "FastAPI",
-    "LlamaIndex",
-    "Spring Boot",
-    "MySQL",
-    "MongoDB",
-    "PlanetScale",
-    "GitHub Actions",
-    "gRPC",
-    "Cloudflare",
-    "Heroku",
-    "Render",
-    "GCP",
-    "Azure OpenAI",
+    "Keras",
+    "LightGBM",
+    "PyTorch",
+    "JAX",
     "OpenAI API",
-    "CI/CD",
-    "LLM Integration",
-    "Event-Driven Architecture",
-    "REST API Design",
-    "GraphQL"
+    "NumPy",
+    "Airflow",
+    "DVC",
+    "Weights & Biases",
+    "Redshift",
+    "Pinecone",
+    "Qdrant",
+    "Databricks",
+    "Bedrock",
+    "Lambda Labs",
+    "LLM Evaluation",
+    "Prompt Engineering",
+    "Feature Engineering"
   ],
   "projects": [
     {
-      "name": "Database Proxy",
-      "description": "Developed User Management API using Spring Boot, reducing processing time by 60% through algorithmic improvements"
+      "name": "BI Dashboard",
+      "description": "Created Data Quality Monitor leveraging R for core functionality and Python for optimization"
     },
     {
-      "name": "Cache Layer",
-      "description": "Developed User Management API using LlamaIndex, reducing processing time by 60% through algorithmic improvements"
+      "name": "Computer Vision System",
+      "description": "Built Predictive Analytics Platform with SQL and Python, serving 10,000+ daily active users"
     }
   ],
-  "certifications": []
+  "certifications": [
+    {
+      "name": "Google Professional Cloud Architect",
+      "issuer": "Google",
+      "date": "2025"
+    }
+  ]
 }

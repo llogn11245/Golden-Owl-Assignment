@@ -1,78 +1,64 @@
 {
-  "name": "Kristen Lee",
-  "email": "kristen.lee@gmail.com",
-  "phone": "+1-762-999-4680x44369",
-  "location": "Ramosborough, UK",
+  "name": "Tammie Hanson",
+  "email": "tammie.hanson@protonmail.com",
+  "phone": "+1-414-684-6564x82366",
+  "location": "Kelleytown, Australia",
   "education": [
     {
-      "university": "Erasmus University Rotterdam",
-      "degree": "B.B.A.",
-      "field_of_study": "Business Administration",
-      "graduation_date": "2019",
+      "university": "Georgetown University Law Center",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
       "gpa": null
+    },
+    {
+      "university": "University of Edinburgh",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": "3.40"
     }
   ],
   "experience": [
     {
-      "company": "Spotify",
-      "job_title": "SEO Specialist",
-      "start_date": "2024-08",
+      "company": "CodeCraft Studios",
+      "job_title": "Full-Stack Developer",
+      "start_date": "2026-01",
       "end_date": "Present"
     },
     {
-      "company": "Apple",
-      "job_title": "Brand Manager",
-      "start_date": "2021-06",
-      "end_date": "2024-08"
+      "company": "Google",
+      "job_title": "React Developer",
+      "start_date": "2023-11",
+      "end_date": "2025-12"
     }
   ],
   "skills": [
-    "Python",
-    "Google Ads",
-    "LinkedIn Campaign Manager",
-    "Mailchimp",
-    "Meta Ads Manager",
-    "Braze",
-    "Buffer",
-    "Ahrefs",
-    "BigQuery",
-    "Snowflake",
-    "PostgreSQL",
-    "AWS",
-    "Adobe Experience Cloud",
-    "GCP",
-    "Attribution Modeling",
-    "PR & Communications",
-    "SEM",
-    "Email Marketing",
-    "Content Strategy",
-    "Customer Segmentation",
-    "Market Research"
+    "Dart",
+    "CSS",
+    "HTML",
+    "React",
+    "Astro",
+    "Next.js",
+    "Prettier",
+    "Git",
+    "Firebase",
+    "IndexedDB",
+    "MongoDB",
+    "AWS Amplify",
+    "Netlify",
+    "Agile",
+    "Progressive Web Apps",
+    "Accessibility (WCAG)",
+    "Responsive Design",
+    "Component-Driven Development"
   ],
-  "projects": [
-    {
-      "name": "Email Nurture Series",
-      "description": "Developed Social Media Playbook using Content Strategy, reducing processing time by 60% through algorithmic improvements"
-    },
-    {
-      "name": "Customer Referral Program",
-      "description": "Created Influencer Partnership leveraging Buffer for core functionality and SEM for optimization"
-    },
-    {
-      "name": "Landing Page Optimization",
-      "description": "Designed Email Nurture Series leveraging Attribution Modeling microservices architecture with Mailchimp for caching"
-    }
-  ],
+  "projects": [],
   "certifications": [
     {
-      "name": "Semrush SEO Toolkit Certification",
-      "issuer": "Semrush",
-      "date": "2025"
-    },
-    {
-      "name": "Certified Digital Marketing Professional (CDMP)",
-      "issuer": "Digital Marketing Institute",
-      "date": "2021"
+      "name": "Google Analytics Certification",
+      "issuer": "Google",
+      "date": "2023"
     }
   ]
 }

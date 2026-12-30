@@ -1,0 +1,77 @@
+{
+  "name": "Natalie Meza",
+  "email": "natalie.meza@protonmail.com",
+  "phone": "434.212.3281",
+  "location": "Hayesfort, USA",
+  "education": [
+    {
+      "university": "University of Manchester",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Quantum Edge",
+      "job_title": "Software Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present"
+    },
+    {
+      "company": "Figma",
+      "job_title": "Platform Engineer",
+      "start_date": "2021-03",
+      "end_date": "2023-03"
+    },
+    {
+      "company": "HashiCorp",
+      "job_title": "Backend Developer",
+      "start_date": "2020-05",
+      "end_date": "2020-12"
+    },
+    {
+      "company": "Confluent",
+      "job_title": "Backend Developer",
+      "start_date": "2016-12",
+      "end_date": "2020-02"
+    }
+  ],
+  "skills": [
+    "Node.js",
+    "Java",
+    "PHP",
+    "Rust",
+    "NestJS",
+    "FastAPI",
+    "CockroachDB",
+    "DynamoDB",
+    "SQLite",
+    "Supabase",
+    "Jenkins",
+    "Nginx",
+    "ArgoCD",
+    "Terraform",
+    "Render",
+    "Azure",
+    "AWS",
+    "Vercel",
+    "Fly.io",
+    "Replicate",
+    "Claude API",
+    "Azure OpenAI",
+    "Microservices",
+    "LLM Integration",
+    "GraphQL",
+    "RAG Architecture",
+    "REST API Design"
+  ],
+  "projects": [
+    {
+      "name": "Data Sync Platform",
+      "description": "Designed Payment Processing System leveraging Rust microservices architecture with PHP for caching"
+    }
+  ],
+  "certifications": []
+}

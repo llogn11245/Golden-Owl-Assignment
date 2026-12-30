@@ -1,0 +1,59 @@
+{
+  "name": "Briana Murray",
+  "email": "briana.murray@murray.dev",
+  "phone": "674-807-4821x759",
+  "location": "Stephenport, Singapore",
+  "education": [
+    {
+      "university": "Carnegie Mellon University",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2022",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Tesla",
+      "job_title": "AI Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present"
+    }
+  ],
+  "skills": [
+    "Ruby",
+    "Node.js",
+    "Django",
+    "Actix",
+    "LlamaIndex",
+    "FastAPI",
+    "Rails",
+    "Redis",
+    "Cassandra",
+    "Supabase",
+    "Git",
+    "Docker",
+    "Nginx",
+    "AWS",
+    "Vercel",
+    "Claude API",
+    "Replicate",
+    "OpenAI API",
+    "CI/CD",
+    "Agile",
+    "GraphQL"
+  ],
+  "projects": [
+    {
+      "name": "File Processing Service",
+      "description": "Designed and implemented GraphQL Server with Actix, integrating with Docker for seamless data flow"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2023"
+    }
+  ]
+}

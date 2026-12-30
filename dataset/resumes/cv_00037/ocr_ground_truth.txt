@@ -1,108 +1,102 @@
-Roberta Hughes
+Kristen Davis
 
 Email:
 
-roberta.hughes@protonmail.com Phone:
-
-+1-427-802-8951x71870
-
 Location:
 
-North Terrance, France
+kristen.davis@yahoo.com Phone:
+
+971-927-4846
+
+South Andrea, Canada
 
 LinkedIn:
 
-https://linkedin.com/
-in/roberta-hughes
+https://
+linkedin.com/in/
+kristen-davis
 
 PROFESSIONAL SUMMARY
 
-Engineering leader with deep technical background in PHP, Kotlin, and TypeScript. 9
-years of experience delivering enterprise-scale solutions.
+Senior technical leader specializing in qa / testing with expertise in JavaScript,
+Python, PyTest. Proven success in technical vision, team development, and stakeholder
+management.
 
 EMPLOYMENT HISTORY
 
-2026-02 – Present
+2022-07 – Present
 
-2021-02 – 2025-08
+2019-02 – 2022-01
 
-2018-11 – 2020-11
-
-2016-12 – 2018-10
+2016-08 – 2019-02
 
 EDUCATION
 
-Server-Side Developer at CodeCraft Studios
-Designed and implemented message queue system using PlanetScale,
-processing 100000+ messages/hour Led migration from monolithic
-to microservices using Kotlin, improving system scalability by
-58% Implemented caching layer with Kotlin, reducing database
-load by 51% Developed real-time data processing pipeline using
-Kotlin, handling 100000+ events/second
-
-Backend Developer at Vercel
-Designed and implemented microservices architecture using
-NestJS, handling 100000+ concurrent users Reduced infrastructure
-costs by 29% through optimization using PHP Reduced
-infrastructure costs by 21% through optimization using NestJS
-Optimized database queries using NestJS, improving query
-performance by 23%
-
-API Developer at Spotify
-Built event-driven architecture using Agile, processing 1000+
-events daily Developed real-time data processing pipeline using
-RAG Architecture, handling 100+ logs/second Created
-authentication and authorization system using Gin, securing
-100000+ user accounts Optimized database queries using RAG
-Architecture, improving query performance by 43%
-
-Backend Developer at Apple
-Led migration from monolithic to microservices using AWS,
-improving system scalability by 30% Implemented caching layer
-with Flask, reducing database load by 42%
-
 2014
-
-B.Eng. in Data Science, NYU Stern School of Business
 
 TECHNICAL SKILLS
 
-PHP
+JavaScript
 
-LangChain
+Playwright
 
-Elasticsearch
+BrowserStack
+
+GCP
+
+BDD
 
 CERTIFICATIONS
 
-Kotlin
+Software QA Engineer at Datadog
+Implemented exploratory testing using Redis, discovering 1000+
+edge cases Built accessibility testing using Docker, ensuring
+compliance for 100+ pages
 
-NestJS
+SDET at Tesla
+Implemented shift-left testing using JUnit, reducing bug escape
+rate by 57% Created test reporting dashboard using Jira,
+tracking 100000+ test metrics Built accessibility testing using
+Jira, ensuring compliance for 100+ pages
 
-DynamoDB
+Test Automation Engineer at InfraCore
+Created performance testing suite using Playwright, identifying
+100+ bottlenecks Implemented CI/CD testing using Playwright,
+catching 5000+ defects pre-production
 
-TypeScript
+B.Tech. in Software Engineering, Columbia Business School — GPA:
+3.56
 
-Gin
+Python
 
-Neon
+Docker
 
-Java
+MySQL
 
-ASP.NET
+Azure
 
-SQLite
+PyTest
+
+SoapUI
+
+Redis
+
+AWS
+
+JUnit
+
+Jira
+
+PostgreSQL
+
+Test Planning
 
 2026
 
-Certified Information Security Manager (CISM) — ISACA
+HashiCorp Terraform Associate — HashiCorp
 
 ADDITIONAL
 
-PUBLICATION: "Full realize power system system teacher here" — IEEE 2022
-
-SPOKEN_LANGUAGE: Spanish (Professional)
-
-HOBBY: Chess
+VOLUNTEERING: Volunteer coding instructor at Lee-Greene Youth Program, 2022-Present
 
 

@@ -1,74 +1,89 @@
 {
-  "name": "John Kennedy",
-  "email": "john.kennedy@gmail.com",
-  "phone": "682.263.9821x465",
-  "location": "Jessicashire, Canada",
+  "name": "Laura Sampson",
+  "email": "laura.sampson@gmail.com",
+  "phone": "001-949-702-7874x29671",
+  "location": "Cookville, India",
   "education": [
     {
-      "university": "Johns Hopkins University",
-      "degree": "Ph.D.",
-      "field_of_study": "Mathematics",
-      "graduation_date": "2016",
-      "gpa": "3.14"
+      "university": "NYU Stern School of Business",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": "2.85"
     }
   ],
   "experience": [
     {
-      "company": "OpenAI",
-      "job_title": "Software Engineer",
-      "start_date": "2023-05",
+      "company": "Vercel",
+      "job_title": "Backend Developer",
+      "start_date": "2026-01",
       "end_date": "Present"
     },
     {
       "company": "CodeReview.io",
-      "job_title": "Platform Engineer",
-      "start_date": "2020-11",
-      "end_date": "2023-03"
-    },
-    {
-      "company": "Snowflake",
       "job_title": "Software Engineer",
-      "start_date": "2018-05",
-      "end_date": "2020-10"
+      "start_date": "2021-05",
+      "end_date": "2025-11"
     }
   ],
   "skills": [
-    "Ruby",
-    "PHP",
+    "C#",
+    "Go",
     "Rust",
-    "LangChain",
+    "Ruby",
+    "Python",
     "NestJS",
+    "Django",
     "FastAPI",
-    "Rails",
-    "Express.js",
+    "Gin",
     "MySQL",
-    "PostgreSQL",
-    "CockroachDB",
-    "Cassandra",
-    "ArgoCD",
-    "GitHub Actions",
+    "SQLite",
+    "DynamoDB",
+    "MongoDB",
+    "Redis",
+    "Git",
+    "Docker",
+    "Jenkins",
     "Kubernetes",
-    "Kafka",
-    "gRPC",
-    "Heroku",
-    "GCP",
+    "Nginx",
     "DigitalOcean",
-    "Railway",
-    "Anthropic",
-    "OpenAI API",
-    "Hugging Face",
+    "Azure",
+    "GCP",
+    "Render",
+    "Heroku",
     "AWS Bedrock",
-    "TDD",
-    "Microservices",
-    "GraphQL",
+    "Azure OpenAI",
+    "Replicate",
+    "Claude API",
+    "Anthropic",
+    "REST API Design",
     "LLM Integration"
   ],
-  "projects": [],
+  "projects": [
+    {
+      "name": "Database Proxy",
+      "description": "Designed gRPC Services leveraging Python microservices architecture with Git for caching"
+    },
+    {
+      "name": "Notification Service",
+      "description": "Developed Event Streaming Service using Django, reducing processing time by 60% through algorithmic improvements"
+    }
+  ],
   "certifications": [
     {
-      "name": "Certified Clinical Research Coordinator (CCRC)",
-      "issuer": "ACRP",
-      "date": "2024"
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "date": "2025"
+    },
+    {
+      "name": "Basic Life Support (BLS)",
+      "issuer": "American Heart Association",
+      "date": "2020"
+    },
+    {
+      "name": "Certified Medical Assistant (CMA)",
+      "issuer": "AAMA",
+      "date": "2023"
     }
   ]
 }

@@ -1,125 +1,119 @@
-Mr. Mark Lloyd
-Design (UI/UX)
-
-C O N TA C T
-
-@ mr..mark.lloyd@yahoo.com
-
-T 001-424-980-8613x171
-
-L Williamview, UK
-
-in
-
-https://linkedin.com/in/mr.-mark-
-lloyd
-
-GH https://github.com/mrmarklloyd
-
-S K I L L S
-
-CSS
-
-HTML
-
-JavaScript
-
-Principle
-
-Figma
-
-InVision
-
-Adobe XD
-
-Figma
-
-Miro
-
-Firebase
-
-Netlify
-
-Vercel
-
-Cloudflare
-
-Information Architecture
-
-Accessibility (WCAG)
-
-Design Systems
-
-Usability Testing
-
-Design Thinking
-
-C E RT I F I C AT I O N S
-
-CPA (Certified Public Accountant)
-AICPA
-
-O T H E R
-
-French (Conversational)
-
 Profile
 
-Lead design (ui/ux) professional with 10 years driving technical strategy and
-team excellence. Expert in CSS, HTML, JavaScript with track record of
-building and scaling engineering teams.
+Seasoned software professional with deep expertise in R, MATLAB, and Scala.
+5 years of experience delivering mission-critical systems.
 
 Experience
 
-UX Designer
-Supabase
-Conducted user research using Information Architecture, gathering insights
-from 500+ users
-Created information architecture using Design Thinking, improving
-navigation by 40%
-Designed data visualizations using Design Thinking, improving
-comprehension by 66%
+LLM Engineer
+ResumeAI
+Designed data warehousing solution using XGBoost, enabling analytics on
+500+ records
+Developed data visualization tools using Fine-tuning, used by 100+ analysts
+Developed data visualization tools using XGBoost, used by 5000+ analysts
 
-2024-06 — Present
+2023-11 — Present
 
-UX Designer
-Spotify
-Created design system using User Research, used across 500+ products
-Created information architecture using Hotjar, improving navigation by 46%
-Created motion design using User Research, increasing engagement by 42%
+LLM Engineer
+Cloudflare
+Built real-time analytics dashboard using XGBoost, used by 50000+
+stakeholders
+Developed computer vision models using AWS SageMaker, achieving 40%
+accuracy
+Built end-to-end ML pipeline using RAG, processing 50000+ samples daily
+Developed data visualization tools using AWS SageMaker, used by 100+
+analysts
 
-2021-06 — 2024-05
-
-UX Designer
-Airbnb
-Conducted user research using Adobe XD, gathering insights from 500+
-users
-Conducted user research using Firebase, gathering insights from 5000+
-users
-Designed user interfaces using Netlify, improving usability by 35%
-Designed responsive layouts using Angular, serving 100000+ screen sizes
-
-2020-01 — 2021-06
-
-UX Designer
-Netflix
-Created information architecture using Firebase, improving navigation by
-26%
-Conducted usability testing using Framer, identifying 100000+ UX issues
-Designed user interfaces using Firebase, improving usability by 21%
-
-2016-06 — 2019-08
+2021-05 — 2023-07
 
 Education
 
-M.Sc. in Artificial Intelligence
-UIUC
+B.Tech. in Mathematics
+Imperial College London
 
-M.Tech. in Electrical Engineering
-NYU Stern School of Business
+Projects
 
-2016
+2018
 
-2013
+NLP Text Analyzer
+Implemented A/B Testing Framework using R, achieving 99.9% uptime and
+handling 50k+ requests daily
+
+Data Quality Monitor
+Designed Anomaly Detection System leveraging SQL microservices
+architecture with Scala for caching
+
+Scott Jones
+Data Science / ML / AI
+
+C O N TA C T
+
+@ scott.jones@jones.dev
+
+T 649.436.1832
+
+L North Gabrielport, Germany
+
+in https://linkedin.com/in/scott-jones
+
+GH https://github.com/scottjones
+
+S K I L L S
+
+R
+
+MATLAB
+
+Scala
+
+SQL
+
+Hugging Face
+
+TensorFlow
+
+OpenAI API
+
+LlamaIndex
+
+Airflow
+
+Neptune
+
+Kubeflow
+
+BigQuery
+
+Weaviate
+
+Qdrant
+
+AWS SageMaker
+
+Databricks
+
+GCP Vertex AI
+
+Feature Engineering
+
+NLP
+
+Statistical Modeling
+
+RAG
+
+C E RT I F I C AT I O N S
+
+CFA Charter
+CFA Institute · 2023
+CISSP
+ISC2 · 2024
+
+O T H E R
+
+"Wall matter management ball always it
+focus economy" — EMNLP 2021
+Volunteer coding instructor at Perez Ltd
+Youth Program, 2021-Present
 
 

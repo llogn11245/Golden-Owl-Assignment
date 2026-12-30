@@ -1,74 +1,97 @@
 {
-  "name": "Charles Lester",
-  "email": "charles.lester@gmail.com",
-  "phone": "4422284210",
-  "location": "Kristybury, Japan",
+  "name": "Jacob Avery",
+  "email": "jacob.avery@outlook.com",
+  "phone": "001-786-592-6179x640",
+  "location": "Wallacebury, Singapore",
   "education": [
     {
-      "university": "Columbia University",
-      "degree": "Ph.D.",
-      "field_of_study": "Electrical Engineering",
+      "university": "UT Austin",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
       "graduation_date": "2018",
-      "gpa": "3.88"
+      "gpa": "3.46"
     },
     {
-      "university": "NUS",
-      "degree": "B.Sc.",
-      "field_of_study": "Artificial Intelligence",
-      "graduation_date": "2019",
-      "gpa": "2.98"
+      "university": "Purdue University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": "3.46"
     }
   ],
   "experience": [
     {
-      "company": "Twilio",
-      "job_title": "Full-Stack Developer",
-      "start_date": "2024-11",
+      "company": "NeuroLink Labs",
+      "job_title": "Cloud Engineer",
+      "start_date": "2024-12",
       "end_date": "Present"
     },
     {
-      "company": "Snowflake",
-      "job_title": "Web Developer",
-      "start_date": "2020-09",
-      "end_date": "2024-10"
+      "company": "DeployFast",
+      "job_title": "Infrastructure Engineer",
+      "start_date": "2023-03",
+      "end_date": "2024-11"
+    },
+    {
+      "company": "TechFlow AI",
+      "job_title": "Infrastructure Engineer",
+      "start_date": "2020-03",
+      "end_date": "2022-12"
+    },
+    {
+      "company": "Palantir",
+      "job_title": "Cloud Engineer",
+      "start_date": "2018-03",
+      "end_date": "2019-11"
     }
   ],
   "skills": [
-    "Python",
-    "Dart",
-    "HTML",
-    "TypeScript",
-    "Astro",
-    "Bootstrap",
-    "Angular",
-    "Storybook",
-    "Playwright",
-    "Webpack",
-    "ESLint",
-    "Jest",
-    "Supabase",
-    "PostgreSQL",
-    "MongoDB",
-    "Firebase",
-    "IndexedDB",
-    "Render",
-    "Netlify",
-    "Cloudflare Pages",
-    "Vercel",
-    "Accessibility (WCAG)",
-    "Responsive Design"
+    "Rust",
+    "HCL",
+    "Go",
+    "PowerShell",
+    "Ansible",
+    "Helm",
+    "Terraform",
+    "CDK",
+    "ArgoCD",
+    "K3s",
+    "Buildah",
+    "GitLab CI",
+    "Jenkins",
+    "Tekton",
+    "Datadog",
+    "Opsgenie",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Linode",
+    "Oracle Cloud",
+    "AWS",
+    "Seldon",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Platform Engineering",
+    "GitOps",
+    "Incident Management",
+    "SRE Practices",
+    "MLOps"
   ],
   "projects": [
     {
-      "name": "Progressive Web App",
-      "description": "Built Admin Panel using Astro and HTML, enabling automated processing and improving efficiency by 40%"
+      "name": "Container Registry",
+      "description": "Created GitOps Workflow leveraging HCL for core functionality and Go for optimization"
     }
   ],
   "certifications": [
     {
-      "name": "TensorFlow Developer Certificate",
-      "issuer": "Google",
-      "date": "2022"
+      "name": "Certified Compliance & Ethics Professional (CCEP)",
+      "issuer": "SCCE",
+      "date": "2021"
+    },
+    {
+      "name": "Scrum Master (CSM)",
+      "issuer": "Scrum Alliance",
+      "date": "2024"
     }
   ]
 }

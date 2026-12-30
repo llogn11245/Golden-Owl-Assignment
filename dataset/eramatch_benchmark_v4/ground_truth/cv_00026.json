@@ -1,0 +1,82 @@
+{
+  "name": "Kristy Robinson",
+  "email": "kristy.robinson@gmail.com",
+  "phone": "001-645-829-9124x190",
+  "location": "Davidborough, Germany",
+  "education": [
+    {
+      "university": "NYU Stern School of Business",
+      "degree": "B.A.",
+      "field_of_study": "Marketing",
+      "graduation_date": "2011",
+      "gpa": null
+    },
+    {
+      "university": "Erasmus University Rotterdam",
+      "degree": "M.Sc.",
+      "field_of_study": "Integrated Marketing Communications",
+      "graduation_date": "2012",
+      "gpa": "3.59"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Salesforce",
+      "job_title": "Growth Marketer",
+      "start_date": "2025-11",
+      "end_date": "Present"
+    },
+    {
+      "company": "TechFlow AI",
+      "job_title": "Growth Marketer",
+      "start_date": "2022-03",
+      "end_date": "2025-08"
+    },
+    {
+      "company": "CodeReview.io",
+      "job_title": "Social Media Manager",
+      "start_date": "2017-08",
+      "end_date": "2021-11"
+    },
+    {
+      "company": "Microsoft",
+      "job_title": "Marketing Manager",
+      "start_date": "2013-08",
+      "end_date": "2017-05"
+    }
+  ],
+  "skills": [
+    "CSS",
+    "Google Ads",
+    "Mailchimp",
+    "Klaviyo",
+    "Braze",
+    "HubSpot",
+    "Mixpanel",
+    "Adobe Analytics",
+    "Ahrefs",
+    "Google Analytics 4",
+    "BigQuery",
+    "PostgreSQL",
+    "Snowflake",
+    "AWS",
+    "Adobe Experience Cloud",
+    "Conversion Rate Optimization",
+    "SEO",
+    "Content Strategy",
+    "Campaign Management",
+    "Copywriting",
+    "Media Buying",
+    "Brand Positioning",
+    "Market Research",
+    "Campaign Budgeting"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Analytics Certification",
+      "issuer": "Google",
+      "date": "2026"
+    }
+  ]
+}

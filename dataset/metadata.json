@@ -2,10 +2,11 @@
   "dataset_name": "EraMatch CV Parsing Benchmark v3.0 (exported)",
   "total_cvs": 50,
   "tier_distribution": {
-    "T1": 15,
-    "T2": 15,
-    "T3": 15,
-    "T4": 5
+    "T1": 10,
+    "T2": 10,
+    "T3": 10,
+    "T4": 10,
+    "T5": 10
   },
   "domain_distribution": {},
   "input_type_distribution": {
@@ -14,7 +15,7 @@
     "text_pdf": 18
   },
   "missing_pdf": [],
-  "generated_at": "2026-12-29T13:28:41.771622+00:00",
+  "generated_at": "2026-12-30T14:58:58.824910+00:00",
   "cvs": [
     {
       "cv_id": "cv_00001",
@@ -128,7 +129,7 @@
     },
     {
       "cv_id": "cv_00011",
-      "tier": "T1",
+      "tier": "T2",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00011/resume.pdf",
@@ -139,7 +140,7 @@
     },
     {
       "cv_id": "cv_00012",
-      "tier": "T1",
+      "tier": "T2",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00012/resume.pdf",
@@ -150,7 +151,7 @@
     },
     {
       "cv_id": "cv_00013",
-      "tier": "T1",
+      "tier": "T2",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00013/resume.pdf",
@@ -161,7 +162,7 @@
     },
     {
       "cv_id": "cv_00014",
-      "tier": "T1",
+      "tier": "T2",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00014/resume.pdf",
@@ -172,7 +173,7 @@
     },
     {
       "cv_id": "cv_00015",
-      "tier": "T1",
+      "tier": "T2",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00015/resume.pdf",
@@ -238,7 +239,7 @@
     },
     {
       "cv_id": "cv_00021",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00021/resume.pdf",
@@ -249,29 +250,29 @@
     },
     {
       "cv_id": "cv_00022",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00022/resume.pdf",
       "ground_truth": "resumes/cv_00022/ground_truth.json",
-      "pages": 2,
-      "text_layer": false,
-      "input_type": "image_jpg"
-    },
-    {
-      "cv_id": "cv_00023",
-      "tier": "T2",
-      "domain": null,
-      "origin": "bundle",
-      "pdf": "resumes/cv_00023/resume.pdf",
-      "ground_truth": "resumes/cv_00023/ground_truth.json",
       "pages": 1,
       "text_layer": false,
       "input_type": "image_jpg"
     },
     {
+      "cv_id": "cv_00023",
+      "tier": "T3",
+      "domain": null,
+      "origin": "bundle",
+      "pdf": "resumes/cv_00023/resume.pdf",
+      "ground_truth": "resumes/cv_00023/ground_truth.json",
+      "pages": 2,
+      "text_layer": false,
+      "input_type": "image_jpg"
+    },
+    {
       "cv_id": "cv_00024",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00024/resume.pdf",
@@ -282,7 +283,7 @@
     },
     {
       "cv_id": "cv_00025",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00025/resume.pdf",
@@ -293,18 +294,18 @@
     },
     {
       "cv_id": "cv_00026",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00026/resume.pdf",
       "ground_truth": "resumes/cv_00026/ground_truth.json",
-      "pages": 1,
+      "pages": 2,
       "text_layer": true,
       "input_type": "text_pdf"
     },
     {
       "cv_id": "cv_00027",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00027/resume.pdf",
@@ -315,7 +316,7 @@
     },
     {
       "cv_id": "cv_00028",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00028/resume.pdf",
@@ -326,7 +327,7 @@
     },
     {
       "cv_id": "cv_00029",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00029/resume.pdf",
@@ -337,7 +338,7 @@
     },
     {
       "cv_id": "cv_00030",
-      "tier": "T2",
+      "tier": "T3",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00030/resume.pdf",
@@ -348,18 +349,18 @@
     },
     {
       "cv_id": "cv_00031",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00031/resume.pdf",
       "ground_truth": "resumes/cv_00031/ground_truth.json",
-      "pages": 1,
+      "pages": 2,
       "text_layer": false,
       "input_type": "scanned_pdf"
     },
     {
       "cv_id": "cv_00032",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00032/resume.pdf",
@@ -370,18 +371,18 @@
     },
     {
       "cv_id": "cv_00033",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00033/resume.pdf",
       "ground_truth": "resumes/cv_00033/ground_truth.json",
-      "pages": 1,
+      "pages": 2,
       "text_layer": false,
       "input_type": "scanned_pdf"
     },
     {
       "cv_id": "cv_00034",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00034/resume.pdf",
@@ -392,18 +393,18 @@
     },
     {
       "cv_id": "cv_00035",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00035/resume.pdf",
       "ground_truth": "resumes/cv_00035/ground_truth.json",
-      "pages": 1,
+      "pages": 2,
       "text_layer": false,
       "input_type": "scanned_pdf"
     },
     {
       "cv_id": "cv_00036",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00036/resume.pdf",
@@ -414,7 +415,7 @@
     },
     {
       "cv_id": "cv_00037",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00037/resume.pdf",
@@ -425,7 +426,7 @@
     },
     {
       "cv_id": "cv_00038",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00038/resume.pdf",
@@ -436,18 +437,18 @@
     },
     {
       "cv_id": "cv_00039",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00039/resume.pdf",
       "ground_truth": "resumes/cv_00039/ground_truth.json",
-      "pages": 1,
+      "pages": 2,
       "text_layer": false,
       "input_type": "scanned_pdf"
     },
     {
       "cv_id": "cv_00040",
-      "tier": "T3",
+      "tier": "T4",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00040/resume.pdf",
@@ -458,7 +459,7 @@
     },
     {
       "cv_id": "cv_00041",
-      "tier": "T3",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00041/resume.pdf",
@@ -469,7 +470,7 @@
     },
     {
       "cv_id": "cv_00042",
-      "tier": "T3",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00042/resume.pdf",
@@ -480,7 +481,7 @@
     },
     {
       "cv_id": "cv_00043",
-      "tier": "T3",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00043/resume.pdf",
@@ -491,7 +492,7 @@
     },
     {
       "cv_id": "cv_00044",
-      "tier": "T3",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00044/resume.pdf",
@@ -502,7 +503,7 @@
     },
     {
       "cv_id": "cv_00045",
-      "tier": "T3",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00045/resume.pdf",
@@ -513,7 +514,7 @@
     },
     {
       "cv_id": "cv_00046",
-      "tier": "T4",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00046/resume.pdf",
@@ -524,7 +525,7 @@
     },
     {
       "cv_id": "cv_00047",
-      "tier": "T4",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00047/resume.pdf",
@@ -535,7 +536,7 @@
     },
     {
       "cv_id": "cv_00048",
-      "tier": "T4",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00048/resume.pdf",
@@ -546,7 +547,7 @@
     },
     {
       "cv_id": "cv_00049",
-      "tier": "T4",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00049/resume.pdf",
@@ -557,7 +558,7 @@
     },
     {
       "cv_id": "cv_00050",
-      "tier": "T4",
+      "tier": "T5",
       "domain": null,
       "origin": "bundle",
       "pdf": "resumes/cv_00050/resume.pdf",

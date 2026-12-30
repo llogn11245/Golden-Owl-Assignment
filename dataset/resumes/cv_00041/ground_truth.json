@@ -1,79 +1,59 @@
 {
-  "name": "Wendy Phillips",
-  "email": "wendy.phillips@gmail.com",
-  "phone": "+1-664-409-0974x39533",
-  "location": "Lake Debbieport, Australia",
+  "name": "Briana Murray",
+  "email": "briana.murray@murray.dev",
+  "phone": "674-807-4821x759",
+  "location": "Stephenport, Singapore",
   "education": [
     {
-      "university": "Yale Law School",
-      "degree": "B.Sc.",
-      "field_of_study": "Cybersecurity",
-      "graduation_date": "2019",
-      "gpa": null
-    },
-    {
-      "university": "King's College London",
+      "university": "Carnegie Mellon University",
       "degree": "M.Eng.",
-      "field_of_study": "Data Science",
-      "graduation_date": "2019",
-      "gpa": "2.96"
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2022",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Cloudflare",
-      "job_title": "Software QA Engineer",
-      "start_date": "2022-06",
+      "company": "Tesla",
+      "job_title": "AI Engineer",
+      "start_date": "2022-10",
       "end_date": "Present"
-    },
-    {
-      "company": "PipelineIO",
-      "job_title": "Software QA Engineer",
-      "start_date": "2021-05",
-      "end_date": "2022-01"
-    },
-    {
-      "company": "Google",
-      "job_title": "Test Automation Engineer",
-      "start_date": "2019-09",
-      "end_date": "2021-01"
     }
   ],
   "skills": [
-    "Python",
-    "C#",
-    "Java",
-    "JavaScript",
-    "Cypress",
-    "Selenium",
-    "PyTest",
-    "Postman",
-    "JMeter",
-    "Docker",
-    "MongoDB",
-    "MySQL",
-    "PostgreSQL",
+    "Ruby",
+    "Node.js",
+    "Django",
+    "Actix",
+    "LlamaIndex",
+    "FastAPI",
+    "Rails",
     "Redis",
+    "Cassandra",
+    "Supabase",
+    "Git",
+    "Docker",
+    "Nginx",
     "AWS",
-    "Azure",
-    "GCP",
-    "TDD",
-    "Test Planning",
-    "Performance Testing",
-    "BDD",
-    "Security Testing"
+    "Vercel",
+    "Claude API",
+    "Replicate",
+    "OpenAI API",
+    "CI/CD",
+    "Agile",
+    "GraphQL"
   ],
   "projects": [
     {
-      "name": "Test Automation Framework",
-      "description": "Developed Regression Suite using Selenium, reducing processing time by 60% through algorithmic improvements"
+      "name": "File Processing Service",
+      "description": "Designed and implemented GraphQL Server with Actix, integrating with Docker for seamless data flow"
     }
   ],
   "certifications": [
     {
-      "name": "Financial Risk Manager (FRM)",
-      "issuer": "GARP",
-      "date": "2020"
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2023"
     }
   ]
 }

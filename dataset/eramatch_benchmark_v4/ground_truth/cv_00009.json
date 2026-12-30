@@ -1,0 +1,78 @@
+{
+  "name": "Maria Brown",
+  "email": "maria.brown@gmail.com",
+  "phone": "001-551-333-3872x6247",
+  "location": "Mortonside, Japan",
+  "education": [
+    {
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Shopify",
+      "job_title": "AI Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present"
+    },
+    {
+      "company": "CodeReview.io",
+      "job_title": "Platform Engineer",
+      "start_date": "2020-08",
+      "end_date": "2023-10"
+    },
+    {
+      "company": "VectorDB Inc",
+      "job_title": "LLM Engineer",
+      "start_date": "2018-02",
+      "end_date": "2020-07"
+    }
+  ],
+  "skills": [
+    "Kotlin",
+    "Ruby",
+    "Go",
+    "Django",
+    "Actix",
+    "FastAPI",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Cassandra",
+    "Kubernetes",
+    "Nginx",
+    "Jenkins",
+    "ArgoCD",
+    "Kafka",
+    "AWS",
+    "Azure",
+    "Heroku",
+    "DigitalOcean",
+    "Render",
+    "Hugging Face",
+    "Anthropic",
+    "Claude API",
+    "Google Gemini",
+    "Replicate",
+    "Microservices",
+    "Event-Driven Architecture",
+    "TDD",
+    "Scrum"
+  ],
+  "projects": [
+    {
+      "name": "Message Queue System",
+      "description": "Built File Processing Service with Django and Nginx, serving 10,000+ daily active users"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Information Privacy Professional (CIPP/US)",
+      "issuer": "IAPP",
+      "date": "2025"
+    }
+  ]
+}

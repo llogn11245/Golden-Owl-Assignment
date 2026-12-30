@@ -1,0 +1,61 @@
+{
+  "name": "Emily Rios",
+  "email": "emily.rios@yahoo.com",
+  "phone": "(772)542-3884x9696",
+  "location": "New Trevor, Germany",
+  "education": [
+    {
+      "university": "Teachers College, Columbia University",
+      "degree": "Ph.D.",
+      "field_of_study": "Education",
+      "graduation_date": "2022",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Spotify",
+      "job_title": "Curriculum Developer",
+      "start_date": "2025-07",
+      "end_date": "Present"
+    },
+    {
+      "company": "Anthropic",
+      "job_title": "University Lecturer",
+      "start_date": "2024-03",
+      "end_date": "2025-05"
+    }
+  ],
+  "skills": [
+    "HTML",
+    "Google Classroom",
+    "Moodle",
+    "Articulate Storyline",
+    "Tableau",
+    "Panopto",
+    "Turnitin",
+    "PostgreSQL",
+    "MySQL",
+    "Microsoft 365 Education",
+    "AWS",
+    "Google Workspace for Education",
+    "Instructional Design (ADDIE)",
+    "Blended Learning",
+    "Course Design",
+    "Accreditation Reporting",
+    "Faculty Development",
+    "Rubric Design",
+    "Lecture Delivery"
+  ],
+  "projects": [
+    {
+      "name": "Course Video Library",
+      "description": "Implemented Curriculum Redesign using Turnitin, achieving 99.9% uptime and handling 50k+ requests daily"
+    },
+    {
+      "name": "Competency-Based Program",
+      "description": "Developed Competency-Based Program using Google Classroom, reducing processing time by 60% through algorithmic improvements"
+    }
+  ],
+  "certifications": []
+}

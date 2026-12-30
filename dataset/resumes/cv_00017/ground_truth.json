@@ -1,73 +1,91 @@
 {
-  "name": "Shelby Walker",
-  "email": "shelby.walker@yahoo.com",
-  "phone": "+1-636-454-1458x68501",
-  "location": "Benjaminchester, Singapore",
+  "name": "Jennifer Santiago",
+  "email": "jennifer.santiago@yahoo.com",
+  "phone": "001-534-521-6073x3754",
+  "location": "Lake Jamesmouth, Canada",
   "education": [
     {
-      "university": "KAIST",
-      "degree": "Ph.D.",
-      "field_of_study": "Artificial Intelligence",
+      "university": "London School of Economics",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
       "graduation_date": "2017",
-      "gpa": "2.84"
+      "gpa": null
+    },
+    {
+      "university": "Georgia Tech",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Notion",
-      "job_title": "AI Product Engineer",
-      "start_date": "2022-07",
+      "company": "Twilio",
+      "job_title": "AI Engineer",
+      "start_date": "2022-09",
       "end_date": "Present"
     },
     {
-      "company": "ResumeAI",
-      "job_title": "AI Engineer",
-      "start_date": "2020-06",
-      "end_date": "2022-04"
+      "company": "ModelShip",
+      "job_title": "Server-Side Developer",
+      "start_date": "2018-06",
+      "end_date": "2022-08"
     }
   ],
   "skills": [
-    "SQL",
-    "MATLAB",
-    "R",
-    "XGBoost",
+    "C#",
+    "Java",
+    "Kotlin",
+    "Rust",
+    "Gin",
+    "NestJS",
+    "Flask",
     "LlamaIndex",
-    "JAX",
-    "LangChain",
-    "Scikit-learn",
-    "Spark",
-    "NumPy",
-    "MLflow",
-    "PostgreSQL",
-    "Qdrant",
-    "Redshift",
-    "Hugging Face Endpoints",
-    "AWS SageMaker",
-    "GCP Vertex AI",
-    "Azure ML",
-    "Feature Engineering",
-    "Deep Learning",
-    "RAG"
+    "ASP.NET",
+    "Supabase",
+    "Neon",
+    "Git",
+    "Nginx",
+    "Kubernetes",
+    "Helm",
+    "GitHub Actions",
+    "Cloudflare",
+    "GCP",
+    "Azure OpenAI",
+    "Google Gemini",
+    "Anthropic",
+    "Hugging Face",
+    "RAG Architecture",
+    "Event-Driven Architecture",
+    "Agile",
+    "Scrum",
+    "CI/CD"
   ],
   "projects": [
     {
-      "name": "Predictive Analytics Platform",
-      "description": "Developed ML Model Training Pipeline using R, reducing processing time by 60% through algorithmic improvements"
+      "name": "GraphQL Server",
+      "description": "Created Search Engine leveraging C# for core functionality and Flask for optimization"
     },
     {
-      "name": "Recommendation Engine",
-      "description": "Designed and implemented BI Dashboard with R, integrating with SQL for seamless data flow"
+      "name": "File Processing Service",
+      "description": "Designed Message Queue System leveraging Helm microservices architecture with Gin for caching"
     },
     {
-      "name": "BI Dashboard",
-      "description": "Designed Data Warehouse leveraging SQL microservices architecture with R for caching"
+      "name": "Search Engine",
+      "description": "Implemented REST API Framework using Gin, achieving 99.9% uptime and handling 50k+ requests daily"
     }
   ],
   "certifications": [
     {
-      "name": "Certified Instructional Designer",
-      "issuer": "ATD",
-      "date": "2026"
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2025"
+    },
+    {
+      "name": "Financial Risk Manager (FRM)",
+      "issuer": "GARP",
+      "date": "2024"
     }
   ]
 }

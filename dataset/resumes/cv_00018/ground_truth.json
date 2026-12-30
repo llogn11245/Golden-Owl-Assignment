@@ -1,70 +1,71 @@
 {
-  "name": "Kayla Cruz",
-  "email": "kayla.cruz@outlook.com",
-  "phone": "001-734-806-0883",
-  "location": "Lake Samanthamouth, France",
+  "name": "Benjamin Ayala",
+  "email": "benjamin.ayala@yahoo.com",
+  "phone": "(386)885-0142x940",
+  "location": "Jessicamouth, Canada",
   "education": [
     {
-      "university": "Erasmus University Rotterdam",
-      "degree": "B.A.",
-      "field_of_study": "Marketing",
-      "graduation_date": "2024",
-      "gpa": "2.94"
-    },
-    {
-      "university": "Michigan State University",
-      "degree": "B.B.A.",
-      "field_of_study": "Business Administration",
-      "graduation_date": "2020",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Notion",
-      "job_title": "SEO Specialist",
-      "start_date": "2024-05",
+      "company": "Quantum Edge",
+      "job_title": "iOS Developer",
+      "start_date": "2026-03",
       "end_date": "Present"
+    },
+    {
+      "company": "ParseLab",
+      "job_title": "Android Developer",
+      "start_date": "2023-01",
+      "end_date": "2025-12"
     }
   ],
   "skills": [
-    "LinkedIn Campaign Manager",
-    "HubSpot",
-    "Adobe Analytics",
-    "Moz",
-    "Snowflake",
-    "BigQuery",
-    "PostgreSQL",
-    "AWS",
-    "Adobe Experience Cloud",
-    "GCP",
-    "Attribution Modeling",
-    "Email Marketing",
-    "A/B Testing",
-    "Brand Positioning",
-    "Market Research",
-    "Media Buying"
+    "TypeScript",
+    "Dart",
+    "Objective-C",
+    "C++",
+    "Swift",
+    "Flutter",
+    "SwiftUI",
+    "React Native",
+    "CocoaPods",
+    "Gradle",
+    "TestFlight",
+    "Core Data",
+    "SQLite",
+    "Firebase Firestore",
+    "AWS Amplify",
+    "Supabase",
+    "RevenueCat",
+    "Firebase",
+    "CI/CD for Mobile",
+    "Offline-First",
+    "App Store Optimization",
+    "Clean Architecture"
   ],
-  "projects": [
-    {
-      "name": "Brand Refresh",
-      "description": "Built Integrated Campaign Launch using Brand Positioning and Moz, enabling automated processing and improving efficiency by 40%"
-    },
-    {
-      "name": "Webinar Series",
-      "description": "Created Product Launch Campaign leveraging Brand Positioning for core functionality and HubSpot for optimization"
-    }
-  ],
+  "projects": [],
   "certifications": [
     {
-      "name": "HubSpot Content Marketing Certification",
-      "issuer": "HubSpot",
-      "date": "2020"
+      "name": "Teaching Certificate",
+      "issuer": "State Department of Education",
+      "date": "2023"
     },
     {
-      "name": "Meta Certified Digital Marketing Associate",
-      "issuer": "Meta",
-      "date": "2021"
+      "name": "Cambridge CELTA",
+      "issuer": "Cambridge Assessment English",
+      "date": "2024"
+    },
+    {
+      "name": "Azure Solutions Architect Expert",
+      "issuer": "Microsoft",
+      "date": "2025"
     }
   ]
 }

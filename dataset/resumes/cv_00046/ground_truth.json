@@ -1,55 +1,82 @@
 {
-  "name": "Lauren Joseph",
-  "email": "lauren.joseph@yahoo.com",
-  "phone": "(998)547-8961x1836",
-  "location": "Morganmouth, India",
+  "name": "Raymond Kramer",
+  "email": "raymond.kramer@outlook.com",
+  "phone": "+1-704-522-8421x020",
+  "location": "Alfredview, Netherlands",
   "education": [
     {
-      "university": "McGill University",
-      "degree": "B.Sc.",
-      "field_of_study": "Computer Science",
-      "graduation_date": "2019",
+      "university": "Harvard Business School",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2010",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Cloudflare",
-      "job_title": "Help Desk Analyst",
-      "start_date": "2025-11",
+      "company": "Uber",
+      "job_title": "UI Engineer",
+      "start_date": "2022-08",
       "end_date": "Present"
     },
     {
-      "company": "Shopify",
-      "job_title": "Network Administrator",
-      "start_date": "2024-03",
-      "end_date": "2025-07"
+      "company": "Amazon",
+      "job_title": "Full-Stack Developer",
+      "start_date": "2019-08",
+      "end_date": "2022-07"
     },
     {
-      "company": "Netflix",
-      "job_title": "System Administrator",
-      "start_date": "2021-06",
-      "end_date": "2024-03"
+      "company": "Figma",
+      "job_title": "Frontend Developer",
+      "start_date": "2015-02",
+      "end_date": "2019-03"
+    },
+    {
+      "company": "InfraCore",
+      "job_title": "UI Engineer",
+      "start_date": "2013-07",
+      "end_date": "2014-09"
+    },
+    {
+      "company": "ModelShip",
+      "job_title": "Frontend Developer",
+      "start_date": "2010-11",
+      "end_date": "2013-04"
     }
   ],
   "skills": [
+    "JavaScript",
     "Python",
-    "VBA",
-    "Bash",
-    "SQL",
-    "PowerShell",
-    "SharePoint",
-    "Exchange",
-    "Zabbix",
-    "SolarWinds",
-    "MySQL",
-    "SQL Server",
+    "CSS",
+    "Dart",
+    "Bootstrap",
+    "React",
+    "Angular",
+    "Figma",
+    "ESLint",
+    "Vite",
+    "Playwright",
+    "Cypress",
     "PostgreSQL",
-    "Azure",
-    "Google Workspace",
-    "ITIL",
-    "Incident Management"
+    "MongoDB",
+    "IndexedDB",
+    "Supabase",
+    "Firebase",
+    "Vercel",
+    "AWS Amplify",
+    "Cloudflare Pages",
+    "Accessibility (WCAG)",
+    "Agile",
+    "Responsive Design",
+    "Component-Driven Development",
+    "Progressive Web Apps"
   ],
   "projects": [],
-  "certifications": []
+  "certifications": [
+    {
+      "name": "Certified Information Security Manager (CISM)",
+      "issuer": "ISACA",
+      "date": "2025"
+    }
+  ]
 }

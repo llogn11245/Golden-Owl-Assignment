@@ -1,0 +1,68 @@
+{
+  "name": "Jamie Johnson",
+  "email": "jamie.johnson@yahoo.com",
+  "phone": "327-535-4549x48083",
+  "location": "Freemanbury, Brazil",
+  "education": [
+    {
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null
+    },
+    {
+      "university": "IIT Bombay",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Snowflake",
+      "job_title": "UI Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present"
+    },
+    {
+      "company": "Supabase",
+      "job_title": "React Developer",
+      "start_date": "2019-03",
+      "end_date": "2022-09"
+    },
+    {
+      "company": "Palantir",
+      "job_title": "Full-Stack Developer",
+      "start_date": "2016-07",
+      "end_date": "2019-01"
+    }
+  ],
+  "skills": [
+    "CSS",
+    "HTML",
+    "Python",
+    "JavaScript",
+    "Svelte",
+    "React",
+    "Playwright",
+    "Cypress",
+    "Webpack",
+    "Figma",
+    "Prettier",
+    "PostgreSQL",
+    "Firebase",
+    "Supabase",
+    "Render",
+    "Cloudflare Pages",
+    "Vercel",
+    "Responsive Design",
+    "Accessibility (WCAG)",
+    "Agile",
+    "Component-Driven Development",
+    "Progressive Web Apps"
+  ],
+  "projects": [],
+  "certifications": []
+}

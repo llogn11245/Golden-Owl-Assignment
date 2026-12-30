@@ -1,0 +1,56 @@
+{
+  "page_width": 595,
+  "page_height": 842,
+  "sections": [
+    {
+      "type": "header",
+      "label": "name",
+      "y_range": [
+        30,
+        60
+      ],
+      "x_range": [
+        50,
+        545
+      ]
+    },
+    {
+      "type": "contact_block",
+      "label": "contact_info",
+      "y_range": [
+        60,
+        80
+      ],
+      "x_range": [
+        50,
+        545
+      ]
+    },
+    {
+      "type": "column_left",
+      "label": "experience_col",
+      "y_range": [
+        80,
+        400
+      ],
+      "x_range": [
+        50,
+        290
+      ]
+    },
+    {
+      "type": "column_right",
+      "label": "education_skills_col",
+      "y_range": [
+        80,
+        400
+      ],
+      "x_range": [
+        305,
+        545
+      ]
+    }
+  ],
+  "template": "T2_two_col",
+  "tier": "T2"
+}

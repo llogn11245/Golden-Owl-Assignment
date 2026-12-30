@@ -1,0 +1,75 @@
+{
+  "name": "Debra Morton",
+  "email": "debra.morton@gmail.com",
+  "phone": "+1-677-969-4531",
+  "location": "Port Steven, UAE",
+  "education": [
+    {
+      "university": "University of Toronto",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2021",
+      "gpa": null
+    },
+    {
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": "3.21"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Vercel",
+      "job_title": "API Developer",
+      "start_date": "2023-03",
+      "end_date": "Present"
+    }
+  ],
+  "skills": [
+    "Ruby",
+    "C#",
+    "Rust",
+    "Java",
+    "Kotlin",
+    "LangChain",
+    "LlamaIndex",
+    "MySQL",
+    "Neon",
+    "PlanetScale",
+    "Elasticsearch",
+    "Cassandra",
+    "RabbitMQ",
+    "Kubernetes",
+    "Fly.io",
+    "GCP",
+    "Render",
+    "Vercel",
+    "Azure OpenAI",
+    "Google Gemini",
+    "Replicate",
+    "OpenAI API",
+    "AWS Bedrock",
+    "CI/CD",
+    "Agile",
+    "RAG Architecture"
+  ],
+  "projects": [
+    {
+      "name": "Message Queue System",
+      "description": "Created User Management API leveraging C# for core functionality and RabbitMQ for optimization"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Created Payment Processing System leveraging LlamaIndex for core functionality and Kubernetes for optimization"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Compliance & Ethics Professional (CCEP)",
+      "issuer": "SCCE",
+      "date": "2024"
+    }
+  ]
+}

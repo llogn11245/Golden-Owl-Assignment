@@ -1,85 +1,61 @@
 {
-  "name": "Roberta Hughes",
-  "email": "roberta.hughes@protonmail.com",
-  "phone": "+1-427-802-8951x71870",
-  "location": "North Terrance, France",
+  "name": "Kristen Davis",
+  "email": "kristen.davis@yahoo.com",
+  "phone": "971-927-4846",
+  "location": "South Andrea, Canada",
   "education": [
     {
-      "university": "NYU Stern School of Business",
-      "degree": "B.Eng.",
-      "field_of_study": "Data Science",
+      "university": "Columbia Business School",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
       "graduation_date": "2014",
-      "gpa": null
+      "gpa": "3.56"
     }
   ],
   "experience": [
     {
-      "company": "CodeCraft Studios",
-      "job_title": "Server-Side Developer",
-      "start_date": "2026-02",
+      "company": "Datadog",
+      "job_title": "Software QA Engineer",
+      "start_date": "2022-07",
       "end_date": "Present"
     },
     {
-      "company": "Vercel",
-      "job_title": "Backend Developer",
-      "start_date": "2021-02",
-      "end_date": "2025-08"
+      "company": "Tesla",
+      "job_title": "SDET",
+      "start_date": "2019-02",
+      "end_date": "2022-01"
     },
     {
-      "company": "Spotify",
-      "job_title": "API Developer",
-      "start_date": "2018-11",
-      "end_date": "2020-11"
-    },
-    {
-      "company": "Apple",
-      "job_title": "Backend Developer",
-      "start_date": "2016-12",
-      "end_date": "2018-10"
+      "company": "InfraCore",
+      "job_title": "Test Automation Engineer",
+      "start_date": "2016-08",
+      "end_date": "2019-02"
     }
   ],
   "skills": [
-    "PHP",
-    "Kotlin",
-    "TypeScript",
-    "Java",
-    "LangChain",
-    "NestJS",
-    "Gin",
-    "ASP.NET",
-    "Elasticsearch",
-    "DynamoDB",
-    "Neon",
-    "SQLite",
+    "JavaScript",
+    "Python",
+    "PyTest",
+    "JUnit",
+    "Playwright",
+    "Docker",
+    "SoapUI",
+    "Jira",
+    "BrowserStack",
+    "MySQL",
+    "Redis",
     "PostgreSQL",
-    "Jenkins",
-    "GitHub Actions",
-    "RabbitMQ",
-    "Fly.io",
-    "Heroku",
-    "DigitalOcean",
-    "Hugging Face",
-    "AWS Bedrock",
-    "Claude API",
-    "Anthropic",
-    "Replicate",
-    "CI/CD",
-    "Scrum"
+    "GCP",
+    "Azure",
+    "AWS",
+    "Test Planning",
+    "BDD"
   ],
-  "projects": [
-    {
-      "name": "Search Engine",
-      "description": "Developed File Processing Service using PHP, reducing processing time by 60% through algorithmic improvements"
-    },
-    {
-      "name": "Database Proxy",
-      "description": "Designed and implemented API Gateway with NestJS, integrating with LangChain for seamless data flow"
-    }
-  ],
+  "projects": [],
   "certifications": [
     {
-      "name": "Certified Information Security Manager (CISM)",
-      "issuer": "ISACA",
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
       "date": "2026"
     }
   ]

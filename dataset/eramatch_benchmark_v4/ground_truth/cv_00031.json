@@ -1,0 +1,75 @@
+{
+  "name": "John Hardy",
+  "email": "john.hardy@protonmail.com",
+  "phone": "001-689-241-3435x24082",
+  "location": "New Kellyberg, Netherlands",
+  "education": [
+    {
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": "3.36"
+    },
+    {
+      "university": "UT Austin",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Supabase",
+      "job_title": "UI Designer",
+      "start_date": "2023-03",
+      "end_date": "Present"
+    },
+    {
+      "company": "HashiCorp",
+      "job_title": "UX Designer",
+      "start_date": "2020-03",
+      "end_date": "2023-02"
+    },
+    {
+      "company": "TechFlow AI",
+      "job_title": "UI Designer",
+      "start_date": "2017-03",
+      "end_date": "2019-11"
+    }
+  ],
+  "skills": [
+    "HTML",
+    "JavaScript",
+    "CSS",
+    "Principle",
+    "Sketch",
+    "Adobe XD",
+    "Storybook",
+    "Maze",
+    "Zeplin",
+    "Miro",
+    "Firebase",
+    "Vercel",
+    "Netlify",
+    "Usability Testing",
+    "Design Systems",
+    "Accessibility (WCAG)",
+    "User Research",
+    "Design Thinking"
+  ],
+  "projects": [
+    {
+      "name": "Brand Identity",
+      "description": "Built Prototyping Tool using Adobe XD and Maze, enabling automated processing and improving efficiency by 40%"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Medical Assistant (CMA)",
+      "issuer": "AAMA",
+      "date": "2025"
+    }
+  ]
+}

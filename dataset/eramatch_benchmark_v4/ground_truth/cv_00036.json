@@ -1,0 +1,100 @@
+{
+  "name": "Jennifer Robertson",
+  "email": "jennifer.robertson@outlook.com",
+  "phone": "9879603859",
+  "location": "East Josephberg, Netherlands",
+  "education": [
+    {
+      "university": "Stanford Law School",
+      "degree": "LL.M.",
+      "field_of_study": "Corporate Law",
+      "graduation_date": "2012",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Notion",
+      "job_title": "Corporate Lawyer",
+      "start_date": "2024-04",
+      "end_date": "Present"
+    },
+    {
+      "company": "HashiCorp",
+      "job_title": "Litigation Associate",
+      "start_date": "2020-04",
+      "end_date": "2024-03"
+    },
+    {
+      "company": "ParseLab",
+      "job_title": "IP Attorney",
+      "start_date": "2017-02",
+      "end_date": "2019-12"
+    },
+    {
+      "company": "PromptStack",
+      "job_title": "Corporate Lawyer",
+      "start_date": "2016-05",
+      "end_date": "2017-01"
+    },
+    {
+      "company": "Notion",
+      "job_title": "Paralegal",
+      "start_date": "2013-03",
+      "end_date": "2015-11"
+    }
+  ],
+  "skills": [
+    "VBA",
+    "Python",
+    "Contract Lifecycle Management",
+    "Due Diligence",
+    "Deposition Prep",
+    "iManage",
+    "Westlaw",
+    "PostgreSQL",
+    "SQL Server",
+    "Microsoft 365",
+    "Google Workspace",
+    "GDPR Compliance",
+    "Mediation & Arbitration",
+    "Intellectual Property",
+    "Legal Writing",
+    "Corporate Governance",
+    "Case Management",
+    "Legal Billing",
+    "Client Counseling",
+    "Contract Review"
+  ],
+  "projects": [
+    {
+      "name": "Contract Lifecycle Management",
+      "description": "Built Vendor Agreement Templates using Legal Billing and Case Management, enabling automated processing and improving efficiency by 40%"
+    },
+    {
+      "name": "IP Portfolio Review",
+      "description": "Implemented Corporate Governance Manual using Contract Review, achieving 99.9% uptime and handling 50k+ requests daily"
+    },
+    {
+      "name": "Compliance Program",
+      "description": "Developed Litigation Case Database using Contract Lifecycle Management, reducing processing time by 60% through algorithmic improvements"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Paralegal (CP)",
+      "issuer": "NALA",
+      "date": "2024"
+    },
+    {
+      "name": "Certified Legal Manager (CLM)",
+      "issuer": "ACLA",
+      "date": "2023"
+    },
+    {
+      "name": "Certified Compliance & Ethics Professional (CCEP)",
+      "issuer": "SCCE",
+      "date": "2025"
+    }
+  ]
+}

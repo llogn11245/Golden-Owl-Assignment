@@ -1,0 +1,67 @@
+{
+  "name": "Shelia Wallace",
+  "email": "shelia.wallace@outlook.com",
+  "phone": "001-840-405-0455x623",
+  "location": "East Christian, Australia",
+  "education": [
+    {
+      "university": "MIT",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.99"
+    }
+  ],
+  "experience": [
+    {
+      "company": "DeployFast",
+      "job_title": "Mobile Developer",
+      "start_date": "2023-07",
+      "end_date": "Present"
+    },
+    {
+      "company": "CodeReview.io",
+      "job_title": "React Native Developer",
+      "start_date": "2021-06",
+      "end_date": "2023-02"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "Swift",
+    "Java",
+    "Kotlin",
+    "C++",
+    "Flutter",
+    "React Native",
+    "UIKit",
+    "CocoaPods",
+    "TestFlight",
+    "Android Studio",
+    "Core Data",
+    "Realm",
+    "SQLite",
+    "Hive",
+    "Firebase Firestore",
+    "RevenueCat",
+    "Supabase",
+    "Offline-First",
+    "CI/CD for Mobile",
+    "App Store Optimization"
+  ],
+  "projects": [
+    {
+      "name": "iOS Application",
+      "description": "Developed Push Notification Service using UIKit, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "Offline Sync",
+      "description": "Implemented In-app Purchase System using Java, achieving 99.9% uptime and handling 50k+ requests daily"
+    },
+    {
+      "name": "Cross-platform SDK",
+      "description": "Implemented Mobile Backend API using Java, achieving 99.9% uptime and handling 50k+ requests daily"
+    }
+  ],
+  "certifications": []
+}

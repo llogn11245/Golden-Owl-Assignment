@@ -1,0 +1,73 @@
+{
+  "name": "Breanna Jones",
+  "email": "breanna.jones@yahoo.com",
+  "phone": "001-965-784-0449x97278",
+  "location": "Andreaside, Singapore",
+  "education": [
+    {
+      "university": "NYU Stern School of Business",
+      "degree": "M.Acc.",
+      "field_of_study": "Accounting",
+      "graduation_date": "2019",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Anthropic",
+      "job_title": "Financial Analyst",
+      "start_date": "2023-06",
+      "end_date": "Present"
+    },
+    {
+      "company": "Palantir",
+      "job_title": "Financial Analyst",
+      "start_date": "2018-12",
+      "end_date": "2023-05"
+    }
+  ],
+  "skills": [
+    "SQL",
+    "Bloomberg Terminal",
+    "DCF Valuation",
+    "Budgeting & Forecasting",
+    "Excel",
+    "Financial Modeling",
+    "QuickBooks",
+    "SAP",
+    "BigQuery",
+    "SQL Server",
+    "Snowflake",
+    "PostgreSQL",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Risk Management",
+    "IFRS",
+    "Corporate Governance",
+    "Audit Preparation",
+    "GAAP",
+    "Financial Statements Analysis",
+    "M&A Analysis",
+    "Regulatory Compliance",
+    "Three-Statement Modeling"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Financial Risk Manager (FRM)",
+      "issuer": "GARP",
+      "date": "2020"
+    },
+    {
+      "name": "Bloomberg Market Concepts (BMC)",
+      "issuer": "Bloomberg",
+      "date": "2022"
+    },
+    {
+      "name": "CPA (Certified Public Accountant)",
+      "issuer": "AICPA",
+      "date": "2026"
+    }
+  ]
+}

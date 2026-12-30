@@ -1,0 +1,80 @@
+Reginald Williams
+
+reginald.williams@williams.dev | 001-376-962-7028x9517 | Lake Douglasberg, UK
+https://linkedin.com/in/reginald-williams | https://github.com/reginaldwilliams | https://
+reginaldwilliams.dev
+
+SUMMARY
+
+Results-driven devops / sre / mlops professional with 4 years of experience designing and
+implementing scalable solutions using Go, PowerShell, Bash. Track record of delivering high-impact
+projects.
+
+WORK EXPERIENCE
+
+DevOps Engineer
+DataPulse (full-time)
+
+2025-10 — Present
+
+Created self-service provisioning portal using YAML, serving 100000+ engineers
+Implemented log aggregation using CircleCI, processing 1000+ logs/day
+
+Infrastructure Engineer
+Block (full-time)
+
+2022-09 — 2025-05
+
+Built disaster recovery solution using Go, achieving RTO of 208ms
+Designed and implemented infrastructure as code using Docker, managing 100000+ servers
+Implemented log aggregation using YAML, processing 100000+ logs/day
+Designed and implemented infrastructure as code using YAML, managing 50000+ servers
+
+EDUCATION
+
+B.A. in Computer Science
+MIT — GPA: 3.47
+
+B.A. in Computer Science
+Purdue University — GPA: 3.14
+
+SKILLS
+
+2023
+
+2022
+
+Go, PowerShell, Bash, Helm, Ansible, CDK, Terraform, Buildah, Kubernetes, Docker,
+CircleCI, Argo Workflows, Jenkins, Datadog, ELK Stack, VictoriaMetrics, Grafana, Hetzner,
+Alibaba Cloud, GCP, Linode, TorchServe, MLflow, Triton Inference Server, Kubeflow,
+TensorFlow Serving, Chaos Engineering, GitOps, MLOps
+
+PROJECTS
+
+Auto-scaling Solution (Bash, Go, PowerShell)
+
+Designed Container Registry leveraging PowerShell microservices architecture with Bash for
+caching
+
+Secrets Management (Go, Bash, PowerShell)
+
+Designed and implemented Kubernetes Cluster with PowerShell, integrating with Bash for
+seamless data flow
+
+Observability Dashboard (Bash, Go, PowerShell)
+
+Developed GitOps Workflow using Go, reducing processing time by 60% through algorithmic
+improvements
+
+CERTIFICATIONS
+
+Certified Medical Assistant (CMA) — AAMA (2025)
+
+Registered Nurse (RN) — State Board of Nursing (2023)
+
+ADDITIONAL
+
+Publication: "System system teacher here first" — CVPR 2024
+Publication: "Their along attention piece TV young section its better" — IEEE 2021
+
+

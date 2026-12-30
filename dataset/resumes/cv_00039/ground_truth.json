@@ -1,76 +1,93 @@
 {
-  "name": "Joseph Knight",
-  "email": "joseph.knight@outlook.com",
-  "phone": "(422)519-6937",
-  "location": "Littlemouth, Netherlands",
+  "name": "Reginald Williams",
+  "email": "reginald.williams@williams.dev",
+  "phone": "001-376-962-7028x9517",
+  "location": "Lake Douglasberg, UK",
   "education": [
     {
-      "university": "Georgia Tech",
-      "degree": "Ph.D.",
-      "field_of_study": "Software Engineering",
-      "graduation_date": "2011",
-      "gpa": "2.88"
+      "university": "MIT",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": "3.47"
     },
     {
-      "university": "Georgetown University Law Center",
-      "degree": "M.Tech.",
-      "field_of_study": "Software Engineering",
-      "graduation_date": "2013",
-      "gpa": "3.70"
+      "university": "Purdue University",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": "3.14"
     }
   ],
   "experience": [
     {
-      "company": "PipelineIO",
-      "job_title": "Full-Stack Developer",
-      "start_date": "2023-04",
+      "company": "DataPulse",
+      "job_title": "DevOps Engineer",
+      "start_date": "2025-10",
       "end_date": "Present"
     },
     {
-      "company": "ParseLab",
-      "job_title": "Full-Stack Developer",
-      "start_date": "2020-09",
-      "end_date": "2023-04"
-    },
-    {
-      "company": "Uber",
-      "job_title": "React Developer",
-      "start_date": "2015-09",
-      "end_date": "2020-03"
-    },
-    {
       "company": "Block",
-      "job_title": "React Developer",
-      "start_date": "2014-06",
-      "end_date": "2015-09"
+      "job_title": "Infrastructure Engineer",
+      "start_date": "2022-09",
+      "end_date": "2025-05"
     }
   ],
   "skills": [
-    "Dart",
-    "Python",
-    "Next.js",
-    "Angular",
-    "Playwright",
-    "ESLint",
-    "PostgreSQL",
-    "IndexedDB",
-    "Supabase",
-    "MongoDB",
-    "AWS Amplify",
-    "Render",
-    "Netlify",
-    "Vercel",
-    "Component-Driven Development",
-    "Progressive Web Apps",
-    "Agile",
-    "Responsive Design"
+    "Go",
+    "PowerShell",
+    "Bash",
+    "Helm",
+    "Ansible",
+    "CDK",
+    "Terraform",
+    "Buildah",
+    "Kubernetes",
+    "Docker",
+    "CircleCI",
+    "Argo Workflows",
+    "Jenkins",
+    "Datadog",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "Grafana",
+    "Hetzner",
+    "Alibaba Cloud",
+    "GCP",
+    "Linode",
+    "TorchServe",
+    "MLflow",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "GitOps",
+    "MLOps"
   ],
-  "projects": [],
+  "projects": [
+    {
+      "name": "Auto-scaling Solution",
+      "description": "Designed Container Registry leveraging PowerShell microservices architecture with Bash for caching"
+    },
+    {
+      "name": "Secrets Management",
+      "description": "Designed and implemented Kubernetes Cluster with PowerShell, integrating with Bash for seamless data flow"
+    },
+    {
+      "name": "Observability Dashboard",
+      "description": "Developed GitOps Workflow using Go, reducing processing time by 60% through algorithmic improvements"
+    }
+  ],
   "certifications": [
     {
-      "name": "CPA (Certified Public Accountant)",
-      "issuer": "AICPA",
+      "name": "Certified Medical Assistant (CMA)",
+      "issuer": "AAMA",
       "date": "2025"
+    },
+    {
+      "name": "Registered Nurse (RN)",
+      "issuer": "State Board of Nursing",
+      "date": "2023"
     }
   ]
 }

@@ -1,78 +1,73 @@
 {
-  "name": "Dawn Summers",
-  "email": "dawn.summers@protonmail.com",
-  "phone": "245.617.1236x8516",
-  "location": "South Miguelview, Australia",
+  "name": "Alison Greer",
+  "email": "alison.greer@protonmail.com",
+  "phone": "(640)490-9743x9533",
+  "location": "Lake Debbieport, France",
   "education": [
     {
-      "university": "EPFL",
-      "degree": "Ph.D.",
-      "field_of_study": "Information Technology",
-      "graduation_date": "2014",
-      "gpa": "3.08"
+      "university": "MIT",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "ResumeAI",
-      "job_title": "Research Scientist",
-      "start_date": "2025-08",
+      "company": "CodeCraft Studios",
+      "job_title": "DevOps Engineer",
+      "start_date": "2025-02",
       "end_date": "Present"
     },
     {
-      "company": "CloudNova",
-      "job_title": "NLP Engineer",
-      "start_date": "2021-01",
-      "end_date": "2025-02"
+      "company": "Snowflake",
+      "job_title": "Release Engineer",
+      "start_date": "2023-11",
+      "end_date": "2024-08"
     },
     {
-      "company": "ScaleGrid",
-      "job_title": "Data Scientist",
-      "start_date": "2018-02",
-      "end_date": "2020-11"
+      "company": "Supabase",
+      "job_title": "Release Engineer",
+      "start_date": "2021-05",
+      "end_date": "2023-06"
     },
     {
-      "company": "Figma",
-      "job_title": "ML Engineer",
-      "start_date": "2016-10",
-      "end_date": "2017-09"
-    },
-    {
-      "company": "Amazon",
-      "job_title": "AI Engineer",
-      "start_date": "2015-10",
-      "end_date": "2016-06"
+      "company": "DataPulse",
+      "job_title": "SRE",
+      "start_date": "2017-11",
+      "end_date": "2021-02"
     }
   ],
   "skills": [
-    "R",
-    "Julia",
-    "Python",
-    "MATLAB",
-    "Claude API",
-    "Scikit-learn",
-    "LightGBM",
-    "Kubeflow",
-    "MLflow",
-    "Polars",
-    "BigQuery",
-    "PostgreSQL",
-    "Redshift",
-    "Qdrant",
-    "Hugging Face Endpoints",
-    "Lambda Labs",
-    "GCP Vertex AI",
-    "AWS SageMaker",
-    "Databricks",
-    "RAG",
-    "Computer Vision"
+    "YAML",
+    "Rust",
+    "Go",
+    "PowerShell",
+    "Crossplane",
+    "CloudFormation",
+    "Pulumi",
+    "CDK",
+    "Skopeo",
+    "Istio",
+    "Podman",
+    "GitLab CI",
+    "Azure DevOps",
+    "Prometheus",
+    "Datadog",
+    "Azure",
+    "AWS",
+    "Linode",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Kale",
+    "Seldon",
+    "TensorFlow Serving",
+    "Platform Engineering",
+    "Zero Trust",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Incident Management"
   ],
   "projects": [],
-  "certifications": [
-    {
-      "name": "Certified Medical Assistant (CMA)",
-      "issuer": "AAMA",
-      "date": "2025"
-    }
-  ]
+  "certifications": []
 }

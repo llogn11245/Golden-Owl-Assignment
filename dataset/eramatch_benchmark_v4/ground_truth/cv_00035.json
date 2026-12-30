@@ -1,0 +1,89 @@
+{
+  "name": "Laura Sampson",
+  "email": "laura.sampson@gmail.com",
+  "phone": "001-949-702-7874x29671",
+  "location": "Cookville, India",
+  "education": [
+    {
+      "university": "NYU Stern School of Business",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": "2.85"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Vercel",
+      "job_title": "Backend Developer",
+      "start_date": "2026-01",
+      "end_date": "Present"
+    },
+    {
+      "company": "CodeReview.io",
+      "job_title": "Software Engineer",
+      "start_date": "2021-05",
+      "end_date": "2025-11"
+    }
+  ],
+  "skills": [
+    "C#",
+    "Go",
+    "Rust",
+    "Ruby",
+    "Python",
+    "NestJS",
+    "Django",
+    "FastAPI",
+    "Gin",
+    "MySQL",
+    "SQLite",
+    "DynamoDB",
+    "MongoDB",
+    "Redis",
+    "Git",
+    "Docker",
+    "Jenkins",
+    "Kubernetes",
+    "Nginx",
+    "DigitalOcean",
+    "Azure",
+    "GCP",
+    "Render",
+    "Heroku",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Replicate",
+    "Claude API",
+    "Anthropic",
+    "REST API Design",
+    "LLM Integration"
+  ],
+  "projects": [
+    {
+      "name": "Database Proxy",
+      "description": "Designed gRPC Services leveraging Python microservices architecture with Git for caching"
+    },
+    {
+      "name": "Notification Service",
+      "description": "Developed Event Streaming Service using Django, reducing processing time by 60% through algorithmic improvements"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "date": "2025"
+    },
+    {
+      "name": "Basic Life Support (BLS)",
+      "issuer": "American Heart Association",
+      "date": "2020"
+    },
+    {
+      "name": "Certified Medical Assistant (CMA)",
+      "issuer": "AAMA",
+      "date": "2023"
+    }
+  ]
+}

@@ -1,78 +1,67 @@
 {
-  "name": "Adam Ballard",
-  "email": "adam.ballard@outlook.com",
-  "phone": "882-917-5946x4743",
-  "location": "East Patrickstad, Singapore",
+  "name": "Shelia Wallace",
+  "email": "shelia.wallace@outlook.com",
+  "phone": "001-840-405-0455x623",
+  "location": "East Christian, Australia",
   "education": [
     {
-      "university": "Wharton School, University of Pennsylvania",
-      "degree": "M.Acc.",
-      "field_of_study": "Accounting",
-      "graduation_date": "2014",
-      "gpa": "3.98"
-    },
-    {
-      "university": "Columbia Business School",
-      "degree": "B.Sc.",
-      "field_of_study": "Finance",
-      "graduation_date": "2014",
-      "gpa": "3.37"
+      "university": "MIT",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.99"
     }
   ],
   "experience": [
     {
-      "company": "TechFlow AI",
-      "job_title": "Investment Analyst",
-      "start_date": "2023-02",
+      "company": "DeployFast",
+      "job_title": "Mobile Developer",
+      "start_date": "2023-07",
       "end_date": "Present"
     },
     {
-      "company": "Cloudflare",
-      "job_title": "FP&A Analyst",
-      "start_date": "2018-09",
-      "end_date": "2022-09"
-    },
-    {
       "company": "CodeReview.io",
-      "job_title": "FP&A Analyst",
-      "start_date": "2014-05",
-      "end_date": "2018-03"
+      "job_title": "React Native Developer",
+      "start_date": "2021-06",
+      "end_date": "2023-02"
     }
   ],
   "skills": [
-    "SAP FI/CO",
-    "Budgeting & Forecasting",
-    "Alteryx",
-    "Anaplan",
-    "FactSet",
-    "SAP",
-    "Tableau",
-    "SQL Server",
-    "PostgreSQL",
-    "Azure",
-    "GCP",
-    "AWS",
-    "Risk Management",
-    "Scenario Planning",
-    "Audit Preparation",
-    "Cost Accounting",
-    "IFRS",
-    "M&A Analysis",
-    "Internal Controls",
-    "KPI Reporting",
-    "Financial Statements Analysis"
+    "TypeScript",
+    "Swift",
+    "Java",
+    "Kotlin",
+    "C++",
+    "Flutter",
+    "React Native",
+    "UIKit",
+    "CocoaPods",
+    "TestFlight",
+    "Android Studio",
+    "Core Data",
+    "Realm",
+    "SQLite",
+    "Hive",
+    "Firebase Firestore",
+    "RevenueCat",
+    "Supabase",
+    "Offline-First",
+    "CI/CD for Mobile",
+    "App Store Optimization"
   ],
   "projects": [
     {
-      "name": "Risk Register",
-      "description": "Created Close Process Automation leveraging Audit Preparation for core functionality and SAP FI/CO for optimization"
+      "name": "iOS Application",
+      "description": "Developed Push Notification Service using UIKit, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "Offline Sync",
+      "description": "Implemented In-app Purchase System using Java, achieving 99.9% uptime and handling 50k+ requests daily"
+    },
+    {
+      "name": "Cross-platform SDK",
+      "description": "Implemented Mobile Backend API using Java, achieving 99.9% uptime and handling 50k+ requests daily"
     }
   ],
-  "certifications": [
-    {
-      "name": "FP&A Certified Corporate Financial Planning & Analysis Professional",
-      "issuer": "AFP",
-      "date": "2023"
-    }
-  ]
+  "certifications": []
 }

@@ -1,97 +1,73 @@
 {
-  "name": "Nathan Malone",
-  "email": "nathan.malone@outlook.com",
-  "phone": "+1-309-313-4316",
-  "location": "Jacksonport, Singapore",
+  "name": "Breanna Jones",
+  "email": "breanna.jones@yahoo.com",
+  "phone": "001-965-784-0449x97278",
+  "location": "Andreaside, Singapore",
   "education": [
     {
-      "university": "Columbia University",
-      "degree": "B.Eng.",
-      "field_of_study": "Data Science",
-      "graduation_date": "2016",
-      "gpa": "3.42"
-    },
-    {
-      "university": "Tsinghua University",
-      "degree": "M.Eng.",
-      "field_of_study": "Information Technology",
-      "graduation_date": "2013",
+      "university": "NYU Stern School of Business",
+      "degree": "M.Acc.",
+      "field_of_study": "Accounting",
+      "graduation_date": "2019",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "DeployFast",
-      "job_title": "AppSec Engineer",
-      "start_date": "2025-06",
+      "company": "Anthropic",
+      "job_title": "Financial Analyst",
+      "start_date": "2023-06",
       "end_date": "Present"
     },
     {
-      "company": "Netflix",
-      "job_title": "AppSec Engineer",
-      "start_date": "2021-11",
-      "end_date": "2025-05"
-    },
-    {
-      "company": "Vercel",
-      "job_title": "Penetration Tester",
-      "start_date": "2019-08",
-      "end_date": "2021-07"
-    },
-    {
-      "company": "ScaleGrid",
-      "job_title": "Security Architect",
-      "start_date": "2017-06",
-      "end_date": "2019-08"
+      "company": "Palantir",
+      "job_title": "Financial Analyst",
+      "start_date": "2018-12",
+      "end_date": "2023-05"
     }
   ],
   "skills": [
-    "Bash",
-    "Rust",
-    "OWASP ZAP",
-    "Sigma",
-    "Wireshark",
-    "Splunk",
-    "Hashicorp Vault",
+    "SQL",
+    "Bloomberg Terminal",
+    "DCF Valuation",
+    "Budgeting & Forecasting",
+    "Excel",
+    "Financial Modeling",
+    "QuickBooks",
+    "SAP",
+    "BigQuery",
+    "SQL Server",
+    "Snowflake",
     "PostgreSQL",
-    "Elasticsearch",
-    "MongoDB",
-    "Redis",
-    "AWS Security Hub",
-    "Azure Sentinel",
-    "GCP Security Command Center",
-    "OWASP Top 10",
-    "Zero Trust Architecture"
+    "AWS",
+    "GCP",
+    "Azure",
+    "Risk Management",
+    "IFRS",
+    "Corporate Governance",
+    "Audit Preparation",
+    "GAAP",
+    "Financial Statements Analysis",
+    "M&A Analysis",
+    "Regulatory Compliance",
+    "Three-Statement Modeling"
   ],
-  "projects": [
-    {
-      "name": "Security Audit System",
-      "description": "Built Security Awareness Training using Bash and Splunk, enabling automated processing and improving efficiency by 40%"
-    },
-    {
-      "name": "Encryption Utility",
-      "description": "Designed Incident Response Platform leveraging Sigma microservices architecture with Splunk for caching"
-    },
-    {
-      "name": "Incident Response Platform",
-      "description": "Built Security Audit System with Wireshark and Bash, serving 10,000+ daily active users"
-    }
-  ],
+  "projects": [],
   "certifications": [
     {
-      "name": "Scrum Master (CSM)",
-      "issuer": "Scrum Alliance",
-      "date": "2025"
-    },
-    {
-      "name": "Six Sigma Green Belt",
-      "issuer": "ASQ",
-      "date": "2021"
-    },
-    {
-      "name": "OSCP",
-      "issuer": "Offensive Security",
+      "name": "Financial Risk Manager (FRM)",
+      "issuer": "GARP",
       "date": "2020"
+    },
+    {
+      "name": "Bloomberg Market Concepts (BMC)",
+      "issuer": "Bloomberg",
+      "date": "2022"
+    },
+    {
+      "name": "CPA (Certified Public Accountant)",
+      "issuer": "AICPA",
+      "date": "2026"
     }
   ]
 }

@@ -1,92 +1,75 @@
 {
-  "name": "Daniel Washington",
-  "email": "daniel.washington@yahoo.com",
-  "phone": "001-498-694-1343x5240",
-  "location": "North Angelaberg, Canada",
+  "name": "Debra Morton",
+  "email": "debra.morton@gmail.com",
+  "phone": "+1-677-969-4531",
+  "location": "Port Steven, UAE",
   "education": [
     {
-      "university": "Imperial College London",
-      "degree": "B.Sc.",
-      "field_of_study": "Finance",
-      "graduation_date": "2017",
+      "university": "University of Toronto",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2021",
       "gpa": null
     },
     {
-      "university": "University of Chicago Booth School of Business",
-      "degree": "B.B.A.",
-      "field_of_study": "Accounting",
-      "graduation_date": "2015",
-      "gpa": null
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": "3.21"
     }
   ],
   "experience": [
     {
-      "company": "Figma",
-      "job_title": "Corporate Finance Associate",
-      "start_date": "2024-10",
+      "company": "Vercel",
+      "job_title": "API Developer",
+      "start_date": "2023-03",
       "end_date": "Present"
-    },
-    {
-      "company": "Block",
-      "job_title": "FP&A Analyst",
-      "start_date": "2021-10",
-      "end_date": "2024-06"
-    },
-    {
-      "company": "Datadog",
-      "job_title": "Financial Controller",
-      "start_date": "2019-01",
-      "end_date": "2021-04"
     }
   ],
   "skills": [
-    "R",
-    "Bloomberg Terminal",
-    "SAP FI/CO",
-    "Oracle NetSuite",
-    "SAP",
-    "QuickBooks",
-    "Anaplan",
-    "SQL Server",
-    "BigQuery",
-    "Snowflake",
-    "PostgreSQL",
-    "AWS",
-    "Azure",
-    "Scenario Planning",
-    "Variance Analysis",
-    "IFRS",
-    "Cost Accounting",
-    "Corporate Governance",
-    "Internal Controls",
-    "M&A Analysis",
-    "Regulatory Compliance"
+    "Ruby",
+    "C#",
+    "Rust",
+    "Java",
+    "Kotlin",
+    "LangChain",
+    "LlamaIndex",
+    "MySQL",
+    "Neon",
+    "PlanetScale",
+    "Elasticsearch",
+    "Cassandra",
+    "RabbitMQ",
+    "Kubernetes",
+    "Fly.io",
+    "GCP",
+    "Render",
+    "Vercel",
+    "Azure OpenAI",
+    "Google Gemini",
+    "Replicate",
+    "OpenAI API",
+    "AWS Bedrock",
+    "CI/CD",
+    "Agile",
+    "RAG Architecture"
   ],
   "projects": [
     {
-      "name": "Annual Budget Model",
-      "description": "Built Cost Reduction Program with Variance Analysis and M&A Analysis, serving 10,000+ daily active users"
+      "name": "Message Queue System",
+      "description": "Created User Management API leveraging C# for core functionality and RabbitMQ for optimization"
     },
     {
-      "name": "Financial Reporting Dashboard",
-      "description": "Created Cost Reduction Program leveraging Anaplan for core functionality and Corporate Governance for optimization"
+      "name": "API Gateway",
+      "description": "Created Payment Processing System leveraging LlamaIndex for core functionality and Kubernetes for optimization"
     }
   ],
   "certifications": [
     {
-      "name": "FP&A Certified Corporate Financial Planning & Analysis Professional",
-      "issuer": "AFP",
-      "date": "2025"
-    },
-    {
-      "name": "Bloomberg Market Concepts (BMC)",
-      "issuer": "Bloomberg",
-      "date": "2026"
-    },
-    {
-      "name": "CPA (Certified Public Accountant)",
-      "issuer": "AICPA",
-      "date": "2022"
+      "name": "Certified Compliance & Ethics Professional (CCEP)",
+      "issuer": "SCCE",
+      "date": "2024"
     }
   ]
 }

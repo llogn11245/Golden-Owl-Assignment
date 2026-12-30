@@ -1,88 +1,74 @@
 {
-  "name": "Alicia Hubbard",
-  "email": "alicia.hubbard@gmail.com",
-  "phone": "390-927-8742x967",
-  "location": "Rickymouth, UK",
+  "name": "Angela Wright",
+  "email": "angela.wright@gmail.com",
+  "phone": "+1-969-699-3867",
+  "location": "Torreston, India",
   "education": [
     {
-      "university": "McGill University",
-      "degree": "B.Eng.",
-      "field_of_study": "Information Technology",
-      "graduation_date": "2020",
-      "gpa": null
-    },
-    {
-      "university": "University of Southern California",
-      "degree": "Ph.D.",
-      "field_of_study": "Artificial Intelligence",
-      "graduation_date": "2020",
-      "gpa": null
+      "university": "Northwestern University",
+      "degree": "B.A.",
+      "field_of_study": "Marketing",
+      "graduation_date": "2017",
+      "gpa": "3.07"
     }
   ],
   "experience": [
     {
-      "company": "Tesla",
-      "job_title": "Platform Engineer",
-      "start_date": "2023-10",
+      "company": "Spotify",
+      "job_title": "Content Marketing Manager",
+      "start_date": "2024-04",
       "end_date": "Present"
     },
     {
-      "company": "AgentForge",
-      "job_title": "Release Engineer",
-      "start_date": "2023-03",
-      "end_date": "2023-09"
+      "company": "Google",
+      "job_title": "SEO Specialist",
+      "start_date": "2021-07",
+      "end_date": "2024-02"
+    },
+    {
+      "company": "Airbnb",
+      "job_title": "Growth Marketer",
+      "start_date": "2018-12",
+      "end_date": "2021-04"
+    },
+    {
+      "company": "Palantir",
+      "job_title": "Marketing Manager",
+      "start_date": "2018-04",
+      "end_date": "2018-11"
     }
   ],
   "skills": [
-    "YAML",
-    "HCL",
-    "Go",
-    "Bash",
-    "Rust",
-    "Ansible",
-    "Pulumi",
-    "Linkerd",
-    "Podman",
-    "Skopeo",
-    "Kubernetes",
-    "Docker",
-    "Argo Workflows",
-    "Jenkins",
-    "VictoriaMetrics",
-    "Opsgenie",
-    "Azure",
-    "DigitalOcean",
-    "Kubeflow",
-    "Kale",
-    "TensorFlow Serving",
-    "MLflow",
-    "MLOps",
-    "Platform Engineering"
+    "R",
+    "SQL",
+    "HubSpot",
+    "Google Ads",
+    "Klaviyo",
+    "Meta Ads Manager",
+    "Mailchimp",
+    "Hootsuite",
+    "Moz",
+    "Mixpanel",
+    "Google Search Console",
+    "Ahrefs",
+    "BigQuery",
+    "Snowflake",
+    "PostgreSQL",
+    "AWS",
+    "Adobe Experience Cloud",
+    "Email Marketing",
+    "A/B Testing",
+    "SEM",
+    "Copywriting",
+    "Campaign Budgeting",
+    "Market Research"
   ],
-  "projects": [
-    {
-      "name": "Disaster Recovery System",
-      "description": "Designed Secrets Management leveraging Rust microservices architecture with Bash for caching"
-    },
-    {
-      "name": "CI/CD Pipeline",
-      "description": "Built Auto-scaling Solution using Rust and HCL, enabling automated processing and improving efficiency by 40%"
-    },
-    {
-      "name": "Observability Dashboard",
-      "description": "Implemented Auto-scaling Solution using Go, achieving 99.9% uptime and handling 50k+ requests daily"
-    }
-  ],
+  "projects": [],
   "certifications": [
     {
-      "name": "Certified Compliance & Ethics Professional (CCEP)",
-      "issuer": "SCCE",
-      "date": "2024"
-    },
-    {
-      "name": "Bar Admission",
-      "issuer": "State Bar Association",
-      "date": "2024"
+      "name": "Meta Certified Digital Marketing Associate",
+      "issuer": "Meta",
+      "date": "2026"
     }
   ]
 }

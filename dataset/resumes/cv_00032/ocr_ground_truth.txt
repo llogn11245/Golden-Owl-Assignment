@@ -1,131 +1,119 @@
-Alicia Hubbard
+Angela Wright
 
 Profile
 
-DevOps / SRE / MLOps
+Marketing / Growth
 
 CONTACT
 
-alicia.hubbard@gmail.com
-390-927-8742x967
-Rickymouth, UK
-https://linkedin.com/in/alicia-hubbard
-https://github.com/aliciahubbard
+angela.wright@gmail.com
++1-969-699-3867
+Torreston, India
+https://linkedin.com/in/angela-wright
+https://github.com/angelawright
 
 SKILLS
 
-YAML
+R
 
-HCL
+SQL
 
-Go
+HubSpot
 
-Bash
+Google Ads
 
-Rust
+Klaviyo Meta Ads Manager
 
-Ansible
+Mailchimp
 
-Pulumi
+Hootsuite Moz
 
-Linkerd
+Mixpanel
 
-Podman
+Google Search Console
 
-Skopeo
+Ahrefs
 
-Kubernetes
+BigQuery
 
-Docker
+Snowflake
 
-Argo Workflows
+PostgreSQL
 
-Jenkins
+AWS
 
-VictoriaMetrics
+Adobe Experience Cloud
 
-Opsgenie
+Email Marketing
 
-Azure
+A/B Testing
 
-DigitalOcean
+SEM
 
-Kubeflow
+Copywriting
 
-Kale
+Campaign Budgeting
 
-TensorFlow Serving MLflow
-
-MLOps
-
-Platform Engineering
+Market Research
 
 CERTIFICATIONS
 
-Certified Compliance & Ethics
-Professional (CCEP)
-SCCE, 2024
-Bar Admission
-State Bar Association, 2024
+Meta Certified Digital Marketing
+Associate
+Meta, 2026
 
 ADDITIONAL
 
-3D printing
-References available upon request
-Volunteer coding instructor at Garcia,
-Martin and Jenkins Youth Program, 2024-
-Present
+Content creation
 
-Experienced software engineer with expertise in YAML, HCL, and Go.
-Proven ability to lead technical initiatives and mentor junior team
-members.
+Senior marketing and growth leader with 8+ years driving strategy and
+team performance across R, SQL, HubSpot.
 
 Experience
 
-Platform Engineer
-Tesla
-Established GitOps workflows using GitOps, improving deployment
-frequency by 15%
-Implemented container orchestration using GitOps, managing 50000+
-containers
+Content Marketing Manager
+Spotify
+Delivered content strategy for SEO programs, increasing organic traffic
+by 16%
+Managed A/B tests across landing pages and email, improving open rate
+by 33%
 
-2023-10 — Present
+2024-04 — Present
 
-Release Engineer
-AgentForge
-Optimized cloud infrastructure using CDK, reducing costs by 59%
-Optimized cloud infrastructure using Zero Trust, reducing costs by 48%
-Created monitoring and alerting system using GitOps, reducing MTTR by
-41%
-Created self-service provisioning portal using GitOps, serving 100+
-engineers
+SEO Specialist
+Google
+Built social media programs across organic and paid social, driving 109
+qualified leads
+Improved content strategy for email programs, increasing organic traffic
+by 14%
 
-2023-03 — 2023-09
+2021-07 — 2024-02
+
+Growth Marketer
+Airbnb
+Managed A/B tests across landing pages and email, improving click-
+through rate by 16%
+Delivered creative briefs and asset pipeline for email programs,
+shortening launch cycle by 40%
+Delivered SEO programs at Airbnb, lifting click-through rate by 35%
+using HubSpot
+
+2018-12 — 2021-04
+
+Marketing Manager
+Palantir
+Improved SEO programs using HubSpot, improving campaign ROI by
+24%
+Led content strategy for brand launches, increasing organic traffic by
+38%
+
+2018-04 — 2018-11
 
 Education
 
-B.Eng. in Information Technology
-McGill University
+B.A. in Marketing
+Northwestern University
 
-Ph.D. in Artificial Intelligence
-University of Southern California
-
-Projects
-
-2020
-
-2020
-
-Disaster Recovery System
-Designed Secrets Management leveraging Rust microservices
-architecture with Bash for caching
-
-CI/CD Pipeline
-Built Auto-scaling Solution using Rust and HCL, enabling automated
-processing and improving efficiency by 40%
-
-Observability Dashboard
-Implemented Auto-scaling Solution using Go, achieving 99.9% uptime
-and handling 50k+ requests daily
+2017 · GPA 3.07
 
 

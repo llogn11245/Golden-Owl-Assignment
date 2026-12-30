@@ -1,81 +1,68 @@
 {
-  "name": "Vincent King",
-  "email": "vincent.king@gmail.com",
-  "phone": "511.367.1902x2941",
-  "location": "Obrienbury, UK",
+  "name": "Jamie Johnson",
+  "email": "jamie.johnson@yahoo.com",
+  "phone": "327-535-4549x48083",
+  "location": "Freemanbury, Brazil",
   "education": [
     {
       "university": "Georgia Tech",
-      "degree": "B.Sc.",
-      "field_of_study": "Computer Science",
-      "graduation_date": "2020",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
       "gpa": null
     },
     {
-      "university": "University of Southern California",
+      "university": "IIT Bombay",
       "degree": "Ph.D.",
-      "field_of_study": "Artificial Intelligence",
-      "graduation_date": "2017",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Airbnb",
-      "job_title": "UX Designer",
-      "start_date": "2025-02",
+      "company": "Snowflake",
+      "job_title": "UI Engineer",
+      "start_date": "2022-12",
       "end_date": "Present"
     },
     {
-      "company": "TechFlow AI",
-      "job_title": "Visual Designer",
-      "start_date": "2024-05",
-      "end_date": "2025-01"
+      "company": "Supabase",
+      "job_title": "React Developer",
+      "start_date": "2019-03",
+      "end_date": "2022-09"
     },
     {
-      "company": "CloudNova",
-      "job_title": "UI Designer",
-      "start_date": "2021-08",
-      "end_date": "2024-03"
+      "company": "Palantir",
+      "job_title": "Full-Stack Developer",
+      "start_date": "2016-07",
+      "end_date": "2019-01"
     }
   ],
   "skills": [
     "CSS",
-    "JavaScript",
+    "HTML",
     "Python",
-    "InVision",
-    "Sketch",
-    "Framer",
-    "Adobe XD",
+    "JavaScript",
+    "Svelte",
+    "React",
+    "Playwright",
+    "Cypress",
+    "Webpack",
     "Figma",
-    "Maze",
-    "Storybook",
+    "Prettier",
+    "PostgreSQL",
     "Firebase",
-    "Cloudflare",
-    "Netlify",
+    "Supabase",
+    "Render",
+    "Cloudflare Pages",
     "Vercel",
-    "Design Systems",
-    "User Research"
+    "Responsive Design",
+    "Accessibility (WCAG)",
+    "Agile",
+    "Component-Driven Development",
+    "Progressive Web Apps"
   ],
-  "projects": [
-    {
-      "name": "Motion Design",
-      "description": "Built Brand Identity using InVision and Figma, enabling automated processing and improving efficiency by 40%"
-    },
-    {
-      "name": "Accessibility Guidelines",
-      "description": "Implemented Icon Library using Figma, achieving 99.9% uptime and handling 50k+ requests daily"
-    },
-    {
-      "name": "Design Tokens",
-      "description": "Built Design System with Sketch and Figma, serving 10,000+ daily active users"
-    }
-  ],
-  "certifications": [
-    {
-      "name": "Azure Solutions Architect Expert",
-      "issuer": "Microsoft",
-      "date": "2021"
-    }
-  ]
+  "projects": [],
+  "certifications": []
 }

@@ -1,70 +1,82 @@
 {
-  "name": "Lisa Gillespie",
-  "email": "lisa.gillespie@yahoo.com",
-  "phone": "001-877-769-4531x47379",
-  "location": "South Melissaburgh, Brazil",
+  "name": "Kristy Robinson",
+  "email": "kristy.robinson@gmail.com",
+  "phone": "001-645-829-9124x190",
+  "location": "Davidborough, Germany",
   "education": [
     {
-      "university": "UC Berkeley",
-      "degree": "B.Eng.",
-      "field_of_study": "Software Engineering",
-      "graduation_date": "2019",
+      "university": "NYU Stern School of Business",
+      "degree": "B.A.",
+      "field_of_study": "Marketing",
+      "graduation_date": "2011",
       "gpa": null
+    },
+    {
+      "university": "Erasmus University Rotterdam",
+      "degree": "M.Sc.",
+      "field_of_study": "Integrated Marketing Communications",
+      "graduation_date": "2012",
+      "gpa": "3.59"
     }
   ],
   "experience": [
     {
-      "company": "Datadog",
-      "job_title": "Product Manager",
-      "start_date": "2023-09",
+      "company": "Salesforce",
+      "job_title": "Growth Marketer",
+      "start_date": "2025-11",
       "end_date": "Present"
     },
     {
-      "company": "Salesforce",
-      "job_title": "Product Owner",
-      "start_date": "2022-06",
-      "end_date": "2023-03"
+      "company": "TechFlow AI",
+      "job_title": "Growth Marketer",
+      "start_date": "2022-03",
+      "end_date": "2025-08"
     },
     {
-      "company": "HashiCorp",
-      "job_title": "VP of Product",
-      "start_date": "2021-05",
-      "end_date": "2022-01"
+      "company": "CodeReview.io",
+      "job_title": "Social Media Manager",
+      "start_date": "2017-08",
+      "end_date": "2021-11"
+    },
+    {
+      "company": "Microsoft",
+      "job_title": "Marketing Manager",
+      "start_date": "2013-08",
+      "end_date": "2017-05"
     }
   ],
   "skills": [
-    "R",
-    "JavaScript",
-    "SQL",
-    "Python",
-    "Confluence",
-    "Productboard",
-    "Aha!",
-    "Notion",
-    "Zoom",
-    "Miro",
+    "CSS",
+    "Google Ads",
+    "Mailchimp",
+    "Klaviyo",
+    "Braze",
+    "HubSpot",
     "Mixpanel",
-    "Hotjar",
-    "Figma",
-    "MySQL",
-    "PostgreSQL",
+    "Adobe Analytics",
+    "Ahrefs",
+    "Google Analytics 4",
     "BigQuery",
+    "PostgreSQL",
     "Snowflake",
-    "Azure",
     "AWS",
-    "GCP",
-    "Roadmap Planning",
-    "Agile",
-    "Kanban",
-    "User Research",
-    "Scrum"
+    "Adobe Experience Cloud",
+    "Conversion Rate Optimization",
+    "SEO",
+    "Content Strategy",
+    "Campaign Management",
+    "Copywriting",
+    "Media Buying",
+    "Brand Positioning",
+    "Market Research",
+    "Campaign Budgeting"
   ],
   "projects": [],
   "certifications": [
     {
-      "name": "Azure Solutions Architect Expert",
-      "issuer": "Microsoft",
-      "date": "2024"
+      "name": "Google Analytics Certification",
+      "issuer": "Google",
+      "date": "2026"
     }
   ]
 }

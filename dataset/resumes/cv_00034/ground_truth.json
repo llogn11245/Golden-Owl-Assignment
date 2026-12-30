@@ -1,74 +1,73 @@
 {
-  "name": "Mr. Mark Lloyd",
-  "email": "mr..mark.lloyd@yahoo.com",
-  "phone": "001-424-980-8613x171",
-  "location": "Williamview, UK",
+  "name": "Scott Jones",
+  "email": "scott.jones@jones.dev",
+  "phone": "649.436.1832",
+  "location": "North Gabrielport, Germany",
   "education": [
     {
-      "university": "UIUC",
-      "degree": "M.Sc.",
-      "field_of_study": "Artificial Intelligence",
-      "graduation_date": "2016",
-      "gpa": "3.85"
-    },
-    {
-      "university": "NYU Stern School of Business",
-      "degree": "M.Tech.",
-      "field_of_study": "Electrical Engineering",
-      "graduation_date": "2013",
+      "university": "Imperial College London",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Supabase",
-      "job_title": "UX Designer",
-      "start_date": "2024-06",
+      "company": "ResumeAI",
+      "job_title": "LLM Engineer",
+      "start_date": "2023-11",
       "end_date": "Present"
     },
     {
-      "company": "Spotify",
-      "job_title": "UX Designer",
-      "start_date": "2021-06",
-      "end_date": "2024-05"
-    },
-    {
-      "company": "Airbnb",
-      "job_title": "UX Designer",
-      "start_date": "2020-01",
-      "end_date": "2021-06"
-    },
-    {
-      "company": "Netflix",
-      "job_title": "UX Designer",
-      "start_date": "2016-06",
-      "end_date": "2019-08"
+      "company": "Cloudflare",
+      "job_title": "LLM Engineer",
+      "start_date": "2021-05",
+      "end_date": "2023-07"
     }
   ],
   "skills": [
-    "CSS",
-    "HTML",
-    "JavaScript",
-    "Principle",
-    "Figma",
-    "InVision",
-    "Adobe XD",
-    "Miro",
-    "Firebase",
-    "Netlify",
-    "Vercel",
-    "Cloudflare",
-    "Information Architecture",
-    "Accessibility (WCAG)",
-    "Design Systems",
-    "Usability Testing",
-    "Design Thinking"
+    "R",
+    "MATLAB",
+    "Scala",
+    "SQL",
+    "Hugging Face",
+    "TensorFlow",
+    "OpenAI API",
+    "LlamaIndex",
+    "Airflow",
+    "Neptune",
+    "Kubeflow",
+    "BigQuery",
+    "Weaviate",
+    "Qdrant",
+    "AWS SageMaker",
+    "Databricks",
+    "GCP Vertex AI",
+    "Feature Engineering",
+    "NLP",
+    "Statistical Modeling",
+    "RAG"
   ],
-  "projects": [],
+  "projects": [
+    {
+      "name": "NLP Text Analyzer",
+      "description": "Implemented A/B Testing Framework using R, achieving 99.9% uptime and handling 50k+ requests daily"
+    },
+    {
+      "name": "Data Quality Monitor",
+      "description": "Designed Anomaly Detection System leveraging SQL microservices architecture with Scala for caching"
+    }
+  ],
   "certifications": [
     {
-      "name": "CPA (Certified Public Accountant)",
-      "issuer": "AICPA",
+      "name": "CFA Charter",
+      "issuer": "CFA Institute",
+      "date": "2023"
+    },
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
       "date": "2024"
     }
   ]

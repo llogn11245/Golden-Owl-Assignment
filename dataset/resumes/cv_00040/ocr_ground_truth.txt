@@ -1,123 +1,112 @@
-Adam Ballard
-
-Finance / Accounting
-
-CONTACT
-
-adam.ballard@outlook.com
-882-917-5946x4743
-East Patrickstad, Singapore
-https://linkedin.com/in/adam-ballard
-https://github.com/adamballard
-
-SKILLS
-
-SAP FI/CO
-
-Budgeting & Forecasting
-
-Alteryx
-
-Anaplan
-
-FactSet
-
-SAP
-
-Tableau
-
-SQL Server
-
-PostgreSQL
-
-Azure
-
-GCP
-
-AWS
-
-Risk Management
-
-Scenario Planning
-
-Audit Preparation
-
-Cost Accounting
-
-IFRS M&A Analysis
-
-Internal Controls
-
-KPI Reporting
-
-Financial Statements Analysis
-
-CERTIFICATIONS
-
-FP&A Certified Corporate Financial
-Planning & Analysis Professional
-AFP, 2023
-
-ADDITIONAL
-
-Hackathon 1st Place — IEEE 2021
-Reading financial news
+Shelia Wallace
 
 Profile
 
-Accomplished corporate finance leader with 12+ years of experience
-leading financial analysis initiatives and developing high-performing
-teams.
+Mobile Development
+
+CONTACT
+
+shelia.wallace@outlook.com
+001-840-405-0455x623
+East Christian, Australia
+https://linkedin.com/in/shelia-wallace
+https://github.com/sheliawallace
+
+SKILLS
+
+TypeScript
+
+Swift
+
+Java
+
+Kotlin
+
+C++ Flutter
+
+React Native
+
+UIKit
+
+CocoaPods
+
+TestFlight
+
+Android Studio
+
+Core Data
+
+Realm
+
+SQLite
+
+Hive
+
+Firebase Firestore
+
+RevenueCat
+
+Supabase
+
+Offline-First
+
+CI/CD for Mobile
+
+App Store Optimization
+
+ADDITIONAL
+
+Volunteer coding instructor at Harvey-
+Allen Youth Program, 2024-Present
+Drone building
+
+Senior mobile development engineer with 5 years of experience
+architecting and delivering enterprise solutions. Expert in TypeScript,
+Swift, Java with demonstrated leadership in cross-functional teams.
 
 Experience
 
-Investment Analyst
-TechFlow AI
-Designed cost-reduction program across budget cycles, saving 97K
-annually
-Managed budgeting and forecasting process, improving forecast
-accuracy by 29%
+2023-07 — Present
 
-2023-02 — Present
+Mobile Developer
+DeployFast
+Developed mobile application using CI/CD for Mobile, achieving 10000+
+downloads
+Implemented push notification system using CI/CD for Mobile, increasing
+user engagement by 29%
+Built offline-first architecture using TypeScript, improving app
+responsiveness by 38%
+Developed mobile application using AWS Amplify, achieving 100000+
+downloads
 
-FP&A Analyst
-Cloudflare
-Designed KPI dashboards for FP&A reporting, tracking 14 financial
-metrics in SAP
-Designed three-statement models and board reporting for cost-reduction
-programs using Alteryx
-Improved monthly close and variance analysis in Excel, surfacing 362K in
-cost savings
-
-2018-09 — 2022-09
-
-FP&A Analyst
+React Native Developer
 CodeReview.io
-Built budgeting and forecasting process, improving forecast accuracy by
-25%
-Owned cost-reduction program across financial reporting, saving 305K
-annually
-Designed scenario models in AWS, supporting pricing and investment
-decisions
+Built AR/VR features using TestFlight, increasing user retention by 43%
+Built AR/VR features using App Center, increasing user retention by 58%
+Built AR/VR features using TestFlight, increasing user retention by 40%
+Developed mobile application using KMP, achieving 5000+ downloads
 
-2014-05 — 2018-03
+2021-06 — 2023-02
 
 Education
 
-M.Acc. in Accounting
-Wharton School, University of Pennsylvania
-
-B.Sc. in Finance
-Columbia Business School
+M.Sc. in Mathematics
+MIT
 
 Projects
 
-2014
+2018 · GPA 3.99
 
-2014
+iOS Application
+Developed Push Notification Service using UIKit, reducing processing
+time by 60% through algorithmic improvements
 
-Risk Register
-Created Close Process Automation leveraging Audit Preparation for core
-functionality and SAP FI/CO for optimization
+Offline Sync
+Implemented In-app Purchase System using Java, achieving 99.9%
+uptime and handling 50k+ requests daily
+
+Cross-platform SDK
+Implemented Mobile Backend API using Java, achieving 99.9% uptime
+and handling 50k+ requests daily
 
 

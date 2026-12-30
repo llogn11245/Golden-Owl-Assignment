@@ -1,0 +1,1930 @@
+{
+  "resumes": 50,
+  "resumes_with_missing": 15,
+  "missing_values": 21,
+  "resumes_with_extra": 14,
+  "cause_totals": {
+    "unexplained": 21
+  },
+  "by_template": {
+    "T1_classic": {
+      "resumes": 5,
+      "with_missing": 1,
+      "missing": 1,
+      "by_cause": {
+        "unexplained": 1
+      },
+      "by_field": {
+        "skill.skill": 1
+      }
+    },
+    "T1_modern": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T1_academic": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T1_functional": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T1_executive": {
+      "resumes": 1,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T1_fresher": {
+      "resumes": 1,
+      "with_missing": 1,
+      "missing": 3,
+      "by_cause": {
+        "unexplained": 3
+      },
+      "by_field": {
+        "skill.skill": 3
+      }
+    },
+    "T2_sidebar_left": {
+      "resumes": 5,
+      "with_missing": 3,
+      "missing": 4,
+      "by_cause": {
+        "unexplained": 4
+      },
+      "by_field": {
+        "experience.job_title": 1,
+        "skill.skill": 2,
+        "cert.name": 1
+      }
+    },
+    "T2_sidebar_right": {
+      "resumes": 2,
+      "with_missing": 2,
+      "missing": 2,
+      "by_cause": {
+        "unexplained": 2
+      },
+      "by_field": {
+        "skill.skill": 2
+      }
+    },
+    "T2_two_col": {
+      "resumes": 2,
+      "with_missing": 1,
+      "missing": 2,
+      "by_cause": {
+        "unexplained": 2
+      },
+      "by_field": {
+        "experience.company": 1,
+        "skill.skill": 1
+      }
+    },
+    "T2_sidebar_icons": {
+      "resumes": 4,
+      "with_missing": 2,
+      "missing": 2,
+      "by_cause": {
+        "unexplained": 2
+      },
+      "by_field": {
+        "experience.job_title": 1,
+        "skill.skill": 1
+      }
+    },
+    "T2_sidebar_photo": {
+      "resumes": 1,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T2_sidebar_timeline": {
+      "resumes": 1,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T3_table": {
+      "resumes": 4,
+      "with_missing": 1,
+      "missing": 1,
+      "by_cause": {
+        "unexplained": 1
+      },
+      "by_field": {
+        "skill.skill": 1
+      }
+    },
+    "T3_header_footer": {
+      "resumes": 2,
+      "with_missing": 1,
+      "missing": 1,
+      "by_cause": {
+        "unexplained": 1
+      },
+      "by_field": {
+        "experience.end_date": 1
+      }
+    },
+    "T3_nested_tables": {
+      "resumes": 2,
+      "with_missing": 2,
+      "missing": 4,
+      "by_cause": {
+        "unexplained": 4
+      },
+      "by_field": {
+        "experience.job_title": 2,
+        "project.name": 1,
+        "skill.skill": 1
+      }
+    },
+    "T3_card_layout": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T3_europass": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T5_creative": {
+      "resumes": 2,
+      "with_missing": 1,
+      "missing": 1,
+      "by_cause": {
+        "unexplained": 1
+      },
+      "by_field": {
+        "skill.skill": 1
+      }
+    },
+    "T5_minimal": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T5_infographic": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T5_magazine": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    },
+    "T5_dark": {
+      "resumes": 2,
+      "with_missing": 0,
+      "missing": 0,
+      "by_cause": {},
+      "by_field": {}
+    }
+  },
+  "template_caps": {
+    "T1_classic": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T1_modern": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T1_academic": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T1_functional": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T1_executive": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T1_fresher": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T2_sidebar_left": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T2_sidebar_right": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T2_two_col": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T2_sidebar_icons": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T2_sidebar_photo": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T2_sidebar_timeline": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T3_table": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T3_header_footer": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T3_nested_tables": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T3_card_layout": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T3_europass": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T5_creative": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T5_minimal": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T5_infographic": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T5_magazine": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    },
+    "T5_dark": {
+      "fields": {
+        "name": true,
+        "email": true,
+        "phone": true,
+        "location": true,
+        "edu_university": true,
+        "edu_degree": true,
+        "edu_field": true,
+        "edu_grad": true,
+        "edu_gpa": true,
+        "exp_company": true,
+        "exp_title": true,
+        "exp_start": true,
+        "exp_end": true,
+        "proj_name": true,
+        "cert_name": true,
+        "cert_issuer": true,
+        "cert_date": true
+      },
+      "projects": true,
+      "certifications": true,
+      "gpa": true,
+      "location": true,
+      "phone": true,
+      "email": true,
+      "skills": {
+        "mode": "all",
+        "n": null
+      }
+    }
+  },
+  "vocab_sizes": {
+    "skills": 466,
+    "companies": 46,
+    "universities": 39,
+    "certs": 41
+  },
+  "per_resume": [
+    {
+      "id": "cv_00001",
+      "template": "T1_classic",
+      "tier": "T1",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 1,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 15,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00002",
+      "template": "T1_modern",
+      "tier": "T1",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "skills_in_list_block": [
+          "SQL"
+        ]
+      },
+      "counts": {
+        "experience_gt": 1,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 15,
+        "projects_gt": 1,
+        "certifications_gt": 3
+      }
+    },
+    {
+      "id": "cv_00003",
+      "template": "T1_academic",
+      "tier": "T1",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 18,
+        "projects_gt": 3,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00004",
+      "template": "T1_functional",
+      "tier": "T1",
+      "input_kind": "image",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "skills_in_list_block": [
+          "KPI Reporting"
+        ]
+      },
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 19,
+        "projects_gt": 2,
+        "certifications_gt": 0
+      }
+    },
+    {
+      "id": "cv_00005",
+      "template": "T1_executive",
+      "tier": "T1",
+      "input_kind": "image",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 23,
+        "projects_gt": 2,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00006",
+      "template": "T1_fresher",
+      "tier": "T1",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "Rails",
+          "cause": "unexplained"
+        },
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "PlanetScale",
+          "cause": "unexplained"
+        },
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "CI/CD",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 3
+      },
+      "extra": {
+        "companies_near_dates": [
+          "Vercel"
+        ]
+      },
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 20,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00007",
+      "template": "T1_classic",
+      "tier": "T1",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "LlamaIndex",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 21,
+        "projects_gt": 0,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00008",
+      "template": "T1_modern",
+      "tier": "T1",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "skills_in_list_block": [
+          "Test Planning"
+        ]
+      },
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 22,
+        "projects_gt": 0,
+        "certifications_gt": 3
+      }
+    },
+    {
+      "id": "cv_00009",
+      "template": "T1_academic",
+      "tier": "T1",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "companies_near_dates": [
+          "Google"
+        ]
+      },
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 28,
+        "projects_gt": 1,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00010",
+      "template": "T1_functional",
+      "tier": "T1",
+      "input_kind": "image",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 29,
+        "projects_gt": 2,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00011",
+      "template": "T2_sidebar_left",
+      "tier": "T2",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 22,
+        "projects_gt": 3,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00012",
+      "template": "T2_sidebar_right",
+      "tier": "T2",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "CI/CD Testing",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 1,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 22,
+        "projects_gt": 2,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00013",
+      "template": "T2_two_col",
+      "tier": "T2",
+      "input_kind": "scanned",
+      "missing": [
+        {
+          "kind": "experience",
+          "field": "company",
+          "value": "PipelineIO",
+          "cause": "unexplained"
+        },
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "LlamaIndex",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 2
+      },
+      "extra": {
+        "companies_near_dates": [
+          "Cloudflare"
+        ]
+      },
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 23,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00014",
+      "template": "T2_sidebar_icons",
+      "tier": "T2",
+      "input_kind": "scanned",
+      "missing": [
+        {
+          "kind": "experience",
+          "field": "job_title",
+          "value": "AI Engineer",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {
+        "skills_in_list_block": [
+          "Pandas"
+        ]
+      },
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 22,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00015",
+      "template": "T2_sidebar_photo",
+      "tier": "T2",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 19,
+        "projects_gt": 1,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00016",
+      "template": "T2_sidebar_timeline",
+      "tier": "T2",
+      "input_kind": "image",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "skills_in_list_block": [
+          "AWS"
+        ]
+      },
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 23,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00017",
+      "template": "T2_sidebar_left",
+      "tier": "T2",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "experience",
+          "field": "job_title",
+          "value": "AI Engineer",
+          "cause": "unexplained"
+        },
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "LlamaIndex",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 2
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 27,
+        "projects_gt": 3,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00018",
+      "template": "T2_sidebar_right",
+      "tier": "T2",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "CI/CD for Mobile",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 22,
+        "projects_gt": 0,
+        "certifications_gt": 3
+      }
+    },
+    {
+      "id": "cv_00019",
+      "template": "T2_two_col",
+      "tier": "T2",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 18,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00020",
+      "template": "T2_sidebar_icons",
+      "tier": "T2",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "companies_near_dates": [
+          "Google"
+        ]
+      },
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 13,
+        "projects_gt": 0,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00021",
+      "template": "T3_table",
+      "tier": "T3",
+      "input_kind": "scanned",
+      "missing": [
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "OpenCV",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 21,
+        "projects_gt": 1,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00022",
+      "template": "T3_header_footer",
+      "tier": "T3",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "experience",
+          "field": "end_date",
+          "value": "Present",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 17,
+        "projects_gt": 1,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00023",
+      "template": "T3_nested_tables",
+      "tier": "T3",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "experience",
+          "field": "job_title",
+          "value": "Infrastructure Engineer",
+          "cause": "unexplained"
+        },
+        {
+          "kind": "project",
+          "field": "name",
+          "value": "Disaster Recovery System",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 2
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 0,
+        "skills_gt": 33,
+        "projects_gt": 2,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00024",
+      "template": "T3_card_layout",
+      "tier": "T3",
+      "input_kind": "image",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 22,
+        "projects_gt": 0,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00025",
+      "template": "T3_europass",
+      "tier": "T3",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 21,
+        "projects_gt": 2,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00026",
+      "template": "T3_table",
+      "tier": "T3",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 24,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00027",
+      "template": "T3_header_footer",
+      "tier": "T3",
+      "input_kind": "image",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 16,
+        "projects_gt": 2,
+        "certifications_gt": 0
+      }
+    },
+    {
+      "id": "cv_00028",
+      "template": "T3_nested_tables",
+      "tier": "T3",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "experience",
+          "field": "job_title",
+          "value": "API Developer",
+          "cause": "unexplained"
+        },
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "LlamaIndex",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 2
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 1,
+        "experience_dates_in_doc": 0,
+        "skills_gt": 26,
+        "projects_gt": 2,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00029",
+      "template": "T3_card_layout",
+      "tier": "T3",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "companies_near_dates": [
+          "Figma"
+        ]
+      },
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 22,
+        "projects_gt": 0,
+        "certifications_gt": 0
+      }
+    },
+    {
+      "id": "cv_00030",
+      "template": "T3_europass",
+      "tier": "T3",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 1,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 17,
+        "projects_gt": 3,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00031",
+      "template": "T1_classic",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 18,
+        "projects_gt": 1,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00032",
+      "template": "T2_sidebar_left",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [
+        {
+          "kind": "cert",
+          "field": "name",
+          "value": "Meta Certified Digital Marketing Associate",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 23,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00033",
+      "template": "T3_table",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 27,
+        "projects_gt": 1,
+        "certifications_gt": 0
+      }
+    },
+    {
+      "id": "cv_00034",
+      "template": "T2_sidebar_icons",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "LlamaIndex",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 21,
+        "projects_gt": 2,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00035",
+      "template": "T1_classic",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 31,
+        "projects_gt": 2,
+        "certifications_gt": 3
+      }
+    },
+    {
+      "id": "cv_00036",
+      "template": "T2_sidebar_left",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "companies_near_dates": [
+          "Google"
+        ]
+      },
+      "counts": {
+        "experience_gt": 5,
+        "experience_dates_in_doc": 5,
+        "skills_gt": 20,
+        "projects_gt": 3,
+        "certifications_gt": 3
+      }
+    },
+    {
+      "id": "cv_00037",
+      "template": "T3_table",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 17,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00038",
+      "template": "T2_sidebar_icons",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 24,
+        "projects_gt": 0,
+        "certifications_gt": 3
+      }
+    },
+    {
+      "id": "cv_00039",
+      "template": "T1_classic",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 29,
+        "projects_gt": 3,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00040",
+      "template": "T2_sidebar_left",
+      "tier": "T4",
+      "input_kind": "scanned",
+      "missing": [
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "CI/CD for Mobile",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 21,
+        "projects_gt": 3,
+        "certifications_gt": 0
+      }
+    },
+    {
+      "id": "cv_00041",
+      "template": "T5_creative",
+      "tier": "T5",
+      "input_kind": "image",
+      "missing": [
+        {
+          "kind": "skill",
+          "field": "skill",
+          "value": "LlamaIndex",
+          "cause": "unexplained"
+        }
+      ],
+      "missing_by_cause": {
+        "unexplained": 1
+      },
+      "extra": {
+        "emails_in_doc": [
+          "briana.murray@murray.dey"
+        ]
+      },
+      "counts": {
+        "experience_gt": 1,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 21,
+        "projects_gt": 1,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00042",
+      "template": "T5_minimal",
+      "tier": "T5",
+      "input_kind": "image",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "skills_in_list_block": [
+          "TensorFlow"
+        ]
+      },
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 28,
+        "projects_gt": 0,
+        "certifications_gt": 0
+      }
+    },
+    {
+      "id": "cv_00043",
+      "template": "T5_infographic",
+      "tier": "T5",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 1,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 19,
+        "projects_gt": 3,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00044",
+      "template": "T5_magazine",
+      "tier": "T5",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 21,
+        "projects_gt": 1,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00045",
+      "template": "T5_dark",
+      "tier": "T5",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 4,
+        "experience_dates_in_doc": 4,
+        "skills_gt": 29,
+        "projects_gt": 1,
+        "certifications_gt": 2
+      }
+    },
+    {
+      "id": "cv_00046",
+      "template": "T5_creative",
+      "tier": "T5",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 5,
+        "experience_dates_in_doc": 5,
+        "skills_gt": 25,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00047",
+      "template": "T5_minimal",
+      "tier": "T5",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 1,
+        "experience_dates_in_doc": 1,
+        "skills_gt": 26,
+        "projects_gt": 0,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00048",
+      "template": "T5_infographic",
+      "tier": "T5",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 2,
+        "experience_dates_in_doc": 2,
+        "skills_gt": 22,
+        "projects_gt": 3,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00049",
+      "template": "T5_magazine",
+      "tier": "T5",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {
+        "companies_near_dates": [
+          "OpenAI"
+        ]
+      },
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 20,
+        "projects_gt": 2,
+        "certifications_gt": 1
+      }
+    },
+    {
+      "id": "cv_00050",
+      "template": "T5_dark",
+      "tier": "T5",
+      "input_kind": "text",
+      "missing": [],
+      "missing_by_cause": {},
+      "extra": {},
+      "counts": {
+        "experience_gt": 3,
+        "experience_dates_in_doc": 3,
+        "skills_gt": 22,
+        "projects_gt": 1,
+        "certifications_gt": 1
+      }
+    }
+  ]
+}

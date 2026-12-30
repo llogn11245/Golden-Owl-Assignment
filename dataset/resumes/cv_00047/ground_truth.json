@@ -1,57 +1,65 @@
 {
-  "name": "Nicholas Edwards",
-  "email": "nicholas.edwards@gmail.com",
-  "phone": "245-727-1111x61528",
-  "location": "South Michaelchester, India",
+  "name": "Patrick Fox",
+  "email": "patrick.fox@fox.dev",
+  "phone": "001-617-975-8917x8390",
+  "location": "North Yolandafurt, France",
   "education": [
     {
-      "university": "Duke University School of Medicine",
-      "degree": "M.S.N.",
-      "field_of_study": "Nursing Leadership",
-      "graduation_date": "2019",
-      "gpa": "2.92"
+      "university": "NUS",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2023",
+      "gpa": null
+    },
+    {
+      "university": "Northwestern University",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Figma",
-      "job_title": "Pharmacy Technician",
-      "start_date": "2025-01",
+      "company": "Microsoft",
+      "job_title": "API Developer",
+      "start_date": "2026-06",
       "end_date": "Present"
-    },
-    {
-      "company": "PipelineIO",
-      "job_title": "Healthcare Administrator",
-      "start_date": "2022-08",
-      "end_date": "2025-01"
     }
   ],
   "skills": [
-    "SQL",
-    "R",
-    "Cerner",
-    "HL7 FHIR",
-    "Meditech",
-    "Doximity",
-    "STATISTICA",
-    "REDCap",
-    "Tableau",
-    "SQL Server",
+    "Ruby",
+    "Go",
+    "PHP",
+    "Kotlin",
+    "Node.js",
+    "NestJS",
+    "FastAPI",
+    "Rails",
+    "DynamoDB",
+    "PlanetScale",
     "PostgreSQL",
-    "AWS HealthLake",
-    "Azure Health Data Services",
-    "HIPAA Compliance",
-    "Quality Improvement",
-    "Patient Care",
-    "Vital Signs Monitoring",
-    "Medication Administration",
-    "Medical Terminology"
+    "Neon",
+    "Redis",
+    "Kubernetes",
+    "Git",
+    "Fly.io",
+    "Azure",
+    "Cloudflare",
+    "Railway",
+    "Google Gemini",
+    "Replicate",
+    "Scrum",
+    "REST API Design",
+    "Event-Driven Architecture",
+    "TDD",
+    "LLM Integration"
   ],
   "projects": [],
   "certifications": [
     {
-      "name": "Registered Nurse (RN)",
-      "issuer": "State Board of Nursing",
+      "name": "Databricks Certified Data Engineer",
+      "issuer": "Databricks",
       "date": "2025"
     }
   ]

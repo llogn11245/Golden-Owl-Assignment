@@ -1,72 +1,70 @@
 {
   "name": "Deborah Figueroa",
-  "email": "deborah.figueroa@gmail.com",
+  "email": "deborah.figueroa@yahoo.com",
   "phone": "+1-768-401-1280",
-  "location": "Andersonport, Netherlands",
+  "location": "Andersonport, Germany",
   "education": [
     {
-      "university": "UT Austin",
-      "degree": "M.Sc.",
-      "field_of_study": "Mathematics",
-      "graduation_date": "2016",
+      "university": "Columbia Business School",
+      "degree": "B.B.A.",
+      "field_of_study": "Accounting",
+      "graduation_date": "2021",
+      "gpa": null
+    },
+    {
+      "university": "University of Chicago Booth School of Business",
+      "degree": "M.B.A.",
+      "field_of_study": "Finance",
+      "graduation_date": "2020",
       "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "PipelineIO",
-      "job_title": "NLP Engineer",
-      "start_date": "2024-01",
+      "company": "Netflix",
+      "job_title": "Financial Controller",
+      "start_date": "2025-11",
       "end_date": "Present"
     },
     {
-      "company": "Apple",
-      "job_title": "LLM Engineer",
-      "start_date": "2019-11",
-      "end_date": "2023-09"
-    },
-    {
-      "company": "CloudNova",
-      "job_title": "NLP Engineer",
-      "start_date": "2017-10",
-      "end_date": "2019-05"
-    },
-    {
-      "company": "Supabase",
-      "job_title": "ML Engineer",
-      "start_date": "2016-10",
-      "end_date": "2017-07"
+      "company": "ScaleGrid",
+      "job_title": "Investment Analyst",
+      "start_date": "2021-05",
+      "end_date": "2025-08"
     }
   ],
   "skills": [
     "Python",
-    "Go",
-    "R",
-    "Scala",
-    "JAX",
-    "LlamaIndex",
-    "Dagster",
-    "Weights & Biases",
-    "ChromaDB",
-    "Snowflake",
-    "MongoDB",
+    "Oracle NetSuite",
+    "Bloomberg Terminal",
+    "SAP",
+    "Power BI",
+    "Capital IQ",
+    "FactSet",
+    "Tableau",
+    "SQL Server",
     "PostgreSQL",
-    "Redshift",
-    "GCP Vertex AI",
-    "Hugging Face Endpoints",
-    "Databricks",
-    "Vector Databases",
-    "MLOps",
-    "NLP",
-    "LLM Evaluation",
-    "Feature Engineering"
+    "AWS",
+    "GCP",
+    "Azure",
+    "Risk Management",
+    "Variance Analysis",
+    "Audit Preparation",
+    "Financial Reporting",
+    "Financial Statements Analysis",
+    "Three-Statement Modeling"
   ],
-  "projects": [],
+  "projects": [
+    {
+      "name": "Financial Reporting Dashboard",
+      "description": "Designed and implemented Annual Budget Model with FactSet, integrating with Three-Statement Modeling for seamless data flow"
+    }
+  ],
   "certifications": [
     {
-      "name": "Certified Information Security Manager (CISM)",
-      "issuer": "ISACA",
-      "date": "2025"
+      "name": "CFA Charter",
+      "issuer": "CFA Institute",
+      "date": "2023"
     }
   ]
 }

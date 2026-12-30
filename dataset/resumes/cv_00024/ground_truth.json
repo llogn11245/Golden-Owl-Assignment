@@ -1,66 +1,85 @@
 {
-  "name": "Kristy Robinson",
-  "email": "kristy.robinson@gmail.com",
-  "phone": "001-645-829-9124x190",
-  "location": "Davidborough, Canada",
+  "name": "Daniel Graham",
+  "email": "daniel.graham@gmail.com",
+  "phone": "2658627298",
+  "location": "North Dawnberg, Canada",
   "education": [
     {
-      "university": "University of Chicago Booth School of Business",
-      "degree": "B.B.A.",
-      "field_of_study": "Accounting",
+      "university": "University of Melbourne",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
       "graduation_date": "2015",
-      "gpa": "3.16"
+      "gpa": null
+    },
+    {
+      "university": "Johns Hopkins University",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2013",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "Vercel",
-      "job_title": "FP&A Analyst",
-      "start_date": "2022-08",
+      "company": "Apple",
+      "job_title": "Frontend Developer",
+      "start_date": "2024-05",
       "end_date": "Present"
     },
     {
-      "company": "Tesla",
-      "job_title": "Risk Analyst",
-      "start_date": "2020-02",
-      "end_date": "2022-08"
+      "company": "HashiCorp",
+      "job_title": "React Developer",
+      "start_date": "2022-01",
+      "end_date": "2024-05"
     },
     {
-      "company": "Tesla",
-      "job_title": "Investment Analyst",
-      "start_date": "2016-03",
-      "end_date": "2019-09"
+      "company": "Vercel",
+      "job_title": "Frontend Developer",
+      "start_date": "2017-07",
+      "end_date": "2021-11"
+    },
+    {
+      "company": "Spotify",
+      "job_title": "UI Engineer",
+      "start_date": "2016-12",
+      "end_date": "2017-06"
     }
   ],
   "skills": [
     "Python",
-    "VBA",
-    "SAP FI/CO",
-    "Oracle NetSuite",
-    "Alteryx",
-    "SAP",
-    "Anaplan",
-    "QuickBooks",
-    "Power BI",
-    "SQL Server",
-    "BigQuery",
-    "Snowflake",
-    "PostgreSQL",
-    "Azure",
-    "GCP",
-    "Audit Preparation",
-    "Risk Management",
-    "Corporate Governance",
-    "Scenario Planning",
-    "Variance Analysis",
-    "M&A Analysis",
-    "Internal Controls"
+    "HTML",
+    "Dart",
+    "Tailwind CSS",
+    "Next.js",
+    "Remix",
+    "Svelte",
+    "Astro",
+    "Webpack",
+    "Figma",
+    "Firebase",
+    "Supabase",
+    "IndexedDB",
+    "Netlify",
+    "Vercel",
+    "Cloudflare Pages",
+    "Render",
+    "AWS Amplify",
+    "Responsive Design",
+    "Agile",
+    "Progressive Web Apps",
+    "Component-Driven Development"
   ],
-  "projects": [
+  "projects": [],
+  "certifications": [
     {
-      "name": "FP&A Scenario Planner",
-      "description": "Designed and implemented FP&A Scenario Planner with Alteryx, integrating with Risk Management for seamless data flow"
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2026"
+    },
+    {
+      "name": "PHR - Professional in Human Resources",
+      "issuer": "HRCI",
+      "date": "2022"
     }
-  ],
-  "certifications": []
+  ]
 }

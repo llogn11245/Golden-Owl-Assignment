@@ -1,77 +1,98 @@
 {
-  "name": "Angela Patterson",
-  "email": "angela.patterson@patterson.dev",
-  "phone": "820.646.5375x564",
-  "location": "South Andrewside, UAE",
+  "name": "Joshua Taylor",
+  "email": "joshua.taylor@gmail.com",
+  "phone": "962.831.6658",
+  "location": "East Marissafurt, Canada",
   "education": [
     {
-      "university": "University of Melbourne",
-      "degree": "B.Sc.",
+      "university": "University of Manchester",
+      "degree": "M.Eng.",
       "field_of_study": "Software Engineering",
-      "graduation_date": "2018",
-      "gpa": "3.97"
+      "graduation_date": "2017",
+      "gpa": null
+    },
+    {
+      "university": "University of Melbourne",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": null
     }
   ],
   "experience": [
     {
-      "company": "HashiCorp",
-      "job_title": "NLP Engineer",
-      "start_date": "2025-08",
+      "company": "Uber",
+      "job_title": "Infrastructure Engineer",
+      "start_date": "2022-11",
       "end_date": "Present"
     },
     {
-      "company": "Netflix",
-      "job_title": "AI Product Engineer",
-      "start_date": "2023-06",
-      "end_date": "2025-08"
+      "company": "Block",
+      "job_title": "MLOps Engineer",
+      "start_date": "2020-07",
+      "end_date": "2022-11"
     },
     {
-      "company": "OpenAI",
-      "job_title": "AI Product Engineer",
-      "start_date": "2019-07",
-      "end_date": "2023-04"
+      "company": "ParseLab",
+      "job_title": "MLOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2020-06"
     }
   ],
   "skills": [
-    "Julia",
-    "MATLAB",
-    "Python",
-    "Claude API",
-    "OpenAI API",
-    "XGBoost",
-    "Dagster",
-    "Polars",
-    "Pandas",
-    "DVC",
-    "PostgreSQL",
-    "Pinecone",
-    "GCP Vertex AI",
-    "Azure ML",
-    "AWS SageMaker",
-    "Bedrock",
-    "Computer Vision",
-    "Vector Databases"
+    "Bash",
+    "YAML",
+    "Pulumi",
+    "CDK",
+    "Crossplane",
+    "ArgoCD",
+    "CloudFormation",
+    "Buildah",
+    "Envoy",
+    "Linkerd",
+    "Istio",
+    "Docker",
+    "Jenkins",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Azure DevOps",
+    "CircleCI",
+    "VictoriaMetrics",
+    "Thanos",
+    "Opsgenie",
+    "Prometheus",
+    "Hetzner",
+    "Azure",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Linode",
+    "MLflow",
+    "Seldon",
+    " Triton Inference Server",
+    "Kale",
+    "Incident Management",
+    "Platform Engineering",
+    "MLOps"
   ],
   "projects": [
     {
-      "name": "Predictive Analytics Platform",
-      "description": "Built Computer Vision System with Python and MATLAB, serving 10,000+ daily active users"
+      "name": "Disaster Recovery System",
+      "description": "Developed CI/CD Pipeline using YAML, reducing processing time by 60% through algorithmic improvements"
+    },
+    {
+      "name": "Kubernetes Cluster",
+      "description": "Designed Auto-scaling Solution leveraging Oracle Cloud microservices architecture with YAML for caching"
     }
   ],
   "certifications": [
     {
-      "name": "CompTIA Security+",
-      "issuer": "CompTIA",
-      "date": "2021"
+      "name": "Certified Information Security Manager (CISM)",
+      "issuer": "ISACA",
+      "date": "2024"
     },
     {
-      "name": "Certified Digital Marketing Professional (CDMP)",
-      "issuer": "Digital Marketing Institute",
-      "date": "2020"
-    },
-    {
-      "name": "TensorFlow Developer Certificate",
-      "issuer": "Google",
+      "name": "Professional Scrum Master (PSM)",
+      "issuer": "Scrum.org",
       "date": "2022"
     }
   ]

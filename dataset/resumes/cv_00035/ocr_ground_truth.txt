@@ -1,62 +1,71 @@
-John Kennedy
+Laura Sampson
 
-john.kennedy@gmail.com | 682.263.9821x465 | Jessicashire, Canada
-https://linkedin.com/in/john-kennedy
+laura.sampson@gmail.com | 001-949-702-7874x29671 | Cookville, India
+https://linkedin.com/in/laura-sampson
 
 SUMMARY
 
-Senior technical leader specializing in backend engineering with expertise in Ruby, PHP, Rust.
-Proven success in technical vision, team development, and stakeholder management.
+Technical leader in backend engineering with extensive experience designing microservices,
+optimizing performance, and building high-performing teams. Proficiency in C#, Go, Rust.
 
 WORK EXPERIENCE
 
-Software Engineer
-OpenAI (full-time)
+Backend Developer
+Vercel (contract)
 
-Mentored team of 5 junior developers on Ruby best practices
-Reduced infrastructure costs by 50% through optimization using Azure
+2026-01 — Present
 
-Platform Engineer
-CodeReview.io (internship)
-
-2023-05 — Present
-
-2020-11 — 2023-03
-
-Mentored team of 4 junior developers on Kafka best practices
-Built automated CI/CD pipelines with Cassandra, reducing deployment time by 53%
-Optimized database queries using Hugging Face, improving query performance by 66%
-Optimized database queries using Hugging Face, improving query performance by 60%
+Designed and implemented microservices architecture using ASP.NET, handling 100+ concurrent
+users
+Developed real-time data processing pipeline using Fly.io, handling 500+ transactions/second
+Optimized database queries using Azure, improving query performance by 22%
 
 Software Engineer
-Snowflake (full-time)
+CodeReview.io (full-time)
 
-2018-05 — 2020-10
+2021-05 — 2025-11
 
-Optimized database queries using Render, improving query performance by 69%
-Implemented caching layer with Hugging Face, reducing database load by 24%
-Designed and implemented message queue system using Actix, processing 100+ messages/hour
+Optimized database queries using PostgreSQL, improving query performance by 44%
+Implemented caching layer with Ruby, reducing database load by 28%
+Designed and implemented microservices architecture using MySQL, handling 5000+ concurrent
+users
 
 EDUCATION
 
-Ph.D. in Mathematics
-Johns Hopkins University — GPA: 3.14
+M.Tech. in Electrical Engineering
+NYU Stern School of Business — GPA: 2.85
 
 SKILLS
 
-2016
+2021
 
-Ruby, PHP, Rust, LangChain, NestJS, FastAPI, Rails, Express.js, MySQL, PostgreSQL,
-CockroachDB, Cassandra, ArgoCD, GitHub Actions, Kubernetes, Kafka, gRPC, Heroku, GCP,
-DigitalOcean, Railway, Anthropic, OpenAI API, Hugging Face, AWS Bedrock, TDD,
-Microservices, GraphQL, LLM Integration
+C#, Go, Rust, Ruby, Python, NestJS, Django, FastAPI, Gin, MySQL, SQLite, DynamoDB,
+MongoDB, Redis, Git, Docker, Jenkins, Kubernetes, Nginx, DigitalOcean, Azure, GCP,
+Render, Heroku, AWS Bedrock, Azure OpenAI, Replicate, Claude API, Anthropic, REST API
+Design, LLM Integration
+
+PROJECTS
+
+Database Proxy (Python, Git, Kubernetes)
+
+Designed gRPC Services leveraging Python microservices architecture with Git for caching
+
+Notification Service (Django, Docker, Nginx)
+
+Developed Event Streaming Service using Django, reducing processing time by 60% through
+algorithmic improvements
 
 CERTIFICATIONS
 
-Certified Clinical Research Coordinator (CCRC) — ACRP (2024)
+CompTIA Security+ — CompTIA (2025)
 
-ADDITIONAL
+Basic Life Support (BLS) — American Heart Association (2020)
 
-Hobby: Volunteer tutoring
+Certified Medical Assistant (CMA) — AAMA (2023)
+
+ADDITIONAL
+
+Reference: References available upon request
+Spoken_language: French (Conversational)
 
 

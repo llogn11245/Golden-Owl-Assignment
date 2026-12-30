@@ -1,0 +1,102 @@
+Kristen Davis
+
+Email:
+
+Location:
+
+kristen.davis@yahoo.com Phone:
+
+971-927-4846
+
+South Andrea, Canada
+
+LinkedIn:
+
+https://
+linkedin.com/in/
+kristen-davis
+
+PROFESSIONAL SUMMARY
+
+Senior technical leader specializing in qa / testing with expertise in JavaScript,
+Python, PyTest. Proven success in technical vision, team development, and stakeholder
+management.
+
+EMPLOYMENT HISTORY
+
+2022-07 – Present
+
+2019-02 – 2022-01
+
+2016-08 – 2019-02
+
+EDUCATION
+
+2014
+
+TECHNICAL SKILLS
+
+JavaScript
+
+Playwright
+
+BrowserStack
+
+GCP
+
+BDD
+
+CERTIFICATIONS
+
+Software QA Engineer at Datadog
+Implemented exploratory testing using Redis, discovering 1000+
+edge cases Built accessibility testing using Docker, ensuring
+compliance for 100+ pages
+
+SDET at Tesla
+Implemented shift-left testing using JUnit, reducing bug escape
+rate by 57% Created test reporting dashboard using Jira,
+tracking 100000+ test metrics Built accessibility testing using
+Jira, ensuring compliance for 100+ pages
+
+Test Automation Engineer at InfraCore
+Created performance testing suite using Playwright, identifying
+100+ bottlenecks Implemented CI/CD testing using Playwright,
+catching 5000+ defects pre-production
+
+B.Tech. in Software Engineering, Columbia Business School — GPA:
+3.56
+
+Python
+
+Docker
+
+MySQL
+
+Azure
+
+PyTest
+
+SoapUI
+
+Redis
+
+AWS
+
+JUnit
+
+Jira
+
+PostgreSQL
+
+Test Planning
+
+2026
+
+HashiCorp Terraform Associate — HashiCorp
+
+ADDITIONAL
+
+VOLUNTEERING: Volunteer coding instructor at Lee-Greene Youth Program, 2022-Present
+
+

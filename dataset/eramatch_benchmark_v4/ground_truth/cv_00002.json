@@ -1,0 +1,63 @@
+{
+  "name": "Monica Herrera",
+  "email": "monica.herrera@gmail.com",
+  "phone": "(518)349-5931x0341",
+  "location": "Ramirezstad, France",
+  "education": [
+    {
+      "university": "Harvard Medical School",
+      "degree": "M.S.N.",
+      "field_of_study": "Nursing Leadership",
+      "graduation_date": "2024",
+      "gpa": "3.56"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Confluent",
+      "job_title": "Physical Therapist",
+      "start_date": "2026-03",
+      "end_date": "Present"
+    }
+  ],
+  "skills": [
+    "Python",
+    "HL7 FHIR",
+    "Allscripts",
+    "Patient Charting",
+    "Doximity",
+    "REDCap",
+    "STATISTICA",
+    "SQL Server",
+    "PostgreSQL",
+    "Azure Health Data Services",
+    "AWS HealthLake",
+    "Triage",
+    "Care Coordination",
+    "Medication Administration",
+    "Clinical Assessment"
+  ],
+  "projects": [
+    {
+      "name": "Patient Care Protocol",
+      "description": "Implemented Clinical Trial Management using REDCap, achieving 99.9% uptime and handling 50k+ requests daily"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Medical Assistant (CMA)",
+      "issuer": "AAMA",
+      "date": "2021"
+    },
+    {
+      "name": "Epic Certified Professional",
+      "issuer": "Epic Systems",
+      "date": "2026"
+    },
+    {
+      "name": "Basic Life Support (BLS)",
+      "issuer": "American Heart Association",
+      "date": "2023"
+    }
+  ]
+}

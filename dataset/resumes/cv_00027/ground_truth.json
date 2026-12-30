@@ -1,86 +1,71 @@
 {
-  "name": "Mr. David Ramirez",
-  "email": "mr..david.ramirez@protonmail.com",
-  "phone": "+1-948-908-3136x783",
-  "location": "Mcguireland, Australia",
+  "name": "Joseph Stanley",
+  "email": "joseph.stanley@yahoo.com",
+  "phone": "985-406-7165",
+  "location": "Thompsonhaven, Canada",
   "education": [
     {
-      "university": "King's College London",
-      "degree": "B.Eng.",
-      "field_of_study": "Cybersecurity",
+      "university": "Yale Law School",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null
+    },
+    {
+      "university": "Imperial College London",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
       "graduation_date": "2017",
-      "gpa": "3.76"
+      "gpa": "3.84"
     }
   ],
   "experience": [
     {
-      "company": "Spotify",
-      "job_title": "AI Product Engineer",
-      "start_date": "2022-11",
+      "company": "Snowflake",
+      "job_title": "Data Scientist",
+      "start_date": "2023-03",
       "end_date": "Present"
     },
     {
-      "company": "PromptStack",
+      "company": "Snowflake",
+      "job_title": "AI Engineer",
+      "start_date": "2022-09",
+      "end_date": "2023-03"
+    },
+    {
+      "company": "ParseLab",
       "job_title": "Research Scientist",
-      "start_date": "2018-04",
+      "start_date": "2021-07",
       "end_date": "2022-05"
     }
   ],
   "skills": [
-    "Julia",
+    "Python",
     "SQL",
-    "Claude API",
-    "Hugging Face",
-    "LightGBM",
-    "Scikit-learn",
-    "LangChain",
-    "Airflow",
-    "Polars",
+    "XGBoost",
+    "Keras",
     "Dagster",
-    "Kubeflow",
-    "Pinecone",
-    "BigQuery",
+    "MLflow",
     "Snowflake",
-    "Weaviate",
-    "ChromaDB",
-    "Databricks",
-    "Bedrock",
-    "GCP Vertex AI",
+    "Qdrant",
+    "AWS SageMaker",
+    "Lambda Labs",
     "Azure ML",
-    "Prompt Engineering",
+    "GCP Vertex AI",
+    "Computer Vision",
     "Feature Engineering",
-    "NLP",
-    "LLM Evaluation"
+    "Deep Learning",
+    "Prompt Engineering"
   ],
   "projects": [
     {
-      "name": "Recommendation Engine",
-      "description": "Designed MLOps Platform leveraging BigQuery microservices architecture with Julia for caching"
+      "name": "Data Quality Monitor",
+      "description": "Created Predictive Analytics Platform leveraging Python for core functionality and MLflow for optimization"
     },
     {
       "name": "MLOps Platform",
-      "description": "Designed and implemented BI Dashboard with Databricks, integrating with SQL for seamless data flow"
-    },
-    {
-      "name": "Computer Vision System",
-      "description": "Built NLP Text Analyzer using SQL and Azure ML, enabling automated processing and improving efficiency by 40%"
+      "description": "Built Recommendation Engine with Python and SQL, serving 10,000+ daily active users"
     }
   ],
-  "certifications": [
-    {
-      "name": "Teaching Certificate",
-      "issuer": "State Department of Education",
-      "date": "2026"
-    },
-    {
-      "name": "Bloomberg Market Concepts (BMC)",
-      "issuer": "Bloomberg",
-      "date": "2025"
-    },
-    {
-      "name": "Certified Information Privacy Professional (CIPP/US)",
-      "issuer": "IAPP",
-      "date": "2025"
-    }
-  ]
+  "certifications": []
 }
