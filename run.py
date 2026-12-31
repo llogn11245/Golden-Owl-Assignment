@@ -90,8 +90,6 @@ def cmd_extract(args, settings) -> int:
         print("  cost USD unknown: llm.pricing is not configured (tokens recorded)")
     else:
         print(f"  cost USD {report.cost_usd:.4f} | {report.cost_basis}")
-    if report.degradations:
-        print(f"  degradations: {'; '.join(report.degradations)}")
     return EXIT_OK if counts.get("failed", 0) == 0 else EXIT_PARTIAL
 
 

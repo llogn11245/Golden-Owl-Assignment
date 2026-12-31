@@ -69,7 +69,6 @@ class FakeLLM:
     def __init__(self, answers: Iterable[str | dict], cost_per_call: float | None = None):
         self.answers = list(answers)
         self.calls = 0
-        self.degradations: list[str] = []
         self.model = "fake-model"
         self.cost_per_call = cost_per_call
 

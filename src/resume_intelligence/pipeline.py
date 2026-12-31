@@ -74,7 +74,6 @@ class RunReport:
     model: str = ""
     prompt_version: str = ""
     resumes: dict[str, ResumeReport] = field(default_factory=dict)
-    degradations: list[str] = field(default_factory=list)
     output_dir: str = ""
     cost_usd: float | None = None
     cost_basis: str = ""
@@ -110,7 +109,6 @@ class RunReport:
                 "tokens": self.tokens,
                 "cost_usd": None if self.cost_usd is None else round(self.cost_usd, 6),
                 "cost_basis": self.cost_basis,
-                "degradations": self.degradations,
             },
             "resumes": {resume_id: report.to_dict()
                         for resume_id, report in sorted(self.resumes.items())},
@@ -211,9 +209,7 @@ def run_extract(input_dir: Path, settings: Settings, *, limit: int | None = None
 
     report.wall_seconds = time.monotonic() - wall_start
     report.finished_at = time.strftime("%Y-%m-%dT%H:%M:%S")
-    report.degradations = list(extractor.client.degradations)
-    report.cost_basis = extractor.settings.llm.pricing.describe() if hasattr(
-        extractor.settings.llm, "pricing") else ""
+    report.cost_basis = extractor.settings.llm.pricing.describe()
     priced = [r.cost_usd for r in report.resumes.values() if r.cost_usd is not None]
     report.cost_usd = round(sum(priced), 6) if priced else None
     write_json(settings.paths.extracted / "_manifest.json", report.to_dict())
