@@ -12,7 +12,7 @@ Companion to `AGENTS.md` (how to work here) and `GO_Assignment.md` (the brief).
 | Brief item | State |
 | --- | --- |
 | Task 1.1 — information extraction (text PDF / scanned PDF / image, single- and multi-column) | **done** |
-| Task 1.3 — IE evaluation: field-level precision / recall / F1 | **done** |
+| Task 1.3 — IE evaluation: field-level precision / recall / F1 | **partly done, will finish when come to last phase with task 1.3** |
 | Task 1.2 — RAG chatbot (`index` / `ask`, citations, refusal) | **not implemented** |
 | Task 1.3 — retrieval Recall@K / MRR, QA correctness / citation accuracy / refusal rate | **not implemented** |
 | Task 2 — improvement experiments | **not done** |
