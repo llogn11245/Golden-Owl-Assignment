@@ -100,7 +100,6 @@ class PipelineTest(unittest.TestCase):
         metrics = evaluator.evaluate(
             gold, predictions,
             input_types=evaluator.load_input_types(self.settings.paths.extracted),
-            tiers=evaluator.load_tiers(self.root / "input"),
             settings=self.settings.evaluation,
         )
         self.assertEqual(metrics["meta"]["scored_resumes"], 1)
@@ -137,6 +136,31 @@ class SummaryTest(unittest.TestCase):
             payload = json.loads(path.read_text())
         self.assertEqual(payload["overall"]["micro"]["f1"], 1.0)
         self.assertIn("per_resume", payload)
+
+
+class ImportGraphTest(unittest.TestCase):
+    def test_rag_never_imports_the_evaluation_package(self):
+        """The answer path must not be able to see the labels, even transitively."""
+        import os
+        import subprocess
+        import sys
+
+        repo = Path(__file__).resolve().parents[1]
+        program = (
+            "import sys\n"
+            "import resume_intelligence.rag.answerer\n"
+            "import resume_intelligence.rag.indexer\n"
+            "import resume_intelligence.rag.pipeline\n"
+            "loaded = sorted(name for name in sys.modules\n"
+            "                if name.startswith('resume_intelligence.evaluation'))\n"
+            "print('|'.join(loaded))\n"
+            "raise SystemExit(1 if loaded else 0)\n"
+        )
+        environment = {**os.environ, "PYTHONPATH": str(repo / "src")}
+        result = subprocess.run([sys.executable, "-c", program], cwd=repo,
+                                capture_output=True, text=True, env=environment)
+        self.assertEqual(result.returncode, 0,
+                         f"rag imported evaluation: {result.stdout}{result.stderr}")
 
 
 if __name__ == "__main__":

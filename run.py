@@ -2,12 +2,14 @@
 """Resume Intelligence System command line.
 
     python run.py extract  --input <dir> --output <dir>
-    python run.py eval     --labels labels/ --output metrics.json
+    python run.py index    --input <dir>
+    python run.py ask      --questions <file.jsonl> --output <answers.jsonl>
+    python run.py eval     --labels labels/ [--output out/metrics/metrics.json]
     python run.py selftest [--offline]
 
 Exit codes: 0 success, 1 partial failure (some resumes failed), 2 configuration
-or usage error. The mandatory interface is `extract` and `eval`; `selftest`
-checks the environment without touching the corpus.
+or usage error. The mandatory interface is `extract`, `index`, `ask` and `eval`;
+`selftest` checks the environment without touching the corpus.
 """
 from __future__ import annotations
 
@@ -102,38 +104,122 @@ def _with_output(settings, output_dir: Path):
 
 
 # --------------------------------------------------------------------------- #
+# index
+# --------------------------------------------------------------------------- #
+def cmd_index(args, settings) -> int:
+    from resume_intelligence.rag.indexer import run_index
+
+    input_dir = Path(args.input).expanduser()
+    print(f"indexing {input_dir}\n         -> {settings.paths.index}",
+          file=sys.stderr, flush=True)
+    report = run_index(input_dir, settings, refresh=args.refresh)
+    print("")
+    print(f"indexed {report.resumes} resume(s), {report.pages} page(s), "
+          f"{report.chunks} chunk(s) -> {report.index_path}")
+    print(f"  roster {report.roster_entries} candidate(s) from {settings.paths.extracted}")
+    print(f"  wall {report.seconds:.1f}s | fingerprint {report.fingerprint}"
+          f"{' | reused existing index' if report.cached else ''}")
+    print(f"  cost USD {report.to_dict()['run']['cost_usd']:.4f} | "
+          f"{report.to_dict()['run']['cost_basis']}")
+    if report.failures:
+        print(f"  {len(report.failures)} resume(s) could not be indexed:")
+        for failure in report.failures[:5]:
+            print(f"    ! {failure}")
+        return EXIT_PARTIAL
+    return EXIT_OK
+
+
+# --------------------------------------------------------------------------- #
+# ask
+# --------------------------------------------------------------------------- #
+def cmd_ask(args, settings) -> int:
+    from resume_intelligence.rag.pipeline import run_ask
+
+    questions = Path(args.questions).expanduser()
+    output = Path(args.output).expanduser()
+    print(f"answering {questions}\n         -> {output}", file=sys.stderr, flush=True)
+    report = run_ask(questions, output, settings, refresh=args.refresh)
+
+    print("")
+    print(f"answered {report.questions - report.failed}/{report.questions} question(s) "
+          f"-> {report.answers_path}")
+    print(f"  answerable {report.answerable} | refused {report.refused} | "
+          f"failed {report.failed} | uncited {report.uncited}")
+    print(f"  wall {report.seconds:.1f}s | model {report.model} | "
+          f"prompt {report.prompt_version} | index {report.index_fingerprint}")
+    cost = "n/a" if report.cost_usd is None else f"{report.cost_usd:.4f}"
+    print(f"  tokens {report.total_tokens} | cost USD {cost}"
+          f" | cached {report.cached_answers}")
+    print(f"  retrieval sidecar {report.retrieval_path}")
+    if report.failures:
+        print(f"  {len(report.failures)} question(s) failed:")
+        for failure in report.failures[:5]:
+            print(f"    ! {failure}")
+        return EXIT_PARTIAL
+    return EXIT_OK
+
+
+# --------------------------------------------------------------------------- #
 # eval
 # --------------------------------------------------------------------------- #
 def cmd_eval(args, settings) -> int:
     # Imported here, never at module level: the inference path must not see labels.
-    from resume_intelligence.evaluation import evaluator
+    from resume_intelligence.evaluation import evaluator, reporting
+    from resume_intelligence.rag.pipeline import manifest_path, sidecar_path
 
     labels_path = Path(args.labels).expanduser()
     predictions_dir = Path(args.predictions or settings.paths.extracted).expanduser()
-    input_dir = Path(args.input or (ROOT / "dataset" / "resumes")).expanduser()
-    output_path = Path(args.output).expanduser()
+    answers_path = Path(args.answers or (settings.paths.answers / "answers.jsonl")).expanduser()
+    output_path = Path(args.output or (settings.paths.metrics / "metrics.json")).expanduser()
     if not output_path.is_absolute():
         output_path = (Path.cwd() / output_path).resolve()
 
     gold = evaluator.load_gold(labels_path)
     predictions = evaluator.load_predictions(predictions_dir)
+    questions = evaluator.load_questions(labels_path)
+    answers = evaluator.load_rows(answers_path)
+    retrieval_rows = evaluator.load_rows(sidecar_path(answers_path))
+    page_text, chunk_texts, _ = evaluator.load_index_text(settings.paths.index / "index.json")
+    index_manifest = evaluator.load_manifest(settings.paths.index / "_manifest.json")
+    ask_manifest = evaluator.load_manifest(manifest_path(answers_path))
+    extraction_manifest = evaluator.load_manifest(predictions_dir / "_manifest.json")
+
+    input_types = evaluator.load_input_types(predictions_dir)
     metrics = evaluator.evaluate(
         gold, predictions,
-        input_types=evaluator.load_input_types(predictions_dir),
-        tiers=evaluator.load_tiers(input_dir),
+        input_types=input_types,
         settings=settings.evaluation,
         labels_path=labels_path,
         predictions_path=predictions_dir,
     )
+    metrics["dataset"] = evaluator.dataset_summary(
+        gold, predictions, questions, input_types, index_manifest,
+    )
+    evaluator.add_rag_sections(
+        metrics,
+        questions=questions,
+        answers=answers,
+        retrieval_rows=retrieval_rows,
+        settings=settings.evaluation,
+        page_text=page_text,
+        chunk_texts=chunk_texts,
+        index_manifest=index_manifest,
+        ask_manifest=ask_manifest,
+        extraction_manifest=extraction_manifest,
+        answers_path=answers_path,
+    )
     evaluator.relative_paths(metrics, ROOT)
-    evaluator.write_metrics(metrics, output_path)
 
-    mirror = settings.paths.metrics / "metrics.json"
-    if mirror.resolve() != output_path.resolve():
-        evaluator.write_metrics(metrics, mirror)
+    markdown_path = output_path.with_suffix(".md")
+    reporting.write_reports(metrics, output_path, markdown_path)
 
     print(evaluator.summary_table(metrics))
-    print(f"\nmetrics -> {output_path}")
+    print(evaluator.rag_summary_table(metrics))
+    print(f"\nmetrics -> {output_path}\nreport  -> {markdown_path}")
+    if questions is not None and not answers:
+        print(f"answers not found: {answers_path}\n"
+              "  run `python run.py ask --questions labels/qa_gold.jsonl --output <file>` first")
+        return EXIT_PARTIAL
     if metrics["meta"]["missing_predictions"]:
         print(f"missing predictions: {len(metrics['meta']['missing_predictions'])} "
               "(counted as empty resumes)")
@@ -271,11 +357,27 @@ def build_parser() -> argparse.ArgumentParser:
     extract.add_argument("--config", default=None, help="path to config.yaml")
     extract.add_argument("-v", "--verbose", action="store_true", help="debug logging")
 
+    index = subparsers.add_parser("index", help="build the retrieval index from raw resumes")
+    index.add_argument("--input", required=True, help="directory with resume folders or files")
+    index.add_argument("--refresh", action="store_true",
+                       help="rebuild even if the corpus fingerprint is unchanged")
+    index.add_argument("--config", default=None, help="path to config.yaml")
+    index.add_argument("-v", "--verbose", action="store_true", help="debug logging")
+
+    ask = subparsers.add_parser("ask", help="answer questions over the indexed corpus")
+    ask.add_argument("--questions", required=True, help="JSONL file with id + question")
+    ask.add_argument("--output", required=True, help="path of the answers JSONL file")
+    ask.add_argument("--refresh", action="store_true", help="ignore the answer cache")
+    ask.add_argument("--config", default=None, help="path to config.yaml")
+    ask.add_argument("-v", "--verbose", action="store_true", help="debug logging")
+
     evaluate = subparsers.add_parser("eval", help="score predictions against labels")
     evaluate.add_argument("--labels", required=True, help="labels/ directory or ie_gold.json")
-    evaluate.add_argument("--output", required=True, help="path of the metrics JSON file")
+    evaluate.add_argument("--output", default=None,
+                          help="metrics JSON path; default: out/metrics/metrics.json")
     evaluate.add_argument("--predictions", default=None, help="default: out/extracted")
-    evaluate.add_argument("--input", default=None, help="default: dataset/resumes (layout tiers)")
+    evaluate.add_argument("--answers", default=None,
+                          help="answers JSONL from `run.py ask`; default: out/answers/answers.jsonl")
     evaluate.add_argument("--config", default=None, help="path to config.yaml")
     evaluate.add_argument("-v", "--verbose", action="store_true", help="debug logging")
 
@@ -298,6 +400,10 @@ def main(argv: list[str] | None = None) -> int:
         )
         if args.command == "extract":
             return cmd_extract(args, settings)
+        if args.command == "index":
+            return cmd_index(args, settings)
+        if args.command == "ask":
+            return cmd_ask(args, settings)
         if args.command == "eval":
             return cmd_eval(args, settings)
         if args.command == "selftest":

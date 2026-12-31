@@ -55,6 +55,9 @@ class PathSettings:
     logs: Path = REPO_ROOT / "logs"
     schema: Path = REPO_ROOT / "resume.schema.json"
     prompt: Path = REPO_ROOT / "prompts" / "information_extraction.md"
+    prompt_qa: Path = REPO_ROOT / "prompts" / "answer_question.md"
+    index: Path = REPO_ROOT / "out" / "index"
+    answers: Path = REPO_ROOT / "out" / "answers"
 
     # -- derived ---------------------------------------------------------- #
     @property
@@ -65,6 +68,10 @@ class PathSettings:
     def answer_cache(self) -> Path:
         return self.cache / "answers"
 
+    @property
+    def qa_cache(self) -> Path:
+        return self.cache / "qa"
+
     def for_output(self, output_dir: Path) -> "PathSettings":
         """Redirect every generated directory (used by the tests)."""
         return replace(
@@ -74,6 +81,8 @@ class PathSettings:
             intermediate=output_dir / "intermediate",
             cache=output_dir / "cache",
             metrics=output_dir / "metrics",
+            index=output_dir / "index",
+            answers=output_dir / "answers",
         )
 
 
@@ -155,6 +164,22 @@ class LayoutSettings:
 class EvaluationSettings:
     fuzzy_threshold: float = 0.90
     object_threshold: float = 0.50
+    # QA scoring is deterministic (no LLM judge): an answer counts as correct at
+    # or above this normalised token-F1, a quote as accurate at or above this
+    # share of its content tokens being present on the cited page.
+    answer_f1_threshold: float = 0.50
+    quote_coverage_threshold: float = 0.80
+    recall_ks: tuple[int, ...] = (1, 3, 5)
+
+
+@dataclass(frozen=True)
+class RAGSettings:
+    """Chunking and retrieval knobs; retrieval is BM25 (no embedding model)."""
+
+    window_blocks: int = 6        # consecutive blocks per chunk, in reading order
+    overlap_blocks: int = 1       # blocks shared with the next chunk
+    top_pages: int = 6            # pages retrieved per question
+    max_context_chars: int = 15000  # context budget handed to the model
 
 
 @dataclass(frozen=True)
@@ -169,6 +194,7 @@ class Settings:
     ocr: OCRSettings = field(default_factory=OCRSettings)
     layout: LayoutSettings = field(default_factory=LayoutSettings)
     evaluation: EvaluationSettings = field(default_factory=EvaluationSettings)
+    rag: RAGSettings = field(default_factory=RAGSettings)
     logging: LoggingSettings = field(default_factory=LoggingSettings)
     config_path: Path | None = None
 
@@ -235,6 +261,9 @@ def load_settings(path: Path | None = None) -> Settings:
         logs=_path(paths_raw.get("logs", defaults.logs), base),
         schema=_path(paths_raw.get("schema", defaults.schema), base),
         prompt=_path(paths_raw.get("prompt", defaults.prompt), base),
+        prompt_qa=_path(paths_raw.get("prompt_qa", defaults.prompt_qa), base),
+        index=_path(paths_raw.get("index", defaults.index), base),
+        answers=_path(paths_raw.get("answers", defaults.answers), base),
     )
 
     llm_raw = _section(raw, "llm")
@@ -290,14 +319,34 @@ def load_settings(path: Path | None = None) -> Settings:
     evaluation = EvaluationSettings(
         fuzzy_threshold=float(eval_raw.get("fuzzy_threshold", 0.90)),
         object_threshold=float(eval_raw.get("object_threshold", 0.50)),
+        answer_f1_threshold=float(eval_raw.get("answer_f1_threshold", 0.50)),
+        quote_coverage_threshold=float(eval_raw.get("quote_coverage_threshold", 0.80)),
+        recall_ks=tuple(int(value) for value in
+                        (eval_raw.get("recall_ks") or [1, 3, 5, 10])),
     )
+
+    rag_raw = _section(raw, "rag")
+    rag = RAGSettings(
+        window_blocks=int(rag_raw.get("window_blocks", 6)),
+        overlap_blocks=int(rag_raw.get("overlap_blocks", 1)),
+        top_pages=int(rag_raw.get("top_pages", 6)),
+        max_context_chars=int(rag_raw.get("max_context_chars", 15000)),
+    )
+    if rag.window_blocks < 1:
+        raise ConfigurationError("rag.window_blocks must be at least 1")
+    if rag.overlap_blocks >= rag.window_blocks:
+        raise ConfigurationError("rag.overlap_blocks must be smaller than rag.window_blocks")
+    if rag.top_pages < 1:
+        raise ConfigurationError("rag.top_pages must be at least 1")
+    if rag.max_context_chars < 1:
+        raise ConfigurationError("rag.max_context_chars must be at least 1")
 
     log_raw = _section(raw, "logging")
     logging = LoggingSettings(level=str(log_raw.get("level", "INFO")).upper())
 
     return Settings(
         paths=paths, llm=llm, ocr=ocr, layout=layout,
-        evaluation=evaluation, logging=logging, config_path=config_path,
+        evaluation=evaluation, rag=rag, logging=logging, config_path=config_path,
     )
 
 
@@ -338,6 +387,7 @@ __all__ = [
     "OCRSettings",
     "PathSettings",
     "PricingSettings",
+    "RAGSettings",
     "Settings",
     "api_key",
     "key_names",

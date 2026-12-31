@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from resume_intelligence.config import PathSettings, Settings
-from resume_intelligence.errors import InputError
+from resume_intelligence.errors import InputError, ResumeIntelligenceError
 from resume_intelligence.ingestion import image_preprocessor, ocr_engine, pdf_extractor
 from resume_intelligence.ingestion.layout_reconstructor import (
     LAYOUT_VERSION,
@@ -105,13 +105,31 @@ def classify_folder(folder: Path, settings: Settings) -> ResumeSource:
     raise InputError(f"{folder} contains no PDF or image document")
 
 
-def discover(input_dir: Path, settings: Settings) -> list[ResumeSource]:
-    """Resume folders (`<id>/`) or a flat directory of PDFs and page images."""
+def discover(input_dir: Path, settings: Settings, *,
+             tolerant: bool = False,
+             skipped: list[str] | None = None) -> list[ResumeSource]:
+    """Resume folders (`<id>/`) or a flat directory of PDFs and page images.
+
+    `tolerant` decides what an unusable document does: the extraction path needs
+    to know its corpus up front, so a PDF that cannot even be classified aborts
+    discovery; the indexer instead skips it (with a warning) and keeps going,
+    because a single broken file must not cost the raw-CV index its other resumes.
+    Skipped documents are appended to `skipped` when a caller needs to report them.
+    """
     directory = Path(input_dir).expanduser()
     if not directory.exists():
         raise InputError(f"input directory not found: {directory}")
     if not directory.is_dir():
         raise InputError(f"input is not a directory: {directory}")
+
+    skip_errors: tuple[type[Exception], ...] = (
+        ResumeIntelligenceError if tolerant else InputError
+    )
+
+    def _skip(name: str, exc: Exception) -> None:
+        LOGGER.warning("skipping %s: %s", name, exc)
+        if skipped is not None:
+            skipped.append(f"{name}: {type(exc).__name__}: {exc}")
 
     folders = sorted(p for p in directory.iterdir() if p.is_dir())
     sources: list[ResumeSource] = []
@@ -119,8 +137,8 @@ def discover(input_dir: Path, settings: Settings) -> list[ResumeSource]:
         for folder in folders:
             try:
                 sources.append(classify_folder(folder, settings))
-            except InputError as exc:
-                LOGGER.warning("skipping %s: %s", folder.name, exc)
+            except skip_errors as exc:
+                _skip(folder.name, exc)
         if sources:
             return sources
 
@@ -128,8 +146,11 @@ def discover(input_dir: Path, settings: Settings) -> list[ResumeSource]:
     pdfs = [p for p in files if p.suffix.lower() in PDF_SUFFIXES]
     images = [p for p in files if p.suffix.lower() in IMAGE_SUFFIXES]
     for pdf in pdfs:
-        sources.append(ResumeSource(pdf.stem, _classify_pdf(pdf, settings), [pdf],
-                                    pages=pdf_extractor.page_count(pdf)))
+        try:
+            sources.append(ResumeSource(pdf.stem, _classify_pdf(pdf, settings), [pdf],
+                                        pages=pdf_extractor.page_count(pdf)))
+        except skip_errors as exc:
+            _skip(pdf.name, exc)
     for resume_id, paths in _group_images(images):
         sources.append(ResumeSource(resume_id, IMAGE, paths, pages=len(paths)))
     if not sources:

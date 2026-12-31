@@ -16,6 +16,8 @@ out/extracted/*.json
 out/intermediate/*
 out/cache/*
 out/metrics/*
+out/answers/*
+out/index/*
 logs/*.log
 !out/extracted/.gitkeep
 !out/intermediate/.gitkeep

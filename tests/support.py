@@ -71,6 +71,7 @@ class FakeLLM:
         self.calls = 0
         self.model = "fake-model"
         self.cost_per_call = cost_per_call
+        self.prompts: list[str] = []
 
     def _answer(self) -> str:
         if not self.answers:
@@ -83,6 +84,7 @@ class FakeLLM:
 
         text = self._answer()
         self.calls += 1
+        self.prompts.append(prompt)
         return LLMResponse(text=text, model=self.model, prompt_tokens=100,
                            output_tokens=50, cache_hit_tokens=10, seconds=0.0,
                            cost_usd=self.cost_per_call)

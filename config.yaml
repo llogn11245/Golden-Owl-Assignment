@@ -8,10 +8,13 @@ paths:
   extracted: out/extracted        # <resume_id>.json, valid vs resume.schema.json
   intermediate: out/intermediate  # per-resume page text + layout blocks
   cache: out/cache                # page text cache + model-answer cache
-  metrics: out/metrics            # metrics.json
+  metrics: out/metrics            # metrics.json + metrics.md
+  index: out/index                # retrieval index (index.json + _manifest.json)
+  answers: out/answers            # answers.jsonl + retrieval sidecar + manifest
   logs: logs
   schema: resume.schema.json
   prompt: prompts/information_extraction.md
+  prompt_qa: prompts/answer_question.md
 
 llm:
   provider: deepseek
@@ -60,6 +63,17 @@ layout:
 evaluation:
   fuzzy_threshold: 0.90     # string similarity accepted as a match
   object_threshold: 0.50    # min similarity to pair two records
+  # QA scoring is deterministic (no LLM judge).
+  answer_f1_threshold: 0.50      # token-F1 at or above this counts as a correct answer
+  quote_coverage_threshold: 0.80 # share of quote tokens that must appear on the cited page
+  recall_ks: [1, 3, 5]           # Recall@K cut-offs (<= rag.top_pages)
+
+rag:
+  # Chunking is geometry: consecutive blocks of one page, fixed window + overlap.
+  window_blocks: 6
+  overlap_blocks: 1
+  top_pages: 6               # pages retrieved per question (BM25 ranks chunks)
+  max_context_chars: 15000   # context budget in the answer prompt (whole pages)
 
 logging:
   level: INFO
