@@ -71,6 +71,7 @@ class ReportingTest(unittest.TestCase):
         self.assertIn("## Hỏi đáp (QA)", markdown)
         self.assertIn("## Hiệu năng hệ thống", markdown)
         self.assertIn("text-based PDF", markdown)
+        self.assertIn("| metric | value |", markdown)
         self.assertNotIn("by_tier", markdown)
         self.assertIn("1.000", markdown)
         self.assertIn("Cách đọc các metric", markdown)
@@ -82,6 +83,17 @@ class ReportingTest(unittest.TestCase):
         markdown = reporting.to_markdown(metrics)
         self.assertIn("Chưa chạy: no retrieval sidecar", markdown)
         self.assertIn("Chưa chạy: no answers", markdown)
+
+    def test_error_list_prints_the_expected_value(self):
+        metrics = sample_metrics()
+        metrics["errors"] = {
+            "total": 1, "by_kind": {"missing": 1}, "by_section": {"skills": 1},
+            "items": [{"resume_id": "cv_x", "field": "skills", "kind": "missing",
+                       "expected": "MLOps", "predicted": None, "similarity": None}],
+        }
+        markdown = reporting.to_markdown(metrics)
+        self.assertIn("expected 'MLOps'", markdown)
+        self.assertNotIn("gold None", markdown)
 
     def test_write_reports_creates_both_files(self):
         metrics = sample_metrics()

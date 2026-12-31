@@ -207,9 +207,10 @@ next to the artefacts it describes, not at the repo root).
   PDF / scanned PDF / image), which is the axis the brief cares about; the tier
   grouping (`by_tier`, `load_tiers`, the `eval --input` flag that only fed it)
   is gone rather than left as a dead option.
-- `metrics.md` is written in Vietnamese (the reader's language); metric names,
-  field names and technical terms stay English so they keep matching
-  `metrics.json`. Code, comments, docstrings and CLI output stay English.
+- `metrics.md` is written in Vietnamese (the reader's language) for the prose,
+  section titles and glossary, while table rows and headers stay English so they
+  match `metrics.json` key for key. Code, comments, docstrings and CLI output
+  stay English.
 
 ## Known weaknesses — the measured case for Task 2
 

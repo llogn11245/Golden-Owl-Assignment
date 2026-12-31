@@ -51,22 +51,22 @@ def _dataset_section(metrics: dict) -> list[str]:
     resumes = dataset.get("resumes") or {}
     questions = dataset.get("questions") or {}
     rows = [
-        ["resume (có label / có prediction)", f"{_fmt(resumes.get('labelled'))} / "
-                                              f"{_fmt(resumes.get('predicted'))}"],
-        ["số trang đã index", _fmt(resumes.get("pages"))],
-        ["số chunk đã index", _fmt(resumes.get("chunks"))],
-        ["số câu hỏi", _fmt(questions.get("total"))],
+        ["resumes (labelled / predicted)", f"{_fmt(resumes.get('labelled'))} / "
+                                           f"{_fmt(resumes.get('predicted'))}"],
+        ["indexed pages", _fmt(resumes.get("pages"))],
+        ["indexed chunks", _fmt(resumes.get("chunks"))],
+        ["questions", _fmt(questions.get("total"))],
         ["answerable / unanswerable", f"{_fmt(questions.get('answerable'))} / "
                                       f"{_fmt(questions.get('unanswerable'))}"],
-        ["câu hỏi multi-candidate", _fmt(questions.get("multi_candidate"))],
-        ["câu hỏi có nguồn trích được (quote)", _fmt(questions.get("with_quote"))],
+        ["multi-candidate questions", _fmt(questions.get("multi_candidate"))],
+        ["questions with quotable evidence", _fmt(questions.get("with_quote"))],
     ]
     by_type = resumes.get("by_input_type") or {}
     if by_type:
-        rows.append(["phân loại đầu vào", ", ".join(
+        rows.append(["input types", ", ".join(
             f"{HEADLINE_LABELS.get(name, name)} {count}"
             for name, count in by_type.items())])
-    return ["## Dataset", ""] + _table(["hạng mục", "giá trị"], rows) + [""]
+    return ["## Dataset", ""] + _table(["item", "value"], rows) + [""]
 
 
 def _headline_section(metrics: dict) -> list[str]:
@@ -88,15 +88,15 @@ def _headline_section(metrics: dict) -> list[str]:
         ["Retrieval Recall@5", _fmt((retrieval.get("recall_at_k") or {}).get("5"))],
         ["Retrieval MRR", _fmt(retrieval.get("mrr"))],
         ["QA answer F1", _fmt(qa.get("answer_f1"))],
-        ["QA tỉ lệ trả lời đúng", _fmt(qa.get("answer_correct_rate"))],
+        ["QA answer correct rate", _fmt(qa.get("answer_correct_rate"))],
         ["Citation page F1", _fmt(citation.get("page_f1"))],
-        ["Tỉ lệ từ chối đúng", _fmt(refusal.get("correct_refusal_rate"))],
-        ["Tỉ lệ từ chối sai", _fmt(refusal.get("false_refusal_rate"))],
-        ["Latency p50 (giây)", _fmt(answering.get("p50_seconds"), 2)],
-        ["Chi phí mỗi câu trả lời (USD)", _fmt(answering.get("cost_per_question_usd"), 6)],
-        ["Thời gian build index (giây)", _fmt(indexing.get("seconds"), 2)],
+        ["refusal correct rate", _fmt(refusal.get("correct_refusal_rate"))],
+        ["refusal false rate", _fmt(refusal.get("false_refusal_rate"))],
+        ["latency p50 (s)", _fmt(answering.get("p50_seconds"), 2)],
+        ["cost per answer (USD)", _fmt(answering.get("cost_per_question_usd"), 6)],
+        ["index build time (s)", _fmt(indexing.get("seconds"), 2)],
     ]
-    return ["## Kết quả tổng quan", ""] + _table(["metric", "giá trị"], rows) + [""]
+    return ["## Kết quả tổng quan", ""] + _table(["metric", "value"], rows) + [""]
 
 
 def _ie_sections(metrics: dict) -> list[str]:
@@ -115,7 +115,7 @@ def _ie_sections(metrics: dict) -> list[str]:
                            _fmt(micro.get("precision")), _fmt(micro.get("recall")),
                            _fmt(micro.get("f1"))])
     if group_rows:
-        lines += _table(["loại đầu vào", "số resume", "P", "R", "F1"], group_rows) + [""]
+        lines += _table(["input type", "resumes", "P", "R", "F1"], group_rows) + [""]
     return lines
 
 
@@ -130,10 +130,10 @@ def _retrieval_section(metrics: dict) -> list[str]:
     rows = [[f"Recall@{k}", _fmt(value)] for k, value in recall.items()]
     rows.append(["MRR", _fmt(retrieval.get("mrr"))])
     rows.append(["evidence coverage", _fmt(retrieval.get("evidence_coverage"))])
-    rows.append(["số câu được chấm", _fmt(retrieval.get("scored_questions"))])
-    rows.append(["loại trừ (không có nguồn trích được)",
+    rows.append(["scored questions", _fmt(retrieval.get("scored_questions"))])
+    rows.append(["excluded (no quotable evidence)",
                  _fmt(len(retrieval.get("excluded_questions") or []))])
-    lines += _table(["metric", "giá trị"], rows) + [""]
+    lines += _table(["metric", "value"], rows) + [""]
 
     misses = [row for row in retrieval.get("per_question") or []
               if not row.get("first_gold_rank")][:MAX_FAILURE_EXAMPLES]
@@ -155,19 +155,19 @@ def _qa_section(metrics: dict) -> list[str]:
     citation = qa.get("citation") or {}
     refusal = qa.get("refusal") or {}
     rows = [
-        ["answer F1 (trung bình)", _fmt(qa.get("answer_f1"))],
+        ["answer F1 (mean)", _fmt(qa.get("answer_f1"))],
         ["answer token recall", _fmt(qa.get("answer_token_recall"))],
-        ["tỉ lệ trả lời đúng", _fmt(qa.get("answer_correct_rate"))],
+        ["answer correct rate", _fmt(qa.get("answer_correct_rate"))],
         ["citation page precision", _fmt(citation.get("page_precision"))],
         ["citation page recall", _fmt(citation.get("page_recall"))],
         ["citation page F1", _fmt(citation.get("page_f1"))],
-        ["khớp chính xác tập trang", _fmt(citation.get("exact_page_match_rate"))],
-        ["quote verbatim trên trang", _fmt(citation.get("quote_verbatim_rate"))],
-        ["quote phủ bằng chứng vàng", _fmt(citation.get("quote_evidence_rate"))],
-        ["tỉ lệ từ chối đúng", _fmt(refusal.get("correct_refusal_rate"))],
-        ["tỉ lệ từ chối sai", _fmt(refusal.get("false_refusal_rate"))],
+        ["exact page match", _fmt(citation.get("exact_page_match_rate"))],
+        ["quote verbatim on page", _fmt(citation.get("quote_verbatim_rate"))],
+        ["quote covers gold evidence", _fmt(citation.get("quote_evidence_rate"))],
+        ["refusal correct rate", _fmt(refusal.get("correct_refusal_rate"))],
+        ["refusal false rate", _fmt(refusal.get("false_refusal_rate"))],
     ]
-    lines += _table(["metric", "giá trị"], rows) + [""]
+    lines += _table(["metric", "value"], rows) + [""]
 
     failures = [row for row in qa.get("per_question") or []
                 if row.get("gold_answerable") and not row.get("answer_correct")]
@@ -201,37 +201,37 @@ def _performance_section(metrics: dict) -> list[str]:
     answering = performance.get("answering") or {}
     if extraction:
         rows += [
-            ["extract: thời gian (giây)", _fmt(extraction.get("seconds"), 2)],
-            ["extract: token", _fmt(extraction.get("total_tokens"))],
-            ["extract: chi phí (USD)", _fmt(extraction.get("cost_usd"), 6)],
-            ["extract: số resume lấy từ cache", _fmt(extraction.get("cached_resumes"))],
+            ["extract: wall time (s)", _fmt(extraction.get("seconds"), 2)],
+            ["extract: tokens", _fmt(extraction.get("total_tokens"))],
+            ["extract: cost (USD)", _fmt(extraction.get("cost_usd"), 6)],
+            ["extract: resumes served from cache", _fmt(extraction.get("cached_resumes"))],
         ]
     if indexing:
         rows += [
-            ["index: thời gian (giây)", _fmt(indexing.get("seconds"), 2)],
-            ["index: resume / chunk", f"{_fmt(indexing.get('resumes'))} / "
-                                      f"{_fmt(indexing.get('chunks'))}"],
-            ["index: chi phí (USD)", _fmt(indexing.get("cost_usd"), 6)],
+            ["index: wall time (s)", _fmt(indexing.get("seconds"), 2)],
+            ["index: resumes / chunks", f"{_fmt(indexing.get('resumes'))} / "
+                                        f"{_fmt(indexing.get('chunks'))}"],
+            ["index: cost (USD)", _fmt(indexing.get("cost_usd"), 6)],
         ]
     if answering:
         rows += [
-            ["ask: số câu hỏi", _fmt(answering.get("questions"))],
-            ["ask: thời gian (giây)", _fmt(answering.get("seconds"), 2)],
-            ["ask: p50 / p95 mỗi câu (giây, chỉ lần gọi thật)",
+            ["ask: questions", _fmt(answering.get("questions"))],
+            ["ask: wall time (s)", _fmt(answering.get("seconds"), 2)],
+            ["ask: p50 / p95 per question (s, billed only)",
              f"{_fmt(answering.get('p50_seconds'), 2)} / "
              f"{_fmt(answering.get('p95_seconds'), 2)}"],
-            ["ask: số câu gọi API thật", _fmt(answering.get("billed_answers"))],
-            ["ask: token", _fmt(answering.get("total_tokens"))],
-            ["ask: token mỗi câu", _fmt(answering.get("tokens_per_question"), 1)],
-            ["ask: chi phí (USD)", _fmt(answering.get("cost_usd"), 6)],
-            ["ask: chi phí mỗi câu (USD)", _fmt(answering.get("cost_per_question_usd"), 6)],
-            ["ask: số câu trả lời từ cache", _fmt(answering.get("cached_answers"))],
+            ["ask: billed answers", _fmt(answering.get("billed_answers"))],
+            ["ask: tokens", _fmt(answering.get("total_tokens"))],
+            ["ask: tokens per question", _fmt(answering.get("tokens_per_question"), 1)],
+            ["ask: cost (USD)", _fmt(answering.get("cost_usd"), 6)],
+            ["ask: cost per question (USD)", _fmt(answering.get("cost_per_question_usd"), 6)],
+            ["ask: answers from cache", _fmt(answering.get("cached_answers"))],
         ]
     if not rows:
         lines.append(f"Chưa chạy: {performance.get('reason') or 'không có manifest'}.")
         lines.append("")
         return lines
-    return lines + _table(["giai đoạn", "giá trị"], rows) + [""]
+    return lines + _table(["stage", "value"], rows) + [""]
 
 
 def _ie_error_section(metrics: dict) -> list[str]:
@@ -249,9 +249,12 @@ def _ie_error_section(metrics: dict) -> list[str]:
     lines.append("Theo section: " + ", ".join(f"{name} {count}"
                                               for name, count in by_section.items()) + ".")
     lines.append("")
+    if len(items) > MAX_FAILURE_EXAMPLES:
+        lines.append(f"(hiển thị {MAX_FAILURE_EXAMPLES}/{len(items)} lỗi đầu tiên)")
+        lines.append("")
     for item in items[:MAX_FAILURE_EXAMPLES]:
         lines.append(f"- `{item.get('resume_id')}` {item.get('field')}: "
-                     f"{item.get('kind')} (gold {item.get('gold')!r}, "
+                     f"{item.get('kind')} (expected {item.get('expected')!r}, "
                      f"predicted {item.get('predicted')!r})")
     lines.append("")
     return lines
@@ -269,7 +272,7 @@ def _glossary() -> list[str]:
         "  thông tin không có trong resume) được loại khỏi đây và chấm ở phần từ chối.",
         "- **evidence coverage** là tỉ lệ quote gold có token nội dung xuất hiện trong",
         "  các chunk đã retrieve (ngưỡng nằm trong `config.yaml`).",
-        "- **answer F1 / tỉ lệ trả lời đúng** so câu trả lời với câu trả lời gold theo",
+        "- **answer F1 / answer correct rate** so câu trả lời với câu trả lời gold theo",
         "  từng token; đúng/sai dùng cùng một ngưỡng, và không có model nào đi chấm.",
         "  **answer token recall** cho biết câu trả lời dài vẫn phủ được bao nhiêu phần",
         "  của câu gold.",
@@ -277,8 +280,8 @@ def _glossary() -> list[str]:
         "  tập gold; **quote verbatim** kiểm tra quote thật sự nằm trên trang được",
         "  trích, **quote phủ bằng chứng vàng** kiểm tra quote đó có chứa nội dung của",
         "  quote gold hay không.",
-        "- **từ chối đúng** = từ chối khi câu gold không trả lời được;",
-        "  **từ chối sai** = từ chối khi thông tin có trong resume.",
+        "- **refusal correct rate** = từ chối khi câu gold không trả lời được;",
+        "  **refusal false rate** = từ chối khi thông tin có trong resume.",
         "- Các metric không tính được sẽ là `null` / `not_run` kèm lý do, không bao giờ",
         "  được điền bằng số 0.",
         "",
