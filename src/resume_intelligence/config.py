@@ -18,6 +18,7 @@ DEFAULT_CONFIG = REPO_ROOT / "config.yaml"
 DEFAULT_ENV = REPO_ROOT / ".env"
 
 PROVIDERS = ("deepseek",)
+RETRIEVAL_MODES = ("bm25", "dense", "hybrid")
 
 
 # --------------------------------------------------------------------------- #
@@ -173,13 +174,38 @@ class EvaluationSettings:
 
 
 @dataclass(frozen=True)
+class EmbeddingSettings:
+    """Local text-embedding model for dense retrieval (ONNX runtime, no torch).
+
+    The model id and its revision are pinned: the same two strings must produce
+    the same vectors, and a change of either invalidates the dense index.
+    """
+
+    model: str = "BAAI/bge-small-en-v1.5"
+    revision: str = ""
+    onnx_file: str = "onnx/model.onnx"
+    tokenizer_file: str = "tokenizer.json"
+    dim: int = 384
+    max_tokens: int = 512
+    batch_size: int = 16
+    local_dir: str | None = None   # pre-downloaded copy; empty = fetch from the hub
+
+    @property
+    def identity(self) -> str:
+        return f"{self.model}@{self.revision or 'main'}"
+
+
+@dataclass(frozen=True)
 class RAGSettings:
-    """Chunking and retrieval knobs; retrieval is BM25 (no embedding model)."""
+    """Chunking and retrieval knobs: BM25 by default, dense/hybrid as experiments."""
 
     window_blocks: int = 6        # consecutive blocks per chunk, in reading order
     overlap_blocks: int = 1       # blocks shared with the next chunk
     top_pages: int = 6            # pages retrieved per question
     max_context_chars: int = 15000  # context budget handed to the model
+    retrieval: str = "bm25"       # bm25 | dense | hybrid
+    rrf_k: int = 60               # Reciprocal Rank Fusion constant (hybrid only)
+    embedding: EmbeddingSettings = field(default_factory=EmbeddingSettings)
 
 
 @dataclass(frozen=True)
@@ -326,11 +352,25 @@ def load_settings(path: Path | None = None) -> Settings:
     )
 
     rag_raw = _section(raw, "rag")
+    embedding_raw = _section(rag_raw, "embedding")
+    embedding = EmbeddingSettings(
+        model=str(embedding_raw.get("model", "BAAI/bge-small-en-v1.5")),
+        revision=str(embedding_raw.get("revision", "")),
+        onnx_file=str(embedding_raw.get("onnx_file", "onnx/model.onnx")),
+        tokenizer_file=str(embedding_raw.get("tokenizer_file", "tokenizer.json")),
+        dim=int(embedding_raw.get("dim", 384)),
+        max_tokens=int(embedding_raw.get("max_tokens", 512)),
+        batch_size=int(embedding_raw.get("batch_size", 16)),
+        local_dir=(str(embedding_raw["local_dir"]) if embedding_raw.get("local_dir") else None),
+    )
     rag = RAGSettings(
         window_blocks=int(rag_raw.get("window_blocks", 6)),
         overlap_blocks=int(rag_raw.get("overlap_blocks", 1)),
         top_pages=int(rag_raw.get("top_pages", 6)),
         max_context_chars=int(rag_raw.get("max_context_chars", 15000)),
+        retrieval=str(rag_raw.get("retrieval", "bm25")).strip().lower(),
+        rrf_k=int((rag_raw.get("hybrid") or {}).get("rrf_k", 60)),
+        embedding=embedding,
     )
     if rag.window_blocks < 1:
         raise ConfigurationError("rag.window_blocks must be at least 1")
@@ -340,6 +380,15 @@ def load_settings(path: Path | None = None) -> Settings:
         raise ConfigurationError("rag.top_pages must be at least 1")
     if rag.max_context_chars < 1:
         raise ConfigurationError("rag.max_context_chars must be at least 1")
+    if rag.retrieval not in RETRIEVAL_MODES:
+        raise ConfigurationError(
+            f"rag.retrieval {rag.retrieval!r} is not supported "
+            f"(use one of {', '.join(RETRIEVAL_MODES)})"
+        )
+    if rag.rrf_k < 1:
+        raise ConfigurationError("rag.hybrid.rrf_k must be at least 1")
+    if embedding.dim < 1 or embedding.max_tokens < 1 or embedding.batch_size < 1:
+        raise ConfigurationError("rag.embedding dim/max_tokens/batch_size must be positive")
 
     log_raw = _section(raw, "logging")
     logging = LoggingSettings(level=str(log_raw.get("level", "INFO")).upper())
@@ -380,6 +429,8 @@ __all__ = [
     "DEFAULT_CONFIG",
     "PROVIDERS",
     "REPO_ROOT",
+    "RETRIEVAL_MODES",
+    "EmbeddingSettings",
     "EvaluationSettings",
     "LLMSettings",
     "LayoutSettings",

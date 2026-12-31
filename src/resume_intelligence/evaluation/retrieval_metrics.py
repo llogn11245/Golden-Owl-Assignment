@@ -43,6 +43,8 @@ def _not_run(reason: str, *, excluded: list[str] | None = None,
         "recall_at_k": {str(k): None for k in (1, 3, 5, 10)},
         "mrr": None,
         "evidence_coverage": None,
+        "multi_candidate": {"questions": [], "count": 0, "recall_at_k": {},
+                            "evidence_coverage": None},
         "per_question": [],
     }
 
@@ -115,6 +117,7 @@ def score_retrieval(questions: list[dict], retrieval_rows: list[dict],
                   else "no gold question needed retrieval (every citation has quote: null)")
         return _not_run(reason, excluded=excluded, missing=missing)
 
+    multi = _multi_candidate(per_question)
     return {
         "status": STATUS_OK,
         "reason": "",
@@ -129,10 +132,38 @@ def score_retrieval(questions: list[dict], retrieval_rows: list[dict],
         "mrr": round(sum(reciprocal_ranks) / scored, 4),
         "evidence_coverage": round(sum(coverages) / scored, 4),
         "evidence_coverage_threshold": settings.quote_coverage_threshold,
+        "multi_candidate": multi,
         "per_question": per_question,
         "note": ("Page-level relevance: a hit is the gold (resume, page). Questions "
                  "whose gold citations all carry `quote: null` ask about absent "
                  "information and are excluded here; they are scored under refusal."),
+    }
+
+
+def _multi_candidate(per_question: list[dict]) -> dict:
+    """The same recall, restricted to questions whose evidence spans candidates.
+
+    A question with gold pages in more than one resume asks for an exhaustive
+    answer, so it is where a ranker that returns near-duplicate pages loses the
+    most. Reported separately because averaging it into the overall recall hides
+    it: there are only a handful of such questions.
+    """
+    subset = [row for row in per_question
+              if len({page.split(":")[0] for page in row.get("gold_pages") or []}) > 1]
+    if not subset:
+        return {"questions": [], "count": 0, "recall_at_k": {}, "evidence_coverage": None}
+    keys = sorted({key for row in subset for key in (row.get("recall") or {})},
+                  key=int)
+    return {
+        "questions": [row["id"] for row in subset],
+        "count": len(subset),
+        "recall_at_k": {
+            key: round(sum((row.get("recall") or {}).get(key, 0.0) for row in subset)
+                       / len(subset), 4)
+            for key in keys
+        },
+        "evidence_coverage": round(sum(row.get("evidence_coverage", 0.0)
+                                       for row in subset) / len(subset), 4),
     }
 
 

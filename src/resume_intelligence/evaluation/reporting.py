@@ -87,6 +87,8 @@ def _headline_section(metrics: dict) -> list[str]:
         ["IE macro F1", _fmt(overall.get("macro_f1"))],
         ["Retrieval Recall@5", _fmt((retrieval.get("recall_at_k") or {}).get("5"))],
         ["Retrieval MRR", _fmt(retrieval.get("mrr"))],
+        ["Multi-candidate Recall@5",
+         _fmt(((retrieval.get("multi_candidate") or {}).get("recall_at_k") or {}).get("5"))],
         ["QA answer F1", _fmt(qa.get("answer_f1"))],
         ["QA answer correct rate", _fmt(qa.get("answer_correct_rate"))],
         ["Citation page F1", _fmt(citation.get("page_f1"))],
@@ -130,6 +132,13 @@ def _retrieval_section(metrics: dict) -> list[str]:
     rows = [[f"Recall@{k}", _fmt(value)] for k, value in recall.items()]
     rows.append(["MRR", _fmt(retrieval.get("mrr"))])
     rows.append(["evidence coverage", _fmt(retrieval.get("evidence_coverage"))])
+    multi = retrieval.get("multi_candidate") or {}
+    if multi.get("count"):
+        rows.append(["multi-candidate questions", _fmt(multi.get("count"))])
+        for k, value in (multi.get("recall_at_k") or {}).items():
+            rows.append([f"multi-candidate Recall@{k}", _fmt(value)])
+        rows.append(["multi-candidate evidence coverage",
+                     _fmt(multi.get("evidence_coverage"))])
     rows.append(["scored questions", _fmt(retrieval.get("scored_questions"))])
     rows.append(["excluded (no quotable evidence)",
                  _fmt(len(retrieval.get("excluded_questions") or []))])

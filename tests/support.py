@@ -45,9 +45,15 @@ SYNTHETIC_RESUME = {
 
 
 def make_settings(tmp_dir: Path) -> Settings:
-    """Repo config with all generated files redirected into `tmp_dir`."""
+    """Repo config with all generated files redirected into `tmp_dir`.
+
+    Retrieval is pinned to the BM25 baseline here: these are unit tests of the
+    pipeline wiring, and they must not change behaviour when `config.yaml` is
+    switched to an experiment mode that needs a dense index.
+    """
     settings = load_settings()
-    return replace(settings, paths=settings.paths.for_output(tmp_dir))
+    rag = replace(settings.rag, retrieval="bm25")
+    return replace(settings, paths=settings.paths.for_output(tmp_dir), rag=rag)
 
 
 def find_source(input_type: str):

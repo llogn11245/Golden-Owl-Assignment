@@ -119,6 +119,12 @@ def cmd_index(args, settings) -> int:
     print(f"  roster {report.roster_entries} candidate(s) from {settings.paths.extracted}")
     print(f"  wall {report.seconds:.1f}s | fingerprint {report.fingerprint}"
           f"{' | reused existing index' if report.cached else ''}")
+    if report.embedding:
+        embedding = report.embedding
+        print(f"  dense {embedding['vectors']} vector(s) dim {embedding['dim']} "
+              f"{embedding['model']}@{embedding['revision']} "
+              f"{'reused' if embedding['reused'] else 'built'} "
+              f"in {embedding['seconds']}s")
     print(f"  cost USD {report.to_dict()['run']['cost_usd']:.4f} | "
           f"{report.to_dict()['run']['cost_basis']}")
     if report.failures:
@@ -150,6 +156,10 @@ def cmd_ask(args, settings) -> int:
     cost = "n/a" if report.cost_usd is None else f"{report.cost_usd:.4f}"
     print(f"  tokens {report.total_tokens} | cost USD {cost}"
           f" | cached {report.cached_answers}")
+    stats = report.retrieval_stats or {}
+    print(f"  retrieval pages delivered {stats.get('pages_delivered', 0)}"
+          f" | dropped by context budget {stats.get('pages_dropped', 0)}"
+          f" ({stats.get('questions_with_dropped_pages', 0)} question(s))")
     print(f"  retrieval sidecar {report.retrieval_path}")
     if report.failures:
         print(f"  {len(report.failures)} question(s) failed:")

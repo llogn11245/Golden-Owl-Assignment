@@ -90,5 +90,97 @@ class IndexTest(unittest.TestCase):
         self.assertGreater(report.chunks, 0)
 
 
+class DenseIndexBuildTest(unittest.TestCase):
+    """Dense index: built beside the BM25 one, reused, and rebuilt when stale."""
+
+    def setUp(self):
+        from dataclasses import replace
+
+        from tests.support import find_source
+
+        self.directory = tempfile.TemporaryDirectory()
+        self.addCleanup(self.directory.cleanup)
+        self.root = Path(self.directory.name)
+        if find_source("text_pdf") is None:
+            self.skipTest("dataset/resumes with a text PDF is required")
+        self.input = self.root / "input"
+        copy_text_pdf(self.input, "cv_test")
+        base = make_settings(self.root / "out")
+        embedding = replace(base.rag.embedding, model="stub-model", revision="rev1", dim=8)
+        self.settings = replace(base, rag=replace(base.rag, retrieval="dense",
+                                                  embedding=embedding))
+
+    def embedder(self, model: str = "stub-model", revision: str = "rev1", dim: int = 8):
+        """Duck-typed stand-in for `EmbeddingModel`: no download, exact rows."""
+        import numpy as np
+
+        class Stub:
+            def __init__(self):
+                self.settings = type("S", (), {"model": model, "revision": revision})()
+                self.dim = dim
+                self.calls = 0
+
+            def encode_chunks(self, chunks):
+                self.calls += 1
+                rows = []
+                for index, _ in enumerate(chunks):
+                    row = np.zeros(dim, dtype=np.float32)
+                    row[index % dim] = 1.0
+                    rows.append(row)
+                return np.asarray(rows, dtype=np.float32)
+
+            def describe(self):
+                return {"model": model, "revision": revision, "dim": dim,
+                        "pooling": "cls", "normalized": True, "max_tokens": 512}
+
+        return Stub()
+
+    def test_dense_index_is_written_and_reused(self):
+        from resume_intelligence.rag.dense import DENSE_FILE, DenseIndex
+
+        stub = self.embedder()
+        first = run_index(self.input, self.settings, embedder=stub)
+        path = self.settings.paths.index / DENSE_FILE
+        self.assertTrue(path.is_file())
+        self.assertFalse(first.embedding["reused"])
+        self.assertEqual(first.embedding["model"], "stub-model")
+        self.assertEqual(stub.calls, 1)
+
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(len(payload["chunk_ids"]), first.chunks)
+        self.assertEqual(payload["dim"], 8)
+
+        second = run_index(self.input, self.settings, embedder=stub)
+        self.assertTrue(second.embedding["reused"])
+        self.assertEqual(stub.calls, 1)
+
+        manifest = json.loads(
+            (self.settings.paths.index / "_manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["run"]["retrieval"], "dense")
+        self.assertEqual(manifest["run"]["embedding"]["model"], "stub-model")
+
+        reloaded = DenseIndex.from_dict(json.loads(path.read_text(encoding="utf-8")))
+        self.assertEqual(len(reloaded.chunk_ids), first.chunks)
+
+    def test_changed_model_identity_rebuilds_the_vectors(self):
+        from dataclasses import replace
+
+        run_index(self.input, self.settings, embedder=self.embedder())
+        other = self.embedder(model="other-model", revision="rev9")
+        embedding = replace(self.settings.rag.embedding, model="other-model", revision="rev9")
+        settings = replace(self.settings, rag=replace(self.settings.rag, embedding=embedding))
+        report = run_index(self.input, settings, embedder=other)
+        self.assertFalse(report.embedding["reused"])
+        self.assertEqual(report.embedding["model"], "other-model")
+        self.assertEqual(other.calls, 1)
+
+    def test_refresh_rebuilds_even_when_the_model_is_unchanged(self):
+        run_index(self.input, self.settings, embedder=self.embedder())
+        stub = self.embedder()
+        report = run_index(self.input, self.settings, embedder=stub, refresh=True)
+        self.assertFalse(report.embedding["reused"])
+        self.assertEqual(stub.calls, 1)
+
+
 if __name__ == "__main__":
     unittest.main()

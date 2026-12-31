@@ -53,6 +53,8 @@ class AskReport:
     manifest_path: str = ""
     failures: list[str] = field(default_factory=list)
     per_question: list[dict] = field(default_factory=list)
+    retrieval: dict = field(default_factory=dict)
+    retrieval_stats: dict = field(default_factory=dict)
 
     @property
     def total_tokens(self) -> int:
@@ -81,6 +83,8 @@ class AskReport:
                 "cached_answers": self.cached_answers,
             },
             "per_question": self.per_question,
+            "retrieval": self.retrieval,
+            "retrieval_stats": self.retrieval_stats,
             "counts": {
                 "questions": self.questions,
                 "answered": self.answered,
@@ -152,6 +156,9 @@ def run_ask(questions_path: Path, output_path: Path, settings: Settings, *,
 
     rows: list[dict] = []
     retrieval_rows: list[dict] = []
+    pages_delivered = 0
+    pages_dropped = 0
+    questions_with_dropped_pages = 0
     for item in questions:
         try:
             result = engine.answer(item["id"], item["question"])
@@ -174,7 +181,12 @@ def run_ask(questions_path: Path, output_path: Path, settings: Settings, *,
             "pages": result.retrieved_pages,
             "chunks": [chunk_id for page in result.retrieved_pages
                        for chunk_id in page["chunk_ids"]],
+            "retrieved_pages": result.retrieved_page_count,
+            "dropped_pages": result.dropped_pages,
         })
+        pages_delivered += len(result.retrieved_pages)
+        pages_dropped += len(result.dropped_pages)
+        questions_with_dropped_pages += 1 if result.dropped_pages else 0
         report.per_question.append({
             "id": result.question_id,
             "status": result.status,
@@ -186,6 +198,18 @@ def run_ask(questions_path: Path, output_path: Path, settings: Settings, *,
         _tally(report, result)
 
     report.seconds = time.monotonic() - started
+    report.retrieval = {
+        "top_pages": settings.rag.top_pages,
+        "max_context_chars": settings.rag.max_context_chars,
+        "window_blocks": settings.rag.window_blocks,
+        "overlap_blocks": settings.rag.overlap_blocks,
+        **engine.retriever.describe(),
+    }
+    report.retrieval_stats = {
+        "pages_delivered": pages_delivered,
+        "pages_dropped": pages_dropped,
+        "questions_with_dropped_pages": questions_with_dropped_pages,
+    }
     write_jsonl(Path(output_path), rows)
     write_jsonl(sidecar_path(Path(output_path)), retrieval_rows)
     write_json(manifest_path(Path(output_path)), report.to_dict())

@@ -18,9 +18,11 @@ out/cache/*
 out/metrics/*
 out/answers/*
 out/index/*
+out/experiments/*
 logs/*.log
 !out/extracted/.gitkeep
 !out/intermediate/.gitkeep
 !out/cache/.gitkeep
 !out/metrics/.gitkeep
 !logs/.gitkeep
+HANDOFF.md

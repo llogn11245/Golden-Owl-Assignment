@@ -109,5 +109,26 @@ class RecallTest(unittest.TestCase):
         self.assertIsNone(metrics["recall_at_k"]["1"])
 
 
+class MultiCandidateTest(unittest.TestCase):
+    def test_only_questions_spanning_resumes_are_averaged(self):
+        cross = {"id": "qa_010", "citations": [
+            {"resume_id": "cv_a", "page": 1, "quote": "one"},
+            {"resume_id": "cv_b", "page": 1, "quote": "two"},
+        ]}
+        rows = [row([("cv_a", 1)], question_id="qa_001"),
+                row([("cv_a", 1), ("cv_x", 1)], question_id="qa_010")]
+        metrics = score_retrieval([QUESTION, cross], rows, EvaluationSettings())
+        multi = metrics["multi_candidate"]
+        self.assertEqual(multi["questions"], ["qa_010"])
+        self.assertEqual(multi["count"], 1)
+        self.assertEqual(multi["recall_at_k"]["5"], 0.5)
+        self.assertEqual(metrics["recall_at_k"]["5"], 0.75)
+
+    def test_no_cross_candidate_question_reports_an_empty_subset(self):
+        metrics = score_retrieval([QUESTION], [row([("cv_a", 1)])], EvaluationSettings())
+        self.assertEqual(metrics["multi_candidate"]["count"], 0)
+        self.assertIsNone(metrics["multi_candidate"]["evidence_coverage"])
+
+
 if __name__ == "__main__":
     unittest.main()

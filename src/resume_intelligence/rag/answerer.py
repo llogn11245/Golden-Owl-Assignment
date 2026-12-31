@@ -129,7 +129,9 @@ class AnswerResult:
     status: str = "ok"                    # ok | uncited | invalid | failed
     errors: list[str] = field(default_factory=list)
     dropped_citations: list[str] = field(default_factory=list)
-    dropped_context: int = 0
+    dropped_context: int = 0              # chunks of pages cut by the context budget
+    retrieved_page_count: int = 0         # pages the retriever ranked for this question
+    dropped_pages: list[str] = field(default_factory=list)  # ranked but never shown
     attempts: int = 0
     seconds: float = 0.0
     prompt_tokens: int = 0
@@ -198,7 +200,7 @@ class Answerer:
         self.settings = settings
         self.builder = AnswerPromptBuilder(settings.paths.prompt_qa)
         self.client = client or LLMClient(settings.llm)
-        self.retriever = Retriever.load(settings.paths.index / INDEX_FILE)
+        self.retriever = Retriever.load(settings.paths.index / INDEX_FILE, settings)
         self.cache = AnswerCache(
             None if refresh else settings.paths.qa_cache,
             model=self.client.model,
@@ -228,6 +230,9 @@ class Answerer:
             question=question,
             retrieved_pages=[group.to_dict() for group in used_groups],
             dropped_context=dropped_context,
+            retrieved_page_count=len(groups),
+            dropped_pages=[f"{group.resume_id}:p{group.page}"
+                           for group in groups[len(used_groups):]],
             model=self.client.model,
             prompt_version=self.builder.version,
         )

@@ -65,6 +65,19 @@ class AnswererTest(unittest.TestCase):
         }])
         self.assertEqual(set(result.to_row()), {"id", "answer", "citations", "answerable"})
 
+    def test_context_budget_records_the_pages_it_dropped(self):
+        from dataclasses import replace
+
+        settings = replace(self.settings, rag=replace(
+            self.settings.rag, top_pages=2, max_context_chars=40))
+        client = FakeLLM([{"answerable": True, "answer": "Ann Lee.",
+                           "citations": ["cv_a-p01-b000-003"]}])
+        result = Answerer(settings, client=client).answer("qa_001", "Ann Lee Snowflake")
+        self.assertEqual(result.retrieved_page_count, 2)
+        self.assertEqual(len(result.retrieved_pages), 1)
+        self.assertEqual(result.dropped_pages, ["cv_b:p1"])
+        self.assertGreater(result.dropped_context, 0)
+
     def test_invented_chunk_id_is_dropped(self):
         answerer, _ = self.answerer([{
             "answerable": True,
@@ -175,12 +188,17 @@ class AskPipelineTest(unittest.TestCase):
         self.assertEqual(set(retrieval[0]["pages"][0]),
                          {"resume_id", "page", "score", "chunk_ids"})
         self.assertTrue(retrieval[0]["chunks"])
+        self.assertGreaterEqual(retrieval[0]["retrieved_pages"], len(retrieval[0]["pages"]))
+        self.assertIsInstance(retrieval[0]["dropped_pages"], list)
 
         manifest = json.loads((self.root / "answers.manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["counts"]["questions"], 2)
         self.assertEqual(manifest["run"]["model"], "fake-model")
         self.assertEqual(manifest["run"]["index_fingerprint"], "cafebabe")
         self.assertEqual(manifest["usage"]["total_tokens"], 300)
+        self.assertEqual(manifest["retrieval"]["top_pages"], self.settings.rag.top_pages)
+        self.assertEqual(manifest["retrieval"]["index_fingerprint"], "cafebabe")
+        self.assertEqual(manifest["retrieval_stats"]["pages_delivered"], 2)
 
     def test_one_failing_question_keeps_the_others(self):
         class FlakyAnswerer:

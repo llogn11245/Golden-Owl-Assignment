@@ -18,6 +18,8 @@ from resume_intelligence.config import Settings
 from resume_intelligence.ingestion import ResumeSource, discover, ingest
 from resume_intelligence.rag.bm25 import BM25_VERSION, BM25Index
 from resume_intelligence.rag.chunker import CHUNKER_VERSION, Chunk, chunk_document
+from resume_intelligence.rag.dense import DENSE_FILE, DENSE_VERSION, DenseIndex
+from resume_intelligence.rag.embedder import EmbeddingModel
 from resume_intelligence.utils import get_logger, read_json, write_json
 
 LOGGER = get_logger("rag.index")
@@ -39,6 +41,8 @@ class IndexReport:
     chunks: int = 0
     roster_entries: int = 0
     fingerprint: str = ""
+    retrieval: str = "bm25"
+    embedding: dict = field(default_factory=dict)
     failures: list[str] = field(default_factory=list)
 
     def to_dict(self) -> dict:
@@ -54,6 +58,8 @@ class IndexReport:
                 "input_dir": self.input_dir,
                 "index_path": self.index_path,
                 "corpus_fingerprint": self.fingerprint,
+                "retrieval": self.retrieval,
+                "embedding": self.embedding or None,
                 "cost_usd": 0.0,
                 "cost_basis": "indexing is local: no model call, no OCR when the page cache is warm",
             },
@@ -150,7 +156,49 @@ def _reusable(index_path: Path, fingerprint: str) -> bool:
             and str(payload.get("fingerprint", "")) == fingerprint)
 
 
-def run_index(input_dir: Path, settings: Settings, *, refresh: bool = False) -> IndexReport:
+def _dense_index(chunk_objects: list[Chunk], settings: Settings, *,
+                 refresh: bool, embedder: EmbeddingModel | None = None
+                 ) -> tuple[DenseIndex, dict]:
+    """Embed the chunks once; reuse the vector file while corpus and model match.
+
+    The dense index *is* the embedding cache: it is keyed by the pinned model
+    identity and the exact chunk-id list, so a rebuild only happens when the text
+    or the model changed.
+    """
+    path = settings.paths.index / DENSE_FILE
+    embedder = embedder or EmbeddingModel(settings.rag.embedding, settings.paths.cache)
+    existing: DenseIndex | None = None
+    if not refresh and path.is_file():
+        try:
+            candidate = DenseIndex.from_dict(read_json(path))
+        except ValueError as exc:
+            LOGGER.warning("ignoring unusable dense index %s (%s)", path, exc)
+        else:
+            reason = candidate.matches(chunk_objects, settings.rag.embedding)
+            if reason:
+                LOGGER.info("dense index will be rebuilt: %s", reason)
+            else:
+                existing = candidate
+
+    started = time.monotonic()
+    if existing is None:
+        dense = DenseIndex.build(chunk_objects, embedder)
+        write_json(path, dense.to_dict())
+    else:
+        dense = existing
+    info = {
+        **embedder.describe(),
+        "vectors": len(dense.chunk_ids),
+        "dense_version": DENSE_VERSION,
+        "seconds": round(time.monotonic() - started, 2),
+        "reused": existing is not None,
+        "path": str(path),
+    }
+    return dense, info
+
+
+def run_index(input_dir: Path, settings: Settings, *, refresh: bool = False,
+              embedder: EmbeddingModel | None = None) -> IndexReport:
     """Ingest the corpus (page cache first), chunk it and write the index."""
     started = time.monotonic()
     skipped: list[str] = []
@@ -165,6 +213,7 @@ def run_index(input_dir: Path, settings: Settings, *, refresh: bool = False) -> 
         manifest_path=str(manifest_path),
         built_at=time.strftime("%Y-%m-%dT%H:%M:%S"),
         fingerprint=fingerprint,
+        retrieval=settings.rag.retrieval,
         failures=list(skipped),
     )
 
@@ -190,6 +239,11 @@ def run_index(input_dir: Path, settings: Settings, *, refresh: bool = False) -> 
                             (Chunk.from_dict(item) for item in payload["chunks"])})
         report.chunks = len(payload["chunks"])
         report.roster_entries = len(payload["roster"])
+
+    if settings.rag.retrieval in ("dense", "hybrid"):
+        chunk_objects = [Chunk.from_dict(item) for item in payload.get("chunks", [])]
+        _, report.embedding = _dense_index(chunk_objects, settings, refresh=refresh,
+                                           embedder=embedder)
 
     report.seconds = time.monotonic() - started
     write_json(manifest_path, report.to_dict())
