@@ -1,0 +1,10 @@
+# Build context excludes everything a run produces or a machine owns; the image
+# only needs code, prompts, schema, config, dataset and labels.
+.env
+venv/
+.git/
+.vscode/
+__pycache__/
+*.py[cod]
+out/
+logs/
