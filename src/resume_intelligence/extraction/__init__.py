@@ -14,7 +14,7 @@ from .information_extractor import (
 )
 from .llm_client import LLMClient, LLMResponse, estimate_cost, is_off_peak
 from .output_parser import parse_json_object, parse_or_raise
-from .prompt_builder import Prompt, PromptBuilder, parse_sections, to_gemini_schema
+from .prompt_builder import Prompt, PromptBuilder, parse_sections
 from .schema_validator import load_schema, normalize, validate, validate_and_normalize
 
 __all__ = [
@@ -34,7 +34,6 @@ __all__ = [
     "parse_json_object",
     "parse_or_raise",
     "parse_sections",
-    "to_gemini_schema",
     "validate",
     "validate_and_normalize",
 ]

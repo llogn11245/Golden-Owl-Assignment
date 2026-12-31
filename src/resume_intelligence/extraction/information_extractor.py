@@ -1,6 +1,6 @@
 """One resume in, one schema-valid object out.
 
-Flow: prompt -> Gemini -> JSON parse -> normalize + validate -> (one repair call
+Flow: prompt -> DeepSeek -> JSON parse -> normalize + validate -> (one repair call
 if needed) -> validated resume. Answers are cached per (resume, model, prompt
 version) so iterating on evaluation never re-bills the API.
 """
@@ -126,7 +126,6 @@ class InformationExtractor:
         response = self.client.generate(
             system_instruction=prompt.system,
             prompt=prompt.user,
-            response_schema=self.builder.response_schema(),
         )
         self.cache.put(key, response)
         return response

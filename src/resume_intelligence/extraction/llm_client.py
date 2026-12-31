@@ -7,10 +7,8 @@ usage reporting); the policy lives here:
 * calls are spaced by `llm.min_interval_s`;
 * 408/429/5xx are retried with exponential backoff, 401/403 means a bad key
   (exit code 2);
-* DeepSeek runs in JSON mode with thinking disabled, and the schema is enforced
-  by `schema_validator` after the call;
-* Gemini can enforce `responseSchema`; if the API rejects it, the request is
-  retried once with JSON mime type only and the degradation is recorded;
+* DeepSeek runs in JSON mode with thinking disabled; the schema travels in the
+  prompt and is enforced by `schema_validator` after the call;
 * temperature 0 + fixed seed keep runs reproducible;
 * each call's tokens are priced with `llm.pricing` (peak/off-peak, cache-hit and
   cache-miss rates) so `metrics.json`/`_manifest.json` report a real USD figure.
@@ -76,7 +74,7 @@ def estimate_cost(pricing: PricingSettings, prompt_tokens: int, output_tokens: i
 
 
 def _status_of(exc: BaseException) -> int | None:
-    """Best-effort HTTP status from an OpenAI- or Google-style exception."""
+    """Best-effort HTTP status from a transport exception."""
     for attribute in ("status_code", "http_status"):
         value = getattr(exc, attribute, None)
         if isinstance(value, int):
@@ -110,11 +108,9 @@ def _read_usage(message: Any) -> tuple[int, int, int, int]:
         meta = getattr(message, "response_metadata", None) or {}
         raw = meta.get("usage_metadata") if isinstance(meta, dict) else None
         if isinstance(raw, dict):
-            prompt = int(raw.get("prompt_token_count") or raw.get("promptTokenCount")
-                         or raw.get("prompt_tokens") or 0)
-            output = int(raw.get("candidates_token_count") or raw.get("candidatesTokenCount")
-                         or raw.get("completion_tokens") or 0)
-            thoughts = int(raw.get("thoughts_token_count") or raw.get("thoughtsTokenCount") or 0)
+            prompt = int(raw.get("prompt_tokens") or raw.get("prompt_token_count") or 0)
+            output = int(raw.get("completion_tokens") or raw.get("candidates_token_count") or 0)
+            thoughts = int(raw.get("thoughts_token_count") or 0)
             cache_hit = int(raw.get("prompt_cache_hit_tokens") or 0)
     return prompt, output, thoughts, cache_hit
 
@@ -128,7 +124,7 @@ def _text_of(message: Any) -> str:
         for part in content:
             if isinstance(part, str):
                 parts.append(part)
-            elif isinstance(part, dict) and part.get("type") in {"text", None}:
+            elif isinstance(part, dict) and part.get("type") == "text":
                 parts.append(str(part.get("text", "")))
         return "".join(parts)
     return str(content)
@@ -141,47 +137,26 @@ class LLMClient:
         self.settings = settings
         self.provider = settings.provider
         self.model = settings.model.strip()
-        self.degradations: list[str] = []
         self._llm: Any = None
-        self._schema_disabled = self.provider == "deepseek" or settings.response_format == "json"
         self._last_call = 0.0
 
     # -- construction ------------------------------------------------------ #
     def _build(self):
-        if self.provider == "deepseek":
-            from langchain_deepseek import ChatDeepSeek
+        from langchain_deepseek import ChatDeepSeek
 
-            kwargs: dict[str, Any] = {
-                "model": self.model,
-                "api_key": api_key(self.settings),
-                "temperature": self.settings.temperature,
-                "max_tokens": self.settings.max_output_tokens,
-                "timeout": self.settings.timeout_s,
-                "max_retries": 0,               # retries are handled here
-            }
-            if self.settings.seed is not None:
-                kwargs["seed"] = self.settings.seed
-            if self.settings.thinking == "disabled":
-                kwargs["extra_body"] = {"thinking": {"type": "disabled"}}
-            return ChatDeepSeek(**kwargs)
-
-        from langchain_google_genai import ChatGoogleGenerativeAI
-
-        kwargs = {
+        kwargs: dict[str, Any] = {
             "model": self.model,
-            "google_api_key": api_key(self.settings),
+            "api_key": api_key(self.settings),
             "temperature": self.settings.temperature,
-            "max_output_tokens": self.settings.max_output_tokens,
-            "retries": 0,
-            "request_timeout": self.settings.timeout_s,
+            "max_tokens": self.settings.max_output_tokens,
+            "timeout": self.settings.timeout_s,
+            "max_retries": 0,                   # retries are handled here
         }
         if self.settings.seed is not None:
             kwargs["seed"] = self.settings.seed
         if self.settings.thinking == "disabled":
-            kwargs["thinking_budget"] = 0
-        if not self._schema_disabled:
-            kwargs["response_mime_type"] = "application/json"
-        return ChatGoogleGenerativeAI(**kwargs)
+            kwargs["extra_body"] = {"thinking": {"type": "disabled"}}
+        return ChatDeepSeek(**kwargs)
 
     @property
     def llm(self):
@@ -192,9 +167,7 @@ class LLMClient:
     # -- verification ------------------------------------------------------ #
     def available_models(self) -> list[str]:
         """Model tags this key can call (used to explain a bad tag)."""
-        if self.provider == "deepseek":
-            return self._deepseek_models()
-        return self._gemini_models()
+        return self._deepseek_models()
 
     def _deepseek_models(self) -> list[str]:
         import requests
@@ -223,22 +196,6 @@ class LLMClient:
             raise ConfigurationError("DeepSeek returned no model for this key")
         return sorted(set(names))
 
-    def _gemini_models(self) -> list[str]:
-        from google import genai
-
-        client = genai.Client(api_key=api_key(self.settings))
-        names: list[str] = []
-        for model in client.models.list():
-            actions = getattr(model, "supported_actions", None) or []
-            if actions and "generateContent" not in actions:
-                continue
-            name = str(getattr(model, "name", "")).split("/")[-1]
-            if name:
-                names.append(name)
-        if not names:
-            raise ConfigurationError("this API key cannot see any text model")
-        return sorted(set(names))
-
     def verify_model(self) -> str:
         available = self.available_models()
         if self.model in available:
@@ -261,8 +218,7 @@ class LLMClient:
     def _backoff(self, attempt: int) -> float:
         return min(2 ** (attempt + 1), 60)
 
-    def generate(self, system_instruction: str, prompt: str,
-                 response_schema: dict | None = None) -> LLMResponse:
+    def generate(self, system_instruction: str, prompt: str) -> LLMResponse:
         from langchain_core.messages import HumanMessage, SystemMessage
 
         messages = [SystemMessage(content=system_instruction), HumanMessage(content=prompt)]
@@ -271,11 +227,11 @@ class LLMClient:
 
         for attempt in range(attempts):
             self._wait_for_slot()
-            llm = self._bind(response_schema)
+            llm = self._bind()
             started = time.monotonic()
             try:
                 message = llm.invoke(messages)
-            except Exception as exc:  # transport, quota, schema rejection
+            except Exception as exc:  # transport, quota
                 self._last_call = time.monotonic()
                 last_error = exc
                 status = _status_of(exc)
@@ -285,8 +241,6 @@ class LLMClient:
                                    self.provider, status, attempt + 1, attempts, delay)
                     if attempt + 1 < attempts:
                         time.sleep(delay)
-                    continue
-                if status == 400 and self._downgrade(str(exc)):
                     continue
                 if status in {401, 403}:
                     raise ConfigurationError(
@@ -315,37 +269,9 @@ class LLMClient:
             f"{type(last_error).__name__}: {last_error}"
         )
 
-    def _bind(self, response_schema: dict | None):
-        llm = self.llm
-        if self.provider == "deepseek":
-            # JSON mode; the schema travels in the prompt and is enforced after.
-            return llm.bind(response_format={"type": "json_object"})
-        if response_schema is not None and not self._schema_disabled:
-            return llm.bind(response_schema=response_schema,
-                            response_mime_type="application/json")
-        if not self._schema_disabled:
-            return llm.bind(response_mime_type="application/json")
-        return llm
-
-    def _downgrade(self, message: str) -> bool:
-        lowered = message.lower()
-        if self.provider == "gemini" and (("thinking" in lowered or "thought" in lowered)
-                                          and self.settings.thinking != "disabled"):
-            self.degradations.append("thinking disabled by the API")
-            self._llm = None
-            LOGGER.warning("model rejected thinking_budget; retrying without it")
-            return True
-        if self.provider == "gemini" and response_schema_rejected(lowered) and not self._schema_disabled:
-            self._schema_disabled = True
-            self.degradations.append("response_schema rejected: JSON mime type only")
-            LOGGER.warning("model rejected response_schema; retrying with JSON only")
-            return True
-        return False
-
-
-def response_schema_rejected(message: str) -> bool:
-    needle = ("response_schema", "responseschema", "response schema", "invalid json payload")
-    return any(token in message for token in needle)
+    def _bind(self):
+        # JSON mode; the schema travels in the prompt and is enforced after.
+        return self.llm.bind(response_format={"type": "json_object"})
 
 
 __all__ = [
@@ -353,5 +279,4 @@ __all__ = [
     "LLMResponse",
     "estimate_cost",
     "is_off_peak",
-    "response_schema_rejected",
 ]

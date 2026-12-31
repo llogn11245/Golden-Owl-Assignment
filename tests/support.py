@@ -79,8 +79,7 @@ class FakeLLM:
         answer = self.answers[min(self.calls, len(self.answers) - 1)]
         return answer if isinstance(answer, str) else json.dumps(answer)
 
-    def generate(self, system_instruction: str, prompt: str,
-                 response_schema: dict | None = None):
+    def generate(self, system_instruction: str, prompt: str):
         from resume_intelligence.extraction.llm_client import LLMResponse
 
         text = self._answer()

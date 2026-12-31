@@ -7,12 +7,14 @@ created lazily and reused for the whole run: model loading costs ~2s, inference
 Output is line level (`bbox`, `text`, `confidence`) in the coordinate space of
 the array that was passed in, so `layout_reconstructor` can reason about geometry
 without knowing which engine produced it.
+
+The ONNX weights ship inside the `rapidocr` wheel, so nothing is stored in the
+repository and `pip install -r requirements.txt` is enough to run OCR.
 """
 from __future__ import annotations
 
 import time
 from dataclasses import dataclass
-from pathlib import Path
 from typing import Any
 
 import numpy as np
@@ -24,11 +26,6 @@ from resume_intelligence.utils import get_logger
 LOGGER = get_logger("ingestion.ocr")
 
 ENGINE_NAME = "rapidocr/PP-OCRv6-small"
-EXPECTED_MODELS = (
-    "PP-OCRv6_det_small.onnx",
-    "PP-OCRv6_rec_small.onnx",
-    "ch_ppocr_mobile_v2.0_cls_mobile.onnx",
-)
 
 _engine: Any = None
 _engine_signature: tuple | None = None
@@ -56,23 +53,11 @@ class OCRResult:
     seconds: float
 
 
-def local_models(model_dir: Path | None) -> Path | None:
-    """Return `model_dir` when it holds the bundled model set, else None."""
-    if not model_dir:
-        return None
-    directory = Path(model_dir)
-    if not directory.is_dir():
-        return None
-    present = {path.name for path in directory.glob("*.onnx")}
-    return directory if set(EXPECTED_MODELS) <= present else None
-
-
-def get_engine(settings: OCRSettings, model_dir: Path | None = None):
+def get_engine(settings: OCRSettings):
     """Create (once) and return the shared RapidOCR engine."""
     global _engine, _engine_signature
 
-    directory = local_models(model_dir)
-    signature = (settings.text_score, settings.max_side_len, str(directory or ""))
+    signature = (settings.text_score, settings.max_side_len)
     if _engine is not None and _engine_signature == signature:
         return _engine
 
@@ -83,10 +68,6 @@ def get_engine(settings: OCRSettings, model_dir: Path | None = None):
         # default 2000 a 300-DPI page loses small glyphs ("CI/CD" reads "Cl/CD").
         "Global.max_side_len": settings.max_side_len,
     }
-    if directory is not None:
-        params["Global.model_root_dir"] = str(directory)
-        LOGGER.info("using local OCR models from %s", directory)
-
     try:
         from rapidocr import RapidOCR
 
@@ -99,16 +80,15 @@ def get_engine(settings: OCRSettings, model_dir: Path | None = None):
     return engine
 
 
-def warm_up(settings: OCRSettings, model_dir: Path | None = None) -> str:
+def warm_up(settings: OCRSettings) -> str:
     """Load the models (used by `selftest`); returns the engine description."""
-    get_engine(settings, model_dir)
+    get_engine(settings)
     return ENGINE_NAME
 
 
-def read(image: np.ndarray, settings: OCRSettings,
-         model_dir: Path | None = None) -> OCRResult:
+def read(image: np.ndarray, settings: OCRSettings) -> OCRResult:
     """OCR one prepared RGB image."""
-    engine = get_engine(settings, model_dir)
+    engine = get_engine(settings)
     height, width = image.shape[:2]
     started = time.monotonic()
     try:
@@ -140,11 +120,9 @@ def read(image: np.ndarray, settings: OCRSettings,
 
 __all__ = [
     "ENGINE_NAME",
-    "EXPECTED_MODELS",
     "OCRLine",
     "OCRResult",
     "get_engine",
-    "local_models",
     "read",
     "warm_up",
 ]

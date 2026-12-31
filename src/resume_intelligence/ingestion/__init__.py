@@ -189,7 +189,7 @@ def _pdf_pages(source: ResumeSource, settings: Settings) -> list[PageContent]:
     pages = []
     for index, image in enumerate(pdf_extractor.render_pages(path, settings.ocr.dpi)):
         prepared = image_preprocessor.prepare(image, settings.ocr)
-        result = ocr_engine.read(prepared, settings.ocr, settings.paths.ocr_models)
+        result = ocr_engine.read(prepared, settings.ocr)
         pages.append(build_page(
             number=index + 1, width=float(result.width), height=float(result.height),
             source=pdf_extractor.SOURCE_OCR,
@@ -203,7 +203,7 @@ def _image_pages(source: ResumeSource, settings: Settings) -> list[PageContent]:
     pages = []
     for index, path in enumerate(source.files):
         prepared = image_preprocessor.prepare_file(path, settings.ocr)
-        result = ocr_engine.read(prepared, settings.ocr, settings.paths.ocr_models)
+        result = ocr_engine.read(prepared, settings.ocr)
         pages.append(build_page(
             number=index + 1, width=float(result.width), height=float(result.height),
             source=pdf_extractor.SOURCE_OCR,
@@ -245,7 +245,7 @@ def ingest(source: ResumeSource, settings: Settings, refresh: bool = False) -> I
 
 
 def warm_up(settings: Settings) -> str:
-    return ocr_engine.warm_up(settings.ocr, settings.paths.ocr_models)
+    return ocr_engine.warm_up(settings.ocr)
 
 
 __all__ = [

@@ -4,7 +4,6 @@
 # Secrets never live here: keys come from `.env` (see .env.example).
 
 paths:
-  # Everything generated at runtime goes under out/ and is gitignored.
   out: out
   extracted: out/extracted        # <resume_id>.json, valid vs resume.schema.json
   intermediate: out/intermediate  # per-resume page text + layout blocks
@@ -13,7 +12,6 @@ paths:
   logs: logs
   schema: resume.schema.json
   prompt: prompts/information_extraction.md
-  ocr_models: models/rapidocr     # optional local RapidOCR .onnx files
 
 llm:
   provider: deepseek
@@ -27,8 +25,6 @@ llm:
   timeout_s: 180
   max_retries: 4
   min_interval_s: 1.0
-
-  response_format: json
 
   # Used to turn the recorded token counts into a USD figure. Values are the
   # published per-1M-token prices for deepseek-flash (cache-miss input, output)

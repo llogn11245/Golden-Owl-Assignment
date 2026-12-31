@@ -1,9 +1,7 @@
-"""OCR engine tests: a synthetic page, geometry, confidence and model lookup."""
+"""OCR engine tests: a synthetic page, geometry and confidence."""
 from __future__ import annotations
 
-import tempfile
 import unittest
-from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -63,24 +61,6 @@ class OCREngineTest(unittest.TestCase):
         self.assertEqual(prepared.dtype, np.uint8)
         self.assertEqual(prepared.ndim, 3)
         self.assertEqual(prepared.shape[2], 3)
-
-
-class LocalModelTest(unittest.TestCase):
-    def test_missing_directory_falls_back_to_packaged_models(self):
-        self.assertIsNone(ocr_engine.local_models(None))
-        with tempfile.TemporaryDirectory() as tmp:
-            self.assertIsNone(ocr_engine.local_models(Path(tmp)))
-
-    def test_complete_model_set_is_used(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            for name in ocr_engine.EXPECTED_MODELS:
-                (Path(tmp) / name).touch()
-            self.assertEqual(ocr_engine.local_models(Path(tmp)), Path(tmp))
-
-    def test_incomplete_model_set_is_ignored(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            (Path(tmp) / ocr_engine.EXPECTED_MODELS[0]).touch()
-            self.assertIsNone(ocr_engine.local_models(Path(tmp)))
 
 
 if __name__ == "__main__":

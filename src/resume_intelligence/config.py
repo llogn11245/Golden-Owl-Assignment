@@ -17,7 +17,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG = REPO_ROOT / "config.yaml"
 DEFAULT_ENV = REPO_ROOT / ".env"
 
-PROVIDERS = ("deepseek", "gemini")
+PROVIDERS = ("deepseek",)
 
 
 # --------------------------------------------------------------------------- #
@@ -55,7 +55,6 @@ class PathSettings:
     logs: Path = REPO_ROOT / "logs"
     schema: Path = REPO_ROOT / "resume.schema.json"
     prompt: Path = REPO_ROOT / "prompts" / "information_extraction.md"
-    ocr_models: Path = REPO_ROOT / "models" / "rapidocr"
 
     # -- derived ---------------------------------------------------------- #
     @property
@@ -130,7 +129,6 @@ class LLMSettings:
     timeout_s: float = 180.0
     max_retries: int = 4
     min_interval_s: float = 1.0
-    response_format: str = "json"
     pricing: PricingSettings = field(default_factory=PricingSettings)
 
 
@@ -237,7 +235,6 @@ def load_settings(path: Path | None = None) -> Settings:
         logs=_path(paths_raw.get("logs", defaults.logs), base),
         schema=_path(paths_raw.get("schema", defaults.schema), base),
         prompt=_path(paths_raw.get("prompt", defaults.prompt), base),
-        ocr_models=_path(paths_raw.get("ocr_models", defaults.ocr_models), base),
     )
 
     llm_raw = _section(raw, "llm")
@@ -253,14 +250,11 @@ def load_settings(path: Path | None = None) -> Settings:
     thinking = str(llm_raw.get("thinking", "disabled")).strip().lower()
     if thinking not in {"disabled", "enabled"}:
         raise ConfigurationError("llm.thinking must be 'disabled' or 'enabled'")
-    response_format = str(llm_raw.get("response_format", "json"))
-    if response_format not in {"json", "json_schema"}:
-        raise ConfigurationError("llm.response_format must be 'json' or 'json_schema'")
 
     llm = LLMSettings(
         provider=provider,
         model=model,
-        api_key_env=str(llm_raw.get("api_key_env", _default_key_env(provider))),
+        api_key_env=str(llm_raw.get("api_key_env", _default_key_env())),
         base_url=str(llm_raw.get("base_url") or "") or None,
         temperature=float(llm_raw.get("temperature", 0.0)),
         seed=llm_raw.get("seed", 42),
@@ -269,14 +263,8 @@ def load_settings(path: Path | None = None) -> Settings:
         timeout_s=float(llm_raw.get("timeout_s", 180)),
         max_retries=int(llm_raw.get("max_retries", 4)),
         min_interval_s=float(llm_raw.get("min_interval_s", 1.0)),
-        response_format=response_format,
         pricing=_pricing(_section(llm_raw, "pricing")) if llm_raw.get("pricing") else PricingSettings(),
     )
-    if provider == "deepseek" and llm.response_format == "json_schema":
-        raise ConfigurationError(
-            "provider 'deepseek' does not support llm.response_format=json_schema; use 'json'"
-        )
-
     ocr_raw = _section(raw, "ocr")
     ocr = OCRSettings(
         engine=str(ocr_raw.get("engine", "rapidocr")),
@@ -313,17 +301,13 @@ def load_settings(path: Path | None = None) -> Settings:
     )
 
 
-def _default_key_env(provider: str) -> str:
-    return "DEEPSEEK_API_KEY" if provider == "deepseek" else "GEMINI_API_KEY"
+def _default_key_env() -> str:
+    return "DEEPSEEK_API_KEY"
 
 
 def key_names(llm: LLMSettings) -> list[str]:
     """Environment variables that may hold the key, in priority order."""
-    names = [llm.api_key_env]
-    if llm.provider == "deepseek":
-        names += ["DEEPSEEK_API_KEY"]
-    else:
-        names += ["GEMINI_API_KEY", "GOOGLE_API_KEY"]
+    names = [llm.api_key_env, "DEEPSEEK_API_KEY"]
     return list(dict.fromkeys(name for name in names if name))
 
 
@@ -334,8 +318,7 @@ def api_key(llm: LLMSettings) -> str:
         if value:
             return value
     example = key_names(llm)[0]
-    where = ("https://platform.deepseek.com/api_keys" if llm.provider == "deepseek"
-             else "https://aistudio.google.com/apikey")
+    where = "https://platform.deepseek.com/api_keys"
     raise ConfigurationError(
         f"no {llm.provider} API key found.\n"
         f"  1. create a key at {where}\n"

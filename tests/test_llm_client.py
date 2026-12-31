@@ -2,10 +2,8 @@
 from __future__ import annotations
 
 import os
-import tempfile
 import unittest
 from datetime import datetime, timezone
-from pathlib import Path
 from unittest import mock
 
 from resume_intelligence.config import (
@@ -123,13 +121,11 @@ class ClientTest(unittest.TestCase):
                 LLMClient(settings).llm
         self.assertIn("DEEPSEEK_API_KEY", str(context.exception))
 
-    def test_key_names_are_provider_specific(self):
+    def test_key_names_include_the_deepseek_default(self):
         self.assertEqual(key_names(LLMSettings(provider="deepseek", api_key_env="DEEPSEEK_API_KEY")),
                          ["DEEPSEEK_API_KEY"])
-        self.assertEqual(
-            key_names(LLMSettings(provider="gemini", api_key_env="GEMINI_API_KEY")),
-            ["GEMINI_API_KEY", "GOOGLE_API_KEY"],
-        )
+        self.assertEqual(key_names(LLMSettings(provider="deepseek", api_key_env="OTHER_KEY")),
+                         ["OTHER_KEY", "DEEPSEEK_API_KEY"])
 
     def test_api_key_prefers_the_configured_variable(self):
         with mock.patch.dict(os.environ, {"DEEPSEEK_API_KEY": "abc"}, clear=True):
@@ -141,23 +137,11 @@ class ConfigTest(unittest.TestCase):
         settings = load_settings()
         self.assertEqual(settings.llm.provider, "deepseek")
         self.assertEqual(settings.llm.model, "deepseek-flash")
-        self.assertEqual(settings.llm.response_format, "json")
         self.assertTrue(settings.llm.pricing.configured)
 
     def test_environment_can_override_the_model(self):
         with mock.patch.dict(os.environ, {"LLM_MODEL": "deepseek-v4-pro"}, clear=False):
             self.assertEqual(load_settings().llm.model, "deepseek-v4-pro")
-
-    def test_deepseek_rejects_json_schema_mode(self):
-        # DeepSeek only implements json_object; json_schema must fail loudly.
-        config = Path(tempfile.mkdtemp()) / "config.yaml"
-        config.write_text(
-            "llm:\n  provider: deepseek\n  model: deepseek-flash\n  response_format: json_schema\n",
-            encoding="utf-8",
-        )
-        with self.assertRaises(ConfigurationError) as context:
-            load_settings(config)
-        self.assertIn("response_format", str(context.exception))
 
     def test_unknown_provider_is_rejected(self):
         with mock.patch.dict(os.environ, {"LLM_PROVIDER": "openai"}, clear=False):

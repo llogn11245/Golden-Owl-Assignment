@@ -12,6 +12,7 @@ checks the environment without touching the corpus.
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 import time
 from pathlib import Path
@@ -190,12 +191,12 @@ def cmd_selftest(args, settings) -> int:
         prompt = builder.build("[[page 1]]\nJane Doe\njane@example.com")
         if "Jane Doe" not in prompt.user:
             raise AssertionError("document text is not in the rendered prompt")
-        gemini = builder.response_schema()
-        if any(isinstance(value, list) for value in _walk_types(gemini)):
-            raise AssertionError("response schema still contains union types")
+        schema_text = json.dumps(builder.schema, ensure_ascii=False, indent=1)
+        if schema_text not in prompt.user:
+            raise AssertionError("JSON schema is not embedded in the rendered prompt")
         return f"version {builder.version}, {len(prompt.system)} chars of rules"
 
-    check("prompt + response schema", _prompt)
+    check("prompt + embedded schema", _prompt)
 
     def _layout() -> str:
         blocks = [
@@ -250,19 +251,6 @@ def cmd_selftest(args, settings) -> int:
     return EXIT_OK
 
 
-def _walk_types(node):
-    """Every `type` value found inside a response schema."""
-    if isinstance(node, dict):
-        for key, value in node.items():
-            if key == "type":
-                yield value
-            else:
-                yield from _walk_types(value)
-    elif isinstance(node, list):
-        for item in node:
-            yield from _walk_types(item)
-
-
 # --------------------------------------------------------------------------- #
 # entry point
 # --------------------------------------------------------------------------- #
@@ -294,7 +282,7 @@ def build_parser() -> argparse.ArgumentParser:
     evaluate.add_argument("-v", "--verbose", action="store_true", help="debug logging")
 
     selftest = subparsers.add_parser("selftest", help="check config, schema, OCR and model")
-    selftest.add_argument("--offline", action="store_true", help="skip the Gemini API check")
+    selftest.add_argument("--offline", action="store_true", help="skip the DeepSeek API check")
     selftest.add_argument("--config", default=None, help="path to config.yaml")
     selftest.add_argument("-v", "--verbose", action="store_true", help="debug logging")
     return parser

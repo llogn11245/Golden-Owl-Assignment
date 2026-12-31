@@ -6,13 +6,14 @@ touching code) and is split into named sections. This module:
 * parses those sections,
 * fills `{{SCHEMA}}` and `{{DOCUMENT}}`,
 * derives a prompt version from the file contents (so the answer cache is
-  invalidated whenever the prompt or the schema changes),
-* converts `resume.schema.json` into the OpenAPI subset Gemini accepts as
-  `responseSchema` (one uppercase `type`, `nullable`, no `additionalProperties`).
+  invalidated whenever the prompt or the schema changes).
+
+The JSON schema is embedded in the prompt text itself: DeepSeek's JSON mode does
+not accept a response schema, so the contract is enforced afterwards by
+`schema_validator` instead of by the API.
 """
 from __future__ import annotations
 
-import copy
 import hashlib
 import json
 import re
@@ -23,16 +24,6 @@ from resume_intelligence.errors import ConfigurationError
 from resume_intelligence.utils import read_json
 
 _HEADING = re.compile(r"^##\s+(?P<title>.+?)\s*$", re.MULTILINE)
-
-_TYPE_MAP = {
-    "object": "OBJECT",
-    "array": "ARRAY",
-    "string": "STRING",
-    "integer": "INTEGER",
-    "number": "NUMBER",
-    "boolean": "BOOLEAN",
-}
-_DROP_KEYS = frozenset({"$schema", "$id", "title", "additionalProperties", "examples", "default"})
 
 REPAIR_INSTRUCTION = """Your previous answer was rejected.
 
@@ -62,36 +53,6 @@ def parse_sections(markdown: str) -> dict[str, str]:
         end = matches[index + 1].start() if index + 1 < len(matches) else len(markdown)
         sections[match.group("title").strip()] = markdown[match.end():end].strip()
     return sections
-
-
-def to_gemini_schema(node: object) -> object:
-    """Translate JSON Schema into Gemini's responseSchema dialect."""
-    if isinstance(node, list):
-        return [to_gemini_schema(item) for item in node]
-    if not isinstance(node, dict):
-        return node
-
-    out: dict = {}
-    for key, value in node.items():
-        if key in _DROP_KEYS or key == "type":
-            continue
-        out[key] = to_gemini_schema(value)
-
-    raw_type = node.get("type")
-    nullable = False
-    if isinstance(raw_type, list):
-        members = [member for member in raw_type if member != "null"]
-        nullable = "null" in raw_type
-        raw_type = members[0] if members else None
-    if raw_type is not None:
-        out["type"] = _TYPE_MAP.get(str(raw_type).lower(), str(raw_type).upper())
-    if nullable:
-        out["nullable"] = True
-
-    properties = node.get("properties")
-    if isinstance(properties, dict) and properties:
-        out["propertyOrdering"] = list(properties)
-    return out
 
 
 class PromptBuilder:
@@ -129,9 +90,6 @@ class PromptBuilder:
     def schema(self) -> dict:
         return self._schema
 
-    def response_schema(self) -> dict:
-        return to_gemini_schema(copy.deepcopy(self._schema))  # type: ignore[return-value]
-
     def _user(self, document_text: str) -> str:
         schema_json = json.dumps(self._schema, ensure_ascii=False, indent=1)
         target = self._sections["Target schema"].replace("{{SCHEMA}}", schema_json)
@@ -154,5 +112,4 @@ __all__ = [
     "Prompt",
     "PromptBuilder",
     "parse_sections",
-    "to_gemini_schema",
 ]
